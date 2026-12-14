@@ -2,7 +2,7 @@
 
 Code and data for the review paper
 
-> Md Rasel Sarkar, Md Meftahul Ferdaus and Sreenatha Anavatti. *From autoregressive to diffusion foundation
+> Md Rasel Sarkar, Md Meftahul Ferdaus, Tarun Kumar Biswas and Sreenatha Anavatti. *From autoregressive to diffusion foundation
 > models for time series forecasting.* Manuscript under review, 2026.
 
 The repository holds the systematic search and screening behind the PRISMA 2020 flow diagram and the
