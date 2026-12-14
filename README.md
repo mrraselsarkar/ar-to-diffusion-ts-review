@@ -21,9 +21,11 @@ Appendix B) and the scripts that draw the data figures.
 | `prisma/data/abstract_sources.json` | Source of each record's abstract (index, Semantic Scholar, Crossref or none) |
 | `prisma/data/cited_eligibility.json` | Eligibility of every cited work under the rule of the map (relative-recall check) |
 | `prisma/screen_out/` | Screening output of the ten batches (`b??_p??`) and of the blind second pass on 300 records (`v_p??`) |
-| `prisma/results/prisma_summary.json` | Every count of Fig. 2, Fig. 3, Table 1 and Section 2 |
+| `prisma/results/prisma_summary.json` | Every count of Fig. 2, Fig. 3, Table 2 and Section 2 |
 | `supplementary/` | Appraisal coding (`audit.csv`, `audit_second_coder.csv`), analysis scripts, results (`results_v2/`) and generated tables |
-| `figures/` | Figure generators (`make_primer.py`, `make_calls_figure.py`) and the figures of the paper |
+| `supplementary/dataset_counts.csv` | Datasets used by the 28 appraised studies and the number of studies using each (Fig. 10) |
+| `supplementary/survey_table_evidence.md` | Evidence for every cell of Table 1, the comparison with earlier surveys |
+| `figures/` | Figure generators (`make_primer.py`, `make_calls_figure.py`, `make_datasets_figure.py`) and the figures of the paper |
 | `references.bib`, `main.bbl` | Works cited in the paper, read by the relative-recall check |
 
 ## Search and screening
@@ -49,10 +51,11 @@ Python 3.12 with the packages in `requirements.txt`. Run the commands from the r
 ```bash
 python -I prisma/code/prisma_analyse.py      # counts -> prisma/results/prisma_summary.json
 python -I prisma/code/prisma_figure.py       # Fig. 2, PRISMA 2020 flow diagram (TikZ)
-python -I prisma/code/prisma_table.py        # Table 1, systematic map
+python -I prisma/code/prisma_table.py        # Table 2, systematic map
 python prisma/code/prisma_map_figure.py      # Fig. 3, systematic map by year and domain
 python figures/make_calls_figure.py          # Fig. 8, network calls against the horizon
 python figures/make_primer.py                # Fig. 4 (TikZ)
+python figures/make_datasets_figure.py       # Fig. 10, datasets of the 28 studies
 cd supplementary
 python make_audit_figure.py                  # Fig. 9, evaluation practice in 28 studies
 python make_audit_table.py                   # Table B.1

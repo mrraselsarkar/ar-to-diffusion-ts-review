@@ -159,10 +159,10 @@ H.~Hewamalage, K.~Ackermann, C.~Bergmeir, Forecast evaluation for data scientist
 \newblock \href {https://doi.org/10.1007/s10618-022-00894-5} {\path{doi:10.1007/s10618-022-00894-5}}.
 
 \bibitem{box1970}
-G.~E.~P. Box, G.~M. Jenkins, Time Series Analysis: Forecasting and Control, Holden-Day, 1970.
+G.~E.~P. Box, G.~M. Jenkins, Time Series Analysis: Forecasting and Control, Holden-Day, San Francisco, 1970.
 
 \bibitem{companion_benchmark}
-M.~R. Sarkar, M.~M. Ferdaous, {CDL-Eval}: {A} zero-shot framework for evaluating calibration, dependence, and leakage of time series foundation models, Unpublished manuscript, not peer reviewed (2026).
+M.~R. Sarkar, M.~M. Ferdaus, T.~K. Biswas, A.~Al-Shafei, M.~K. PK, S.~Anavatti, {CDL-Eval}: {A} zero-shot framework for evaluating calibration, dependence, and leakage of time series foundation models, Unpublished manuscript, not peer reviewed (2026).
 
 \bibitem{page2021prisma}
 M.~J. Page, J.~E. McKenzie, P.~M. Bossuyt, I.~Boutron, T.~C. Hoffmann, C.~D. Mulrow, L.~Shamseer, J.~M. Tetzlaff, E.~A. Akl, S.~E. Brennan, R.~Chou, J.~Glanville, J.~M. Grimshaw, A.~Hr{\'o}bjartsson, M.~M. Lalu, T.~Li, E.~W. Loder, E.~Mayo-Wilson, S.~McDonald, L.~A. McGuinness, L.~A. Stewart, J.~Thomas, A.~C. Tricco, V.~A. Welch, P.~Whiting, D.~Moher, The {PRISMA} 2020 statement: an updated guideline for reporting systematic reviews, BMJ 372 (2021) n71.
@@ -373,15 +373,15 @@ E.~Hoogeboom, et~al., Autoregressive diffusion models, in: International Confere
 \bibitem{wu2023ardiffusion}
 T.~Wu, Z.~Fan, X.~Liu, Y.~Gong, Y.~Shen, J.~Jiao, H.-T. Zheng, J.~Li, Z.~Wei, J.~Guo, N.~Duan, W.~Chen, {AR-Diffusion}: Auto-regressive diffusion model for text generation, in: Advances in Neural Information Processing Systems (NeurIPS), 2023.
 
+\bibitem{prabhudesai2025datacon}
+M.~Prabhudesai, M.~Wu, A.~Zadeh, K.~Fragkiadaki, D.~Pathak, Diffusion beats autoregressive in data-constrained settings, in: Advances in Neural Information Processing Systems (NeurIPS), 2025.
+
 \bibitem{zhang2024probts}
 J.~Zhang, et~al., {ProbTS}: Benchmarking point and distributional forecasting across diverse prediction horizons, in: Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track, 2024.
 
 \bibitem{gneiting2007scoring}
 T.~Gneiting, A.~E. Raftery, Strictly proper scoring rules, prediction, and estimation, Journal of the American Statistical Association 102~(477) (2007) 359--378.
 \newblock \href {https://doi.org/10.1198/016214506000001437} {\path{doi:10.1198/016214506000001437}}.
-
-\bibitem{prabhudesai2025datacon}
-M.~Prabhudesai, M.~Wu, A.~Zadeh, K.~Fragkiadaki, D.~Pathak, Diffusion beats autoregressive in data-constrained settings, in: Advances in Neural Information Processing Systems (NeurIPS), 2025.
 
 \bibitem{wang2026blockwise}
 Y.~Wang, et~al., On the trainability of masked diffusion language models via blockwise locality, Preprint at \url{https://arxiv.org/abs/2604.24832} (2026).

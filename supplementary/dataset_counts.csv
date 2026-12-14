@@ -1,0 +1,36 @@
+dataset,studies,by_type
+Electricity,19,Hybrid 4; Full-window 13; LM diffusion 2
+ETT,16,Hybrid 3; Full-window 10; LM diffusion 3
+Traffic,16,Hybrid 3; Full-window 12; LM diffusion 1
+Solar,14,Hybrid 5; Full-window 9
+Exchange,13,Hybrid 4; Full-window 9
+Weather,10,Hybrid 1; Full-window 7; LM diffusion 2
+Wikipedia,7,Hybrid 3; Full-window 4
+Taxi,6,Hybrid 3; Full-window 3
+Wind,6,Hybrid 1; Full-window 5
+ILI,3,Full-window 3
+KDD Cup,3,Hybrid 1; Full-window 2
+Caiso,2,Full-window 2
+M4,2,Full-window 2
+NorPool,2,Full-window 2
+Time-MMD,2,Hybrid 1; Full-window 1
+UberTLC,2,Full-window 2
+Darts,1,LM diffusion 1
+EPF,1,Full-window 1
+ERA5,1,Hybrid 1
+Energy,1,Full-window 1
+Equity and crypto prices,1,Full-window 1
+FEV,1,Hybrid 1
+GIFT-Eval,1,Hybrid 1
+MIMIC-IV-ECG,1,Full-window 1
+Monash,1,LM diffusion 1
+NYSE,1,Full-window 1
+Navier-Stokes,1,Hybrid 1
+PDE data,1,Full-window 1
+PEMS08,1,Full-window 1
+PTB-XL,1,Full-window 1
+Proprietary mobile traffic,1,Full-window 1
+SST,1,Hybrid 1
+Stock,1,Hybrid 1
+TFB,1,Full-window 1
+spring mesh,1,Hybrid 1
