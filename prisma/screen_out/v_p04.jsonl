@@ -1,0 +1,50 @@
+{"id": "W7223009543", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "classification"}
+{"id": "W4414904845", "decision": "exclude", "reason": "other_target", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "earnings direction from statements"}
+{"id": "W7129732820", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "generation"}
+{"id": "W7128431692", "decision": "include", "reason": null, "kind": "primary", "family": "diffusion", "pretrained": false, "domain": "weather_climate", "note": ""}
+{"id": "W4400447587", "decision": "exclude", "reason": "other_model", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "graph diffusion network"}
+{"id": "W4409362973", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "general", "note": ""}
+{"id": "W7147647403", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "general", "note": ""}
+{"id": "W7130659528", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "general", "note": ""}
+{"id": "W7165733496", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "energy", "note": ""}
+{"id": "W4415814261", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "finance_economics", "note": ""}
+{"id": "W4406140093", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "methane retrieval"}
+{"id": "W7241964016", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "general", "note": ""}
+{"id": "W7138859604", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "general", "note": ""}
+{"id": "W7165775922", "decision": "include", "reason": null, "kind": "primary", "family": "diffusion", "pretrained": false, "domain": "general", "note": ""}
+{"id": "W4415871168", "decision": "include", "reason": null, "kind": "primary", "family": "flow", "pretrained": false, "domain": "other", "note": ""}
+{"id": "W7218848746", "decision": "include", "reason": null, "kind": "primary", "family": "diffusion", "pretrained": false, "domain": "energy", "note": ""}
+{"id": "W7134019380", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "anomaly detection"}
+{"id": "W7119203892", "decision": "exclude", "reason": "other_target", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "suicidal ideation from narratives"}
+{"id": "W7214097751", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "energy", "note": ""}
+{"id": "W7126087737", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "classification"}
+{"id": "W4414271222", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "energy", "note": ""}
+{"id": "W4407759861", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "general", "note": ""}
+{"id": "W4400910456", "decision": "exclude", "reason": "other_model", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "graph diffusion network"}
+{"id": "W4410252711", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "energy", "note": ""}
+{"id": "W4407759892", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "other", "note": ""}
+{"id": "W4414359349", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "classification"}
+{"id": "W7212038764", "decision": "exclude", "reason": "other_model", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "transformer-LSTM trained on one district"}
+{"id": "W4414359767", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "generation"}
+{"id": "W3181811998", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "diffusion of payment innovations"}
+{"id": "W7160142495", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "anomaly detection"}
+{"id": "W7247341125", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "general", "note": ""}
+{"id": "W7170070875", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "software design"}
+{"id": "W4410953709", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "QoE estimation not forecast"}
+{"id": "W4415276817", "decision": "include", "reason": null, "kind": "review", "family": "foundation", "pretrained": null, "domain": "general", "note": ""}
+{"id": "W4415974685", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "finance_economics", "note": ""}
+{"id": "W3080413418", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "qualitative resilience study"}
+{"id": "W4407231738", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "other", "note": ""}
+{"id": "W7164304422", "decision": "include", "reason": null, "kind": "primary", "family": "diffusion", "pretrained": false, "domain": "energy", "note": ""}
+{"id": "W7124884781", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "completion and denoising"}
+{"id": "W7172696808", "decision": "include", "reason": null, "kind": "primary", "family": "flow", "pretrained": false, "domain": "weather_climate", "note": ""}
+{"id": "W7167356935", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "classification taxonomy"}
+{"id": "W4416956871", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "other", "note": ""}
+{"id": "W4404968400", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "classification explanations"}
+{"id": "W7214645433", "decision": "include", "reason": null, "kind": "review", "family": "foundation", "pretrained": null, "domain": "other", "note": ""}
+{"id": "W7162638676", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "other", "note": ""}
+{"id": "W7201880472", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "diagnosis classification"}
+{"id": "W7211893900", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "anomalous series generation"}
+{"id": "W7213908022", "decision": "include", "reason": null, "kind": "review", "family": "foundation", "pretrained": null, "domain": "general", "note": ""}
+{"id": "W7223054974", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "image generation acceleration"}
+{"id": "W4391036630", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "GNSS series denoising"}

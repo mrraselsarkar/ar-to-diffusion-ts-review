@@ -1,0 +1,44 @@
+{"id": "W7238841868", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "general", "note": ""}
+{"id": "W7118495253", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "augmentation for classification"}
+{"id": "W7115908771", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "representation learning"}
+{"id": "W4415000497", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "ICP estimation from embeddings"}
+{"id": "W7129458611", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "dropout classification"}
+{"id": "W4412888568", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "traffic_mobility", "note": ""}
+{"id": "W4416798794", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "signal classification"}
+{"id": "W7214026138", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "general", "note": ""}
+{"id": "W7160536189", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "energy", "note": ""}
+{"id": "W7214216143", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "GPR parameter estimation"}
+{"id": "W7240230231", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "health", "note": ""}
+{"id": "W3176464758", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "telecom diffusion of innovation"}
+{"id": "W7148261256", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "battery data generation"}
+{"id": "W4402702548", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "anomaly detection"}
+{"id": "W7241667928", "decision": "exclude", "reason": "other_target", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "topic trend forecasting"}
+{"id": "W4416057154", "decision": "include", "reason": null, "kind": "primary", "family": "diffusion", "pretrained": false, "domain": "weather_climate", "note": ""}
+{"id": "W4403780839", "decision": "exclude", "reason": "other_target", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "gaze scanpath generation"}
+{"id": "W4400447587", "decision": "exclude", "reason": "other_model", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "graph diffusion network"}
+{"id": "W7196979954", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "general", "note": ""}
+{"id": "W3036431022", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "anomaly detection"}
+{"id": "W4414585609", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "synthetic series generation"}
+{"id": "W7140434710", "decision": "include", "reason": null, "kind": "primary", "family": "flow", "pretrained": false, "domain": "weather_climate", "note": ""}
+{"id": "W7169839351", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "anomaly detection"}
+{"id": "W7225703511", "decision": "include", "reason": null, "kind": "primary", "family": "diffusion", "pretrained": false, "domain": "general", "note": ""}
+{"id": "W7224100233", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "traffic_mobility", "note": ""}
+{"id": "W7160602250", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "anomaly detection"}
+{"id": "W7225346128", "decision": "include", "reason": null, "kind": "primary", "family": "diffusion", "pretrained": false, "domain": "general", "note": ""}
+{"id": "W7225799491", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "general", "note": ""}
+{"id": "W7221833571", "decision": "include", "reason": null, "kind": "primary", "family": "diffusion", "pretrained": false, "domain": "energy", "note": ""}
+{"id": "W7250048752", "decision": "exclude", "reason": "other_target", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "trial result forecasting"}
+{"id": "W7165566119", "decision": "exclude", "reason": "other_target", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "human-AI event forecasting"}
+{"id": "W7167740346", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "anomaly data augmentation"}
+{"id": "W7233768522", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "other", "note": ""}
+{"id": "W7134989635", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "finance_economics", "note": ""}
+{"id": "W7166582207", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "gas identification embeddings"}
+{"id": "W7202212269", "decision": "exclude", "reason": "other_model", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "LSTM trained on synthetic data"}
+{"id": "W7171811177", "decision": "include", "reason": null, "kind": "primary", "family": "diffusion", "pretrained": false, "domain": "other", "note": ""}
+{"id": "W4413768113", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "general", "note": ""}
+{"id": "W4403344205", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "imputation"}
+{"id": "W7204960688", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "traffic_mobility", "note": ""}
+{"id": "W7162487026", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "health", "note": ""}
+{"id": "W7161731619", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "general", "note": ""}
+{"id": "W4416960387", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "signal denoising"}
+{"id": "W4404392610", "decision": "exclude", "reason": "other_model", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "PSO-LSTM with text sentiment"}

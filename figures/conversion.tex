@@ -1,0 +1,39 @@
+% Figure: possible conversion routes from autoregressive forecasting models to diffusion (TikZ)
+\definecolor{tAR}{HTML}{1F77B4}%
+\definecolor{tHY}{HTML}{2CA02C}%
+\definecolor{tFW}{HTML}{D62728}%
+\definecolor{tLM}{HTML}{9467BD}%
+\definecolor{tDR}{HTML}{7F7F7F}%
+\begin{tikzpicture}[
+    x=1cm, y=1cm, font=\scriptsize,
+    box/.style={draw=#1, fill=#1!10, thick, rounded corners=3pt, text width=4.4cm,
+                align=center, inner sep=0.07cm, minimum height=0.9cm},
+    head/.style={font=\scriptsize\bfseries, align=center},
+    go/.style={-{Stealth[length=5pt]}, draw=#1, line width=0.9pt},
+    node distance=0.5cm]
+
+  \node[head] at (2.3,1.0) {Autoregressive source};
+  \node[head] at (12.4,1.0) {Diffusion target};
+
+  % sources
+  \node[box=tAR] (chr) at (2.3,0)    {\textbf{Value tokens}\\Chronos};
+  \node[box=tAR] (pat) at (2.3,-2.8) {\textbf{Patches}\\TimesFM, Timer, Toto};
+
+  % targets
+  \node[box=tLM] (dis) at (12.4,0)    {\textbf{Discrete diffusion}\\masked or uniform-state};
+  \node[box=tHY] (blk) at (12.4,-1.4) {\textbf{Block diffusion}\\intermediate target};
+  \node[box=tHY] (hd)  at (12.4,-2.8) {\textbf{Flow or diffusion head}\\over a block of patches};
+
+  % continued training
+  \draw[go=tLM] (chr.east) -- (dis.west) node[midway, above=1pt] {continued training};
+  \draw[go=tHY] (pat.east) -- (hd.west)  node[midway, above=1pt] {continued training};
+  \draw[go=tHY, dashed] (chr.south east) -- (blk.west);
+  \draw[go=tHY, dashed] (pat.north east) -- (blk.west);
+
+  % precedent on text
+  \draw[black!30, line width=0.5pt] (0,-3.95) -- (14.6,-3.95);
+  \node[head, anchor=west] at (0,-4.3) {Precedent on text};
+  \node[box=tAR] (lm) at (2.3,-5.2)  {\textbf{Language model}\\autoregressive};
+  \node[box=tLM] (dl) at (12.4,-5.2) {\textbf{DiffuLLaMA, Dream}\\diffusion language models};
+  \draw[go=tLM] (lm.east) -- (dl.west) node[midway, above=1pt] {continued training};
+\end{tikzpicture}%

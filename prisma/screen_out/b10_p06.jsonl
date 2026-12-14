@@ -1,0 +1,50 @@
+{"id": "W7225229803", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "traffic_mobility", "note": ""}
+{"id": "W4413847308", "decision": "exclude", "reason": "other_model", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "zero-shot architecture search"}
+{"id": "W7167966651", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "energy", "note": ""}
+{"id": "W4297092903", "decision": "exclude", "reason": "other_model", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "correlation denoising ensemble"}
+{"id": "W7248767662", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "energy", "note": ""}
+{"id": "W7162794113", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "fault diagnosis denoising"}
+{"id": "W7162519475", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "energy", "note": ""}
+{"id": "W7155959335", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "prostate MRI diagnosis"}
+{"id": "W7167022100", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "energy", "note": ""}
+{"id": "W7134972536", "decision": "exclude", "reason": "other_model", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "LLM indicator mining, no forecasting model"}
+{"id": "W4415160099", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "finance_economics", "note": ""}
+{"id": "W7163514196", "decision": "exclude", "reason": "other_model", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "LSTM with GPT hyperparameter tuning"}
+{"id": "W7130326804", "decision": "exclude", "reason": "other_target", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "cardiac event forecasting"}
+{"id": "W7160602787", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "time series generation"}
+{"id": "W7171806390", "decision": "exclude", "reason": "other_model", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "compact models, LLM serving demand"}
+{"id": "W7223982613", "decision": "exclude", "reason": "other_target", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "project completion probability"}
+{"id": "W7238703036", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "general", "note": ""}
+{"id": "W7162109889", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "energy", "note": ""}
+{"id": "W7136628722", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "traffic_mobility", "note": ""}
+{"id": "W4404101998", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "technology adoption diffusion"}
+{"id": "W7161299326", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "finance_economics", "note": ""}
+{"id": "W7166524795", "decision": "exclude", "reason": "other_model", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "LightGBM and Prophet"}
+{"id": "W7169807769", "decision": "include", "reason": null, "kind": "review", "family": "llm", "pretrained": null, "domain": "finance_economics", "note": ""}
+{"id": "W7130392790", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "strategic evaluation framework"}
+{"id": "W4401857427", "decision": "exclude", "reason": "not_study", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "workshop description"}
+{"id": "W7135170791", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "finance_economics", "note": ""}
+{"id": "W7153146014", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "general", "note": ""}
+{"id": "W7123721665", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "pest spread image modeling"}
+{"id": "W7124833014", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "anomaly detection"}
+{"id": "W7220675781", "decision": "include", "reason": null, "kind": "primary", "family": "flow", "pretrained": false, "domain": "general", "note": ""}
+{"id": "W4295556778", "decision": "exclude", "reason": "other_model", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "wavelet denoising plus LSTM"}
+{"id": "W4416659861", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "other", "note": ""}
+{"id": "W7168255555", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "imputation"}
+{"id": "W7220986477", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "weather_climate", "note": ""}
+{"id": "W7216220464", "decision": "include", "reason": null, "kind": "primary", "family": "foundation", "pretrained": null, "domain": "general", "note": ""}
+{"id": "W7204860993", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "classification"}
+{"id": "W4406495717", "decision": "include", "reason": null, "kind": "primary", "family": "diffusion", "pretrained": false, "domain": "general", "note": ""}
+{"id": "W7152063285", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "synthetic data generation"}
+{"id": "W4416064138", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "label transfer embeddings"}
+{"id": "W4416138710", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "time series editing"}
+{"id": "W7164644372", "decision": "exclude", "reason": "other_model", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "LLM filtering with LSTM forecaster"}
+{"id": "W7166702318", "decision": "include", "reason": null, "kind": "primary", "family": "flow", "pretrained": false, "domain": "health", "note": ""}
+{"id": "W4401806916", "decision": "include", "reason": null, "kind": "primary", "family": "diffusion", "pretrained": false, "domain": "energy", "note": ""}
+{"id": "W7106265897", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "interpretability probing"}
+{"id": "W7221553779", "decision": "exclude", "reason": "other_target", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "clinical outcome prediction"}
+{"id": "W4399795067", "decision": "include", "reason": null, "kind": "primary", "family": "llm", "pretrained": null, "domain": "energy", "note": ""}
+{"id": "W7204136311", "decision": "exclude", "reason": "other_model", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "LLM only encodes text logs"}
+{"id": "W7162568412", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "fMRI synthesis"}
+{"id": "W7223387904", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "denoising and alarming"}
+{"id": "W7125925639", "decision": "exclude", "reason": "not_forecast", "kind": null, "family": null, "pretrained": null, "domain": null, "note": "anomaly detection"}

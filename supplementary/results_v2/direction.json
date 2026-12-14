@@ -1,0 +1,67 @@
+{
+ "studies_with_disagreement": 6,
+ "studies_used": 6,
+ "studies_first_more_generous": 5,
+ "studies_second_more_generous": 1,
+ "studies_mixed_direction": [],
+ "studies_dropped_zero_net": [],
+ "per_study": {
+  "TimeGrad": {
+   "disagreements": 2,
+   "first_more_generous": 2,
+   "second_more_generous": 0
+  },
+  "CSDI": {
+   "disagreements": 2,
+   "first_more_generous": 2,
+   "second_more_generous": 0
+  },
+  "Diffusion-TS": {
+   "disagreements": 1,
+   "first_more_generous": 1,
+   "second_more_generous": 0
+  },
+  "TMDM": {
+   "disagreements": 1,
+   "first_more_generous": 1,
+   "second_more_generous": 0
+  },
+  "LDT": {
+   "disagreements": 1,
+   "first_more_generous": 0,
+   "second_more_generous": 1
+  },
+  "NsDiff": {
+   "disagreements": 2,
+   "first_more_generous": 2,
+   "second_more_generous": 0
+  }
+ },
+ "study_level_sign_test_exact_two_sided_p": 0.21875,
+ "study_level_sign_test_fraction": "14/64",
+ "item_level_sign_test_exact_two_sided_p": 0.0390625,
+ "item_level": {
+  "first": 8,
+  "second": 1
+ },
+ "permutation_flip_whole_studies": {
+  "items_weighted": {
+   "observed_statistic": 7.0,
+   "n_assignments": 64,
+   "n_as_extreme": 8,
+   "p_two_sided": 0.125
+  },
+  "study_count": {
+   "observed_statistic": 4.0,
+   "n_assignments": 64,
+   "n_as_extreme": 14,
+   "p_two_sided": 0.21875
+  }
+ },
+ "environment": {
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "wall_time_s": 0.16
+ }
+}

@@ -1,0 +1,46 @@
+% Figure: one short series encoded five ways (Section 4.1.4). Values, bin and codebook indices are illustrative.
+% Natural width below 16 cm, one text size (\scriptsize = 8 pt), black text.
+\definecolor{tAR}{HTML}{1F77B4}%
+\definecolor{tFW}{HTML}{D62728}%
+\definecolor{tLM}{HTML}{9467BD}%
+\definecolor{tDR}{HTML}{7F7F7F}%
+\begin{tikzpicture}[
+    x=1cm, y=1cm, font=\scriptsize, text=black,
+    rowlab/.style={anchor=west, inner sep=0pt, text width=3.1cm, align=left},
+    cell/.style={draw=#1, fill=#1!12, rounded corners=1.5pt, inner sep=1pt,
+                 minimum height=0.42cm, align=center},
+    cell/.default=tDR,
+    arr/.style={-{Latex[length=1.4mm]}, black!60, line width=0.6pt}]
+\foreach \i/\v in {0/10,1/12,2/14,3/16,4/18,5/20,6/22,7/16}{
+  \node[cell=tDR, minimum width=1.2cm] at (4.1+1.55*\i,0) {\v};}
+\node[rowlab] at (0,0) {Series};
+% digits
+\node[rowlab] at (0,-1.15) {Digits\\(LLMTime)};
+\foreach \i/\a/\b in {0/1/0,1/1/2,2/1/4,3/1/6,4/1/8,5/2/0,6/2/2,7/1/6}{
+  \node[cell=tLM, minimum width=0.42cm] at (4.1+1.55*\i-0.25,-1.15) {\a};
+  \node[cell=tLM, minimum width=0.42cm] at (4.1+1.55*\i+0.25,-1.15) {\b};
+  \ifnum\i<7 \node[cell=tLM, minimum width=0.42cm, fill=white] at (4.1+1.55*\i+0.75,-1.15) {,};\fi}
+% bins
+\node[rowlab] at (0,-2.3) {Value bins\\(Chronos)};
+\foreach \i/\s/\k in {0/0.63/2,1/0.75/3,2/0.88/3,3/1.00/4,4/1.13/4,5/1.25/5,6/1.38/5,7/1.00/4}{
+  \node[cell=tLM, minimum width=1.2cm] at (4.1+1.55*\i,-2.3) {\s\,$\to$\,\k};}
+% patches
+\node[rowlab] at (0,-3.55) {Patches\\(PatchTST, TimesFM,\\Timer)};
+\foreach \p in {0,1}{
+  \pgfmathsetmacro{\cx}{4.1+1.55*(4*\p+1.5)}
+  \draw[tFW, fill=tFW!6, rounded corners=2pt] (\cx-2.9,-3.9) rectangle (\cx+2.9,-3.2);
+  \foreach \j in {0,1,2,3}{
+    \draw[tFW, fill=tFW!25] (\cx-0.6+0.3*\j,-3.72) rectangle (\cx-0.3+0.3*\j,-3.38);}}
+% codebook
+\node[rowlab] at (0,-4.85) {Learned codebook\\(vector quantization)};
+\foreach \p/\k in {0/7,1/2}{
+  \pgfmathsetmacro{\cx}{4.1+1.55*(4*\p+1.5)}
+  \draw[tLM, fill=tLM!6, rounded corners=2pt] (\cx-2.9,-5.2) rectangle (\cx+2.9,-4.5);
+  \node[cell=tLM, minimum width=0.8cm] at (\cx,-4.85) {\k};}
+% continuous
+\node[rowlab] at (0,-6.2) {Continuous values\\(most diffusion\\forecasters)};
+\draw[tFW, fill=tFW!6, rounded corners=2pt] (3.4,-6.55) rectangle (15.75,-5.85);
+\draw[tFW, line width=0.8pt] plot[mark=*, mark size=0.9pt] coordinates
+  {(4.1,-6.45) (5.65,-6.32) (7.2,-6.19) (8.75,-6.06) (10.3,-5.93) (11.85,-5.99) (13.4,-6.12) (14.95,-6.06)};
+\foreach \y in {-0.6,-1.75,-2.9,-4.2,-5.5}{\draw[black!15] (0,\y) -- (15.75,\y);}
+\end{tikzpicture}

@@ -1,0 +1,62 @@
+% Figure: taxonomy of generative forecasters, from autoregressive to diffusion (TikZ)
+\definecolor{tAR}{HTML}{1F77B4}%
+\definecolor{tHY}{HTML}{2CA02C}%
+\definecolor{tFW}{HTML}{D62728}%
+\definecolor{tLM}{HTML}{9467BD}%
+\definecolor{tDR}{HTML}{7F7F7F}%
+\begin{tikzpicture}[
+    x=1cm, y=1cm, font=\scriptsize,
+    root/.style={draw=black!70, fill=black!6, rounded corners=3pt, font=\scriptsize\bfseries,
+                 inner sep=5pt, align=center},
+    type/.style={draw=#1, fill=#1!12, thick, rounded corners=3pt, text width=2.65cm,
+                 align=center, font=\scriptsize\bfseries, inner sep=0.05cm, minimum height=0.9cm,
+                 anchor=north,
+                 execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
+    leaf/.style={draw=#1!70, fill=white, rounded corners=2pt, text width=2.65cm,
+                 align=center, font=\scriptsize, inner sep=0.05cm,
+                 execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
+    link/.style={black!45, line width=0.6pt},
+    node distance=0.5cm]
+
+  \node[root] (root) at (6.6,0) {Generative forecasters for time series};
+
+  % the five types, ordered from autoregressive to diffusion
+  \node[type=tDR] (tdr) at (0,-1.0)    {Direct and masked reconstruction};
+  \node[type=tAR] (tar) at (3.3,-1.0)  {Autoregressive};
+  \node[type=tHY] (thy) at (6.6,-1.0)  {Hybrid\\(AR + diffusion)};
+  \node[type=tFW] (tfw) at (9.9,-1.0)  {Full-window diffusion};
+  \node[type=tLM] (tlm) at (13.2,-1.0) {Language-model diffusion};
+
+  \draw[link] (root.south) -- ++(0,-0.3) coordinate (bus);
+  \draw[link] (0,0 |- bus) -- (13.2,0 |- bus);
+  \foreach \t in {tdr,tar,thy,tfw,tlm} \draw[link] (\t.north |- bus) -- (\t.north);
+
+  % direct / reference
+  \node[leaf=tDR, below=of tdr] (d1) {\textit{Direct multi-step}\\ PatchTST, DLinear};
+  \node[leaf=tDR, below=of d1]  (d2) {\textit{Masked reconstruction}\\ \textbf{Moirai}, \textbf{MOMENT}};
+  \node[leaf=tDR, below=of d2]  (d3) {\textit{Direct quantile head}\\ \textbf{Chronos-2}, \textbf{TiRex}};
+
+  % autoregressive
+  \node[leaf=tAR, below=of tar] (a1) {\textit{Parametric head}\\ DeepAR, \textbf{Toto}};
+  \node[leaf=tAR, below=of a1]  (a2) {\textit{Token-level}\\ \textbf{Chronos}, LLMTime};
+  \node[leaf=tAR, below=of a2]  (a3) {\textit{Patch-level}\\ \textbf{TimesFM}, \textbf{Timer}};
+  \node[leaf=tAR, below=of a3]  (a4) {\textit{Reused text model}\\ GPT4TS, Time-LLM};
+
+  % hybrid
+  \node[leaf=tHY, below=of thy] (h1) {\textit{Diffusion head}\\ TimeGrad, \textbf{GenCast}};
+  \node[leaf=tHY, below=of h1]  (h2) {\textit{Score or flow head}\\ ScoreGrad, \textbf{Sundial}};
+  \node[leaf=tHY, below=of h2]  (h3) {\textit{Lead-time noise}\\ Diffusion Forcing, Rolling Diffusion};
+  \node[leaf=tHY, below=of h3]  (h4) {\textit{Series diffusion}\\ ARMD};
+
+  % full-window diffusion
+  \node[leaf=tFW, below=of tfw] (f1) {\textit{Conditional denoiser}\\ CSDI, TMDM};
+  \node[leaf=tFW, below=of f1]  (f2) {\textit{Multi-scale}\\ mr-Diff, Diffusion-TS};
+  \node[leaf=tFW, below=of f2]  (f3) {\textit{Guided at sampling}\\ TSDiff};
+  \node[leaf=tFW, below=of f3]  (f4) {\textit{General pretrained}\\ \textbf{TimeDiT}, \textbf{Aurora}};
+  \node[leaf=tFW, below=of f4]  (f5) {\textit{Domain pretrained}\\ \textbf{UoMo}, \textbf{KiT}};
+
+  % language-model diffusion
+  \node[leaf=tLM, below=of tlm] (l1) {\textit{Masked diffusion LM}\\ LEAF};
+  \node[leaf=tLM, below=of l1]  (l2) {\textit{LM as condition}\\ LTSM-DIFF};
+  \node[leaf=tLM, below=of l2]  (l3) {\textit{Training regularizer}\\ Diffusion-LLM};
+\end{tikzpicture}%

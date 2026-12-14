@@ -1,0 +1,10 @@
+study,item,first_code,second_code,more_generous,first_coding_note
+TimeGrad,point,Y,N,first,Ranked by CRPS-sum; marginal CRPS and MSE only in the supplement
+TimeGrad,crps,Y,N,first,Ranked by CRPS-sum; marginal CRPS and MSE only in the supplement
+CSDI,point,Y,P,first,Forecasting secondary to imputation; baseline numbers quoted from earlier papers
+CSDI,crps,Y,P,first,Forecasting secondary to imputation; baseline numbers quoted from earlier papers
+Diffusion-TS,runtime,Y,N,first,Generation paper; forecasting on windows of 48 steps
+TMDM,crps_sum,Y,P,first,PICP and QICE for calibration
+LDT,steps,N,P,second,Latent diffusion over all variables
+NsDiff,point,Y,P,first,Compared only with diffusion models; QICE for calibration
+NsDiff,runtime,Y,P,first,Compared only with diffusion models; QICE for calibration

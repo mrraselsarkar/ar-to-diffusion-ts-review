@@ -1,0 +1,18 @@
+count,key,first_Y,first_Y_plus_P,second_Y,second_Y_plus_P,delta_Y,delta_Y_plus_P
+Point metric,point_metric,24,24,21,23,-3,-1
+CRPS,crps,13,14,11,13,-2,-1
+CRPS-sum,crps_sum,8,9,7,9,-1,0
+CRPS or CRPS-sum,crps_or_crps_sum,16,17,16,17,0,0
+Joint score,joint,0,0,0,0,0,0
+Calibration,calibration,5,5,5,5,0,0
+Direct baseline,direct_baseline,14,15,14,15,0,0
+Naive baseline,naive_baseline,6,6,6,6,0,0
+AR foundation model baseline,ar_fm_baseline,6,6,6,6,0,0
+Probabilistic AR baseline,prob_ar_baseline,23,23,23,23,0,0
+Wall-clock time,wall_clock_time,18,18,16,17,-2,-1
+Sampling steps,sampling_steps,21,22,21,23,0,1
+Seeds,seeds,13,16,13,16,0,0
+Leakage addressed,leakage_addressed,5,6,5,6,0,0
+No probabilistic score or calibration,no_probabilistic_score_or_calibration,12,11,12,11,0,0
+"AR foundation model baseline, studies from 2024 (of 20)",ar_fm_from_2024,6,6,6,6,0,0
+Leakage-applicable studies (denominator),leakage_applicable,11,11,11,11,0,0

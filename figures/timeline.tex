@@ -1,0 +1,46 @@
+% Figure 1: timeline 2020--2026 (TikZ). One text size (\scriptsize = 8 pt), black text;
+% dot colors give the type of generation, as in the taxonomy figure.
+\definecolor{tAR}{HTML}{1F77B4}%
+\definecolor{tHY}{HTML}{2CA02C}%
+\definecolor{tFW}{HTML}{D62728}%
+\definecolor{tLM}{HTML}{9467BD}%
+\definecolor{tDR}{HTML}{7F7F7F}%
+\providecommand{\tdot}[1]{\raisebox{0.15ex}{\tikz[baseline=0pt]\fill[#1] (0,0.5ex) circle (1.5pt);}\hspace{0.35em}}%
+\begin{tikzpicture}[x=2.25cm, y=1cm, font=\scriptsize, text=black,
+    up/.style={text width=2.1cm, align=center, inner sep=1pt, anchor=south,
+               execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
+    down/.style={text width=2.15cm, align=left, inner sep=1pt, anchor=north,
+               execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
+    lane/.style={font=\scriptsize\itshape, anchor=west}]
+
+  % time axis
+  \draw[-{Latex[length=2mm]}, thick, black!70] (-0.45,0) -- (6.5,0);
+  \foreach \yr [count=\i from 0] in {2020,2021,2022,2023,2024,2025,2026} {
+    \draw[black!70] (\i,0.12) -- (\i,-0.12);
+    \node[font=\scriptsize\bfseries, fill=white, inner sep=1.5pt] at (\i,0) {\yr};
+  }
+
+  % lane titles
+  \node[lane] at (-0.45,2.35) {Diffusion and language modeling};
+  \node[lane] at (-0.45,-2.0) {Time series forecasting};
+
+  % upper lane: diffusion and language modelling
+  \node[up] at (0,0.3) {GPT-3\\[3pt] DDPM};
+  \node[up] at (1,0.3) {Discrete diffusion (D3PM)\\[3pt] Score-based SDEs};
+  \node[up] at (2,0.3) {Progressive distillation\\[3pt] Diffusion-LM};
+  \node[up] at (3,0.3) {Consistency models\\[3pt] Flow matching};
+  \node[up] at (4,0.3) {Rolling Diffusion\\[3pt] Diffusion Forcing\\[3pt] SEDD, MDLM};
+  \node[up] at (5,0.3) {Mercury\\[3pt] Block diffusion\\[3pt] LLaDA, Dream};
+  \node[up] at (6,0.3) {Uniform-state diffusion at scale};
+
+  % lower lane: forecasting models, one per line, dot = family
+  \node[down] at (0,-0.3) {\tdot{tAR}DeepAR \\[1pt] \tdot{tDR}N-BEATS};
+  \node[down] at (1,-0.3) {\tdot{tHY}TimeGrad \\[1pt] \tdot{tFW}CSDI};
+  \node[down] at (3,-0.3) {\tdot{tDR}PatchTST \\[1pt] \tdot{tDR}DLinear \\[1pt] \tdot{tFW}SSSD \\[1pt] \tdot{tFW}TimeDiff \\[1pt] \tdot{tFW}TSDiff \\[1pt] \tdot{tAR}LLMTime \\[1pt] \tdot{tAR}\textbf{Lag-Llama}};
+  \node[down] at (4,-0.3) {\tdot{tAR}\textbf{Chronos} \\[1pt] \tdot{tAR}\textbf{TimesFM} \\[1pt] \tdot{tDR}\textbf{Moirai} \\[1pt] \tdot{tAR}\textbf{Timer} \\[1pt] \tdot{tDR}\textbf{Chronos-Bolt} \\[1pt] \tdot{tFW}\textbf{TimeDiT} \\[1pt] \tdot{tFW}\textbf{UTSD}};
+  \node[down] at (5,-0.3) {\tdot{tHY}\textbf{GenCast} \\[1pt] \tdot{tHY}\textbf{Sundial} \\[1pt] \tdot{tAR}\textbf{Time-MoE} \\[1pt] \tdot{tAR}\textbf{Toto} \\[1pt] \tdot{tDR}\textbf{Chronos-2} \\[1pt] \tdot{tDR}\textbf{TiRex} \\[1pt] \tdot{tLM}LEAF \\[1pt] \tdot{tFW}\textbf{UoMo}};
+  \node[down] at (6,-0.3) {\tdot{tFW}\textbf{Aurora} \\[1pt] \tdot{tFW}\textbf{KiT} \\[1pt] \tdot{tAR}\textbf{TimesFM-3} \\[1pt] \tdot{tHY}CoGenCast \\[1pt] \tdot{tLM}Diffusion-LLM};
+
+  % legend
+  \node[font=\scriptsize, inner sep=0pt] at (3,-3.75) {\tdot{tAR}Autoregressive\hspace{1.2em}\tdot{tHY}Hybrid\hspace{1.2em}\tdot{tFW}Full-window diffusion\hspace{1.2em}\tdot{tLM}Language-model diffusion\hspace{1.2em}\tdot{tDR}Direct or masked (reference)};
+\end{tikzpicture}

@@ -1,0 +1,44 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.2}
+\caption{\textbf{Design dimensions of diffusion forecasters.} Each row is one dimension of the taxonomy; the options are not exclusive across rows, so every model has one entry per dimension. Foundation models are in bold.}
+\label{stab:taxonomy}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}p{4.2cm} L@{}}
+\toprule
+Dimension & Options & Representative models \\
+\midrule
+Type of generation & Hybrid (autoregressive + diffusion or flow) & TimeGrad, ScoreGrad, \textbf{GenCast}, \textbf{Sundial}, CoGenCast, ARMD \\
+ & Full-window diffusion or flow & CSDI, SSSD, TimeDiff, TSDiff, mr-Diff, Diffusion-TS, TMDM, \textbf{TimeDiT}, \textbf{UTSD}, \textbf{Aurora}, \textbf{UoMo}, \textbf{KiT} \\
+ & Language-model diffusion & LEAF, Diffusion-LLM, LTSM-DIFF \\
+\addlinespace
+Diffusion formulation & Discrete-time Gaussian (DDPM) & TimeGrad, CSDI, TimeDiff, TMDM, \textbf{TimeDiT} \\
+ & Continuous-time score (SDE) & ScoreGrad \\
+ & Flow matching & \textbf{Sundial}, \textbf{Aurora}, CoGenCast, \textbf{KiT}, TSFlow \\
+ & Discrete masked diffusion & LEAF \\
+\addlinespace
+Conditioning on history & Encoder features & TimeGrad, CSDI, \textbf{Sundial}, \textbf{Aurora} \\
+ & Prior or starting point & TMDM, TimeDiff \\
+ & Guidance at sampling & TSDiff, \textbf{TimeDiT} \\
+ & Language model or text & LTSM-DIFF, CoGenCast, \textbf{Aurora} \\
+\addlinespace
+Space of the noise & Raw values & TimeGrad, CSDI, TSDiff \\
+ & Decomposed or multi-resolution & Diffusion-TS, mr-Diff \\
+ & Patches & \textbf{TimeDiT}, \textbf{Sundial}, \textbf{Aurora} \\
+ & Tokens & LEAF \\
+ & Gridded fields & \textbf{GenCast} \\
+\addlinespace
+Denoiser backbone & Convolutional & TimeGrad \\
+ & Transformer & CSDI, Diffusion-TS, \textbf{TimeDiT} \\
+ & Small head on a transformer condition & \textbf{Sundial}, \textbf{Aurora} \\
+ & State-space layers & SSSD, TSDiff \\
+ & Graph transformer & \textbf{GenCast} \\
+ & Language model & LEAF, CoGenCast \\
+\addlinespace
+Scale and task & One dataset, forecasting & TimeDiff, mr-Diff, TMDM \\
+ & One dataset, forecasting and imputation or generation & CSDI, SSSD, TSDiff, Diffusion-TS \\
+ & Pretrained, general & \textbf{TimeDiT}, \textbf{UTSD}, \textbf{Sundial}, \textbf{Aurora} \\
+ & Pretrained, one domain & \textbf{GenCast}, \textbf{UoMo}, \textbf{KiT} \\
+\bottomrule
+\end{tabularx}
+\end{table}

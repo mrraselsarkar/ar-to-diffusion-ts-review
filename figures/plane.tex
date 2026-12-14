@@ -1,0 +1,48 @@
+% Figure 2: the time--noise plane (TikZ)
+\definecolor{tHY}{HTML}{2CA02C}%
+\definecolor{tFW}{HTML}{D62728}%
+\definecolor{tLM}{HTML}{9467BD}%
+\begin{tikzpicture}[x=0.5cm, y=0.5cm, font=\scriptsize,
+    arr/.style={-{Latex[length=1.6mm]}, thick, draw=#1},
+    darr/.style={arr=#1, dashed},
+    front/.style={thick, draw=#1},
+    ptitle/.style={font=\scriptsize},
+    pcap/.style={text width=3.3cm, align=center, anchor=north, font=\scriptsize}]
+
+  % ---- grids (5 forecast steps x 4 noise levels) ----
+  \foreach \o in {0, 7.5, 15, 22.5} {
+    \foreach \i in {0,...,5} \draw[black!25] (\o+\i,0) -- (\o+\i,4);
+    \foreach \j in {0,...,4} \draw[black!25] (\o,\j) -- (\o+5,\j);
+  }
+
+  % axis hints on the first panel
+  \node[anchor=east] at (-0.1,3.6) {noise};
+  \node[anchor=east] at (-0.1,0.4) {clean};
+
+  % ---- panel (a): per-step diffusion ----
+  \node[ptitle] at (2.5,5) {(a) Per-step diffusion};
+  \foreach \i in {0,...,4} \draw[arr=tHY] (\i+0.5,3.85) -- (\i+0.5,0.15);
+  \foreach \i/\n in {0/1,1/2,2/3,3/4,4/5} \node at (\i+0.5,-0.7) {\n};
+  \node[pcap] at (2.5,-1.5) {\textit{e.g.\ TimeGrad, GenCast}};
+
+  % ---- panel (b): full-window diffusion ----
+  \node[ptitle] at (10,5) {(b) Full-window diffusion};
+  \foreach \j in {3.5, 2.5, 1.5, 0.5} \draw[front=tFW] (7.5,\j) -- (12.5,\j);
+  \draw[arr=tFW] (7.0,3.85) -- (7.0,0.15);
+  \foreach \i in {0,...,4} \node at (7.5+\i+0.5,-0.7) {1};
+  \node[pcap] at (10,-1.5) {\textit{e.g.\ CSDI, TimeDiT}};
+
+  % ---- panel (c): diffusion forcing ----
+  \node[ptitle] at (17.5,5) {(c) Diffusion forcing};
+  \draw[front=tHY] (15,0) -- (20,4);
+  \draw[front=tHY, dashed, opacity=0.6] (16,0) -- (20,3.2);
+  \draw[front=tHY, dashed, opacity=0.35] (17,0) -- (20,2.4);
+  \foreach \i/\n in {0/1,1/2,2/3,3/4,4/5} \node at (15+\i+0.5,-0.7) {\n};
+  \node[pcap] at (17.5,-1.5) {\textit{e.g.\ Rolling Diffusion}};
+
+  % ---- panel (d): masked diffusion ----
+  \node[ptitle] at (25,5) {(d) Masked diffusion};
+  \foreach \i in {0,...,4} \draw[darr=tLM] (22.5+\i+0.5,3.85) -- (22.5+\i+0.5,0.15);
+  \foreach \i/\n in {0/3,1/1,2/5,3/2,4/4} \node at (22.5+\i+0.5,-0.7) {\n};
+  \node[pcap] at (25,-1.5) {\textit{e.g.\ LEAF, LLaDA}};
+\end{tikzpicture}

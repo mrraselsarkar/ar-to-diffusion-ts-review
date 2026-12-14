@@ -1,0 +1,388 @@
+{
+ "as_coded": {
+  "n": 28,
+  "pearson_r": 0.012552313967823931,
+  "pearson_p": 0.9494522308239864,
+  "fisher_ci95": [
+   -0.3622208873522542,
+   0.38383176656917706
+  ],
+  "bootstrap_ci95": [
+   -0.3314680847641975,
+   0.3491051943334923
+  ],
+  "spearman_rho": -0.009306584761515128,
+  "spearman_p": 0.9625120452152812,
+  "slope_pct_points_per_year": 0.10905824993569298,
+  "median_pct": 43.75,
+  "min_pct": 22.22222222222222,
+  "max_pct": 75.0,
+  "yearly": {
+   "2021": {
+    "n": 3,
+    "mean_pct": 39.58333333333333
+   },
+   "2022": {
+    "n": 1,
+    "mean_pct": 43.75
+   },
+   "2023": {
+    "n": 4,
+    "mean_pct": 45.3125
+   },
+   "2024": {
+    "n": 8,
+    "mean_pct": 41.66666666666667
+   },
+   "2025": {
+    "n": 7,
+    "mean_pct": 51.884920634920626
+   },
+   "2026": {
+    "n": 5,
+    "mean_pct": 35.55555555555556
+   }
+  },
+  "max_items_met": 6.0
+ },
+ "a_without_C5_C9": {
+  "n": 28,
+  "pearson_r": -0.2411494744286904,
+  "pearson_p": 0.21638100359108092,
+  "fisher_ci95": [
+   -0.563527364602901,
+   0.14497001584421487
+  ],
+  "bootstrap_ci95": [
+   -0.5419831956933274,
+   0.09841331372900487
+  ],
+  "spearman_rho": -0.26898169808600364,
+  "spearman_p": 0.16633101748717766,
+  "slope_pct_points_per_year": -2.6228967337510087,
+  "median_pct": 39.285714285714285,
+  "min_pct": 14.285714285714285,
+  "max_pct": 71.42857142857143,
+  "yearly": {
+   "2021": {
+    "n": 3,
+    "mean_pct": 45.23809523809524
+   },
+   "2022": {
+    "n": 1,
+    "mean_pct": 50.0
+   },
+   "2023": {
+    "n": 4,
+    "mean_pct": 48.214285714285715
+   },
+   "2024": {
+    "n": 8,
+    "mean_pct": 39.285714285714285
+   },
+   "2025": {
+    "n": 7,
+    "mean_pct": 47.95918367346939
+   },
+   "2026": {
+    "n": 5,
+    "mean_pct": 28.57142857142857
+   }
+  }
+ },
+ "b1_forecasting_first": {
+  "n": 24,
+  "pearson_r": 0.009769646775999556,
+  "pearson_p": 0.963862455793079,
+  "fisher_ci95": [
+   -0.39518450224548823,
+   0.4115444420442689
+  ],
+  "bootstrap_ci95": [
+   -0.3642999243225107,
+   0.36508006460680364
+  ],
+  "spearman_rho": -0.017708995139351043,
+  "spearman_p": 0.9345427126331043,
+  "slope_pct_points_per_year": 0.09209063108132416,
+  "median_pct": 41.31944444444444,
+  "min_pct": 22.22222222222222,
+  "max_pct": 75.0,
+  "yearly": {
+   "2021": {
+    "n": 2,
+    "mean_pct": 37.5
+   },
+   "2022": {
+    "n": 1,
+    "mean_pct": 43.75
+   },
+   "2023": {
+    "n": 3,
+    "mean_pct": 43.75
+   },
+   "2024": {
+    "n": 7,
+    "mean_pct": 42.26190476190476
+   },
+   "2025": {
+    "n": 6,
+    "mean_pct": 51.27314814814815
+   },
+   "2026": {
+    "n": 5,
+    "mean_pct": 35.55555555555556
+   }
+  },
+  "removed": [
+   "CSDI",
+   "DYffusion",
+   "Diffusion-TS",
+   "GenCast"
+  ]
+ },
+ "b2_forecasting_first_and_not_domain": {
+  "n": 23,
+  "pearson_r": 0.10061343052526434,
+  "pearson_p": 0.6478302812613032,
+  "fisher_ci95": [
+   -0.325070415485239,
+   0.49239449305319066
+  ],
+  "bootstrap_ci95": [
+   -0.2804053925244038,
+   0.4426045464325839
+  ],
+  "spearman_rho": 0.09974289875930965,
+  "spearman_p": 0.6506882113779877,
+  "slope_pct_points_per_year": 0.9308924129355781,
+  "median_pct": 43.75,
+  "min_pct": 22.22222222222222,
+  "max_pct": 75.0,
+  "yearly": {
+   "2021": {
+    "n": 2,
+    "mean_pct": 37.5
+   },
+   "2022": {
+    "n": 1,
+    "mean_pct": 43.75
+   },
+   "2023": {
+    "n": 3,
+    "mean_pct": 43.75
+   },
+   "2024": {
+    "n": 7,
+    "mean_pct": 42.26190476190476
+   },
+   "2025": {
+    "n": 6,
+    "mean_pct": 51.27314814814815
+   },
+   "2026": {
+    "n": 4,
+    "mean_pct": 38.88888888888889
+   }
+  },
+  "removed": [
+   "CSDI",
+   "DYffusion",
+   "Diffusion-TS",
+   "GenCast",
+   "KiT"
+  ]
+ },
+ "c_strict_C6": {
+  "n": 28,
+  "pearson_r": -0.09598324992629763,
+  "pearson_p": 0.6270636495294333,
+  "fisher_ci95": [
+   -0.4528442182950295,
+   0.2873846756355423
+  ],
+  "bootstrap_ci95": [
+   -0.3947675423880165,
+   0.21204153601543363
+  ],
+  "spearman_rho": -0.01071222691662068,
+  "spearman_p": 0.9568548181400979,
+  "slope_pct_points_per_year": -0.8949191685913284,
+  "median_pct": 41.31944444444444,
+  "min_pct": 11.11111111111111,
+  "max_pct": 66.66666666666666,
+  "yearly": {
+   "2021": {
+    "n": 3,
+    "mean_pct": 39.58333333333333
+   },
+   "2022": {
+    "n": 1,
+    "mean_pct": 43.75
+   },
+   "2023": {
+    "n": 4,
+    "mean_pct": 45.3125
+   },
+   "2024": {
+    "n": 8,
+    "mean_pct": 32.46527777777778
+   },
+   "2025": {
+    "n": 7,
+    "mean_pct": 48.11507936507936
+   },
+   "2026": {
+    "n": 5,
+    "mean_pct": 31.11111111111111
+   }
+  }
+ },
+ "d_a_b1_c_together": {
+  "n": 24,
+  "pearson_r": -0.3240229705282832,
+  "pearson_p": 0.1224292176567295,
+  "fisher_ci95": [
+   -0.6433301278204397,
+   0.09130867833409377
+  ],
+  "bootstrap_ci95": [
+   -0.5832969092341775,
+   0.010447403742465153
+  ],
+  "spearman_rho": -0.28292008446328154,
+  "spearman_p": 0.18037863286006814,
+  "slope_pct_points_per_year": -3.7709996425598633,
+  "median_pct": 35.714285714285715,
+  "min_pct": 0.0,
+  "max_pct": 71.42857142857143,
+  "yearly": {
+   "2021": {
+    "n": 2,
+    "mean_pct": 42.85714285714286
+   },
+   "2022": {
+    "n": 1,
+    "mean_pct": 50.0
+   },
+   "2023": {
+    "n": 3,
+    "mean_pct": 45.23809523809524
+   },
+   "2024": {
+    "n": 7,
+    "mean_pct": 28.57142857142857
+   },
+   "2025": {
+    "n": 6,
+    "mean_pct": 41.66666666666667
+   },
+   "2026": {
+    "n": 5,
+    "mean_pct": 22.857142857142858
+   }
+  }
+ },
+ "rules": {
+  "NOTE_B1": "secondary to|Generation paper|Spatiotemporal physics|ECMWF",
+  "NOTE_B2": "secondary to|Generation paper|Spatiotemporal physics|ECMWF|rank correlation|Proprietary",
+  "strict_C6": "year >= 2024: ar_fm; earlier: prob_ar"
+ },
+ "strict_C6": {
+  "met": 13,
+  "partly": 0,
+  "from_2023_or_earlier": {
+   "n": 8,
+   "prob_ar_Y": 7
+  },
+  "from_2024": {
+   "n": 20,
+   "ar_fm_Y": 6,
+   "prob_ar_Y_but_no_ar_fm": 11
+  },
+  "coded_met": 23
+ },
+ "checklist_rows": [
+  {
+   "item": "C1",
+   "coded_column": "crps",
+   "coded_met": 13,
+   "coded_partly": 1,
+   "applicable": 28
+  },
+  {
+   "item": "C2",
+   "coded_column": "joint",
+   "coded_met": 0,
+   "coded_partly": 0,
+   "applicable": 28
+  },
+  {
+   "item": "C3",
+   "coded_column": "calib",
+   "coded_met": 5,
+   "coded_partly": 0,
+   "applicable": 28
+  },
+  {
+   "item": "C4",
+   "coded_column": "naive",
+   "coded_met": 6,
+   "coded_partly": 0,
+   "applicable": 28
+  },
+  {
+   "item": "C5",
+   "coded_column": "direct",
+   "coded_met": 14,
+   "coded_partly": 1,
+   "applicable": 28
+  },
+  {
+   "item": "C6",
+   "coded_column": "prob_ar",
+   "coded_met": 23,
+   "coded_partly": 0,
+   "applicable": 28,
+   "strict_met": 13,
+   "strict_partly": 0
+  },
+  {
+   "item": "C7",
+   "coded_column": "seeds",
+   "coded_met": 13,
+   "coded_partly": 3,
+   "applicable": 28
+  },
+  {
+   "item": "C8",
+   "coded_column": "cost",
+   "coded_met": 14,
+   "coded_partly": 12,
+   "applicable": 28
+  },
+  {
+   "item": "C9",
+   "coded_column": "leak",
+   "coded_met": 5,
+   "coded_partly": 1,
+   "applicable": 11
+  }
+ ],
+ "cannot_be_made_strict_from_csv": {
+  "C1": "estimator of the CRPS and the number of samples were not coded",
+  "C3": "the audit accepted any interval coverage, PICP, QICE, PIT or rank histogram; the number of levels was not coded",
+  "C5": "NLinear and RLinear were accepted besides PatchTST and DLinear; the CSV does not say which one",
+  "C7": "any spread over seeds was accepted; intervals for differences between models were not coded",
+  "C8": "steps and wall-clock time were coded; the number of samples and of sequential calls were not",
+  "C2": "joint score: coding matches the wording (0 studies)",
+  "C4": "coding matches the wording",
+  "C9": "coding matches the wording for the 11 applicable studies; 'tested' versus 'stated' was not separated"
+ },
+ "environment": {
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "wall_time_s": 0.47
+ }
+}

@@ -1,0 +1,710 @@
+{
+ "rule": "Eligible when the cited work is a study or review from 2020 to 2026 that forecasts numerical time series with a diffusion, flow-matching, time series foundation or adapted language model, or benchmarks or reviews such models (the inclusion rule of prisma/protocol/screening_protocol.md). Judged from the title, venue and abstract of each work.",
+ "works": {
+  "salinas2020deepar": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "lim2021tft": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "zhou2021informer": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "nie2023patchtst": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "lim2021survey": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "benidis2022survey": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "wen2023transformers": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "bommasani2021opportunities": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "vaswani2017attention": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "brown2020gpt3": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "rasul2023lagllama": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "ansari2024chronos": {
+   "eligible": true,
+   "borderline": false,
+   "note": "time series foundation model"
+  },
+  "das2024timesfm": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "liu2024timer": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "shi2025timemoe": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "cohen2025toto": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "sohldickstein2015": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "ho2020ddpm": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "song2021sde": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "lipman2023flow": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "sahoo2024mdlm": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "nie2025llada": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "ye2025dream": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "price2025gencast": {
+   "eligible": true,
+   "borderline": false,
+   "note": "diffusion weather forecaster (gridded fields)"
+  },
+  "liu2025sundial": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "wu2026aurora": {
+   "eligible": true,
+   "borderline": false,
+   "note": "flow-matching foundation model"
+  },
+  "cao2024timedit": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "pei2025leaf": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "zhang2024llmts": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "liang2024fmsurvey": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "jin2024position": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "ye2026empowering": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "lin2023survey": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "meijer2024rise": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "yang2024survey": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "su2025survey": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "li2025dlmsurvey": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "yu2025dllmsurvey": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "chen2026varreview": {
+   "eligible": false,
+   "borderline": true,
+   "note": "broad review of AI forecasting that includes foundation and diffusion models"
+  },
+  "besher2026beyond": {
+   "eligible": false,
+   "borderline": true,
+   "note": "broad review of probabilistic forecasting that includes foundation models"
+  },
+  "adler2026calibration": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "decker2026calibration": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "meyer2025leakage": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "qiao2026time": {
+   "eligible": true,
+   "borderline": false,
+   "note": "benchmark of time series foundation models"
+  },
+  "li2026tsfmaudit": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "moghadasi2026latertest": {
+   "eligible": true,
+   "borderline": false,
+   "note": "evaluation of time series foundation models"
+  },
+  "hewamalage2023pitfalls": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "box1970": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "companion_benchmark": {
+   "eligible": false,
+   "borderline": false,
+   "note": "unpublished manuscript without a public record"
+  },
+  "ranzato2016sequence": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "bengio2015scheduled": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "bi2023pangu": {
+   "eligible": false,
+   "borderline": true,
+   "note": "machine-learning weather model trained on one reanalysis"
+  },
+  "oreshkin2020nbeats": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "zeng2023dlinear": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "taieb2012strategies": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "salimans2022progressive": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "song2023consistency": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "liu2023rectified": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "cheng2026cogencast": {
+   "eligible": true,
+   "borderline": false,
+   "note": "autoregressive-flow forecaster"
+  },
+  "zhang2026kit": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "tashiro2021csdi": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "kollovieh2023tsdiff": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "li2022diffusionlm": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "austin2021d3pm": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "hoogeboom2021argmax": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "campbell2022continuous": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "lou2024sedd": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "shi2024md4": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "wu2021autoformer": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "raffel2020t5": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "liu2025timerxl": {
+   "eligible": true,
+   "borderline": false,
+   "note": "time series foundation model"
+  },
+  "garza2023timegpt": {
+   "eligible": true,
+   "borderline": false,
+   "note": "time series foundation model"
+  },
+  "woo2024moirai": {
+   "eligible": true,
+   "borderline": false,
+   "note": "time series foundation model"
+  },
+  "aksu2024gifteval": {
+   "eligible": true,
+   "borderline": false,
+   "note": "benchmark of time series foundation models"
+  },
+  "goswami2024moment": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "ekambaram2024ttm": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "amazon2024chronosbolt": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "ansari2025chronos2": {
+   "eligible": true,
+   "borderline": false,
+   "note": "time series foundation model"
+  },
+  "google2025timesfm25": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "google2026timesfm3": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "liu2025moirai2": {
+   "eligible": true,
+   "borderline": false,
+   "note": "time series foundation model"
+  },
+  "auer2025tirex": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "gruver2023llmtime": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "radford2019gpt2": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "zhou2023gpt4ts": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "touvron2023llama": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "jin2024timellm": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "liu2024autotimes": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "tan2024lmuseful": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "rasul2021timegrad": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "yan2021scoregrad": {
+   "eligible": true,
+   "borderline": false,
+   "note": "score-based diffusion forecaster"
+  },
+  "chen2024forcing": {
+   "eligible": false,
+   "borderline": true,
+   "note": "general sequence diffusion model, forecasting not its main task"
+  },
+  "ruhe2024rolling": {
+   "eligible": false,
+   "borderline": true,
+   "note": "general sequence diffusion model, forecasting not its main task"
+  },
+  "gao2025armd": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "alcaraz2023sssd": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "shen2023timediff": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "shen2024mrdiff": {
+   "eligible": true,
+   "borderline": false,
+   "note": "diffusion forecaster"
+  },
+  "yuan2024diffusionts": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "li2024tmdm": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "ma2024utsd": {
+   "eligible": true,
+   "borderline": false,
+   "note": "diffusion foundation model"
+  },
+  "chai2024uomo": {
+   "eligible": true,
+   "borderline": false,
+   "note": "diffusion foundation model for mobile traffic"
+  },
+  "ghosh2026diffllm": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "shi2026ltsmdiff": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "kollovieh2025tsflow": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "elgazzar2025afm": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "ding2026simdiff": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "wu2025flame": {
+   "eligible": true,
+   "borderline": false,
+   "note": "flow-matching forecaster"
+  },
+  "yang2024gpd": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "wu2026auroracode": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "gong2025diffullama": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "liu2024moiraimoe": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "feng2025kairos": {
+   "eligible": true,
+   "borderline": false,
+   "note": "time series foundation model"
+  },
+  "hoo2025tabpfnts": {
+   "eligible": true,
+   "borderline": false,
+   "note": "pretrained foundation model applied to forecasting"
+  },
+  "arriola2025bd3lm": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "hoogeboom2022ardm": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "wu2023ardiffusion": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "zhang2024probts": {
+   "eligible": true,
+   "borderline": false,
+   "note": "benchmark that includes foundation and diffusion forecasters"
+  },
+  "gneiting2007scoring": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "prabhudesai2025datacon": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "wang2026blockwise": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "zheng2024mdmsecret": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "qiu2024tfb": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "adachi2025kernel": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "koochali2022crpssum": {
+   "eligible": false,
+   "borderline": true,
+   "note": "metric study that scores diffusion forecasters"
+  },
+  "bjerregard2021multivariate": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "ferro2014fair": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "zamo2018crps": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "pinson2013discrimination": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "scheuerer2015variogram": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "gneiting2007calibration": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "stankeviciute2021conformal": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "sahoo2026scaling": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "gama2014drift": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "alcaraz2023ecg": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "cachay2023dyffusion": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "fan2024mgtsd": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "li2022d3vae": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "feng2024ldt": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "liu2024ratd": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "ye2025nsdiff": {
+   "eligible": true,
+   "borderline": false,
+   "note": "in the map"
+  },
+  "page2021prisma": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (reporting guideline for systematic reviews)"
+  }
+ }
+}

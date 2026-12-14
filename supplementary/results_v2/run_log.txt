@@ -1,0 +1,43 @@
+# run log (v2), 2026-12-10T18:03:14+11:00
+python=c:/My PC/Renewable Energy Special issure/.venv/Scripts/python.exe
+$ python audit_counts_v2.py
+ "prob_ar_partial": 0,
+ "wall_clock_time": 18,
+ "wall_clock_partial": 0,
+ "sampling_steps": 21,
+ "sampling_steps_partial": 1,
+ "seeds": 13,
+ "seeds_partial": 3,
+ "leakage_applicable": 11,
+ "leakage_addressed": 5,
+ "leakage_partial": 1,
+ "no_probabilistic_score_or_calibration": 11,
+ "cost_both": 14,
+ "cost_one_or_partial": 12
+}
+{'Electricity': 19, 'Traffic': 16, 'ETT': 16, 'Solar': 14, 'Exchange': 13, 'Weather': 10, 'Wikipedia': 7, 'Taxi': 6} {'n': 6, 'studies': ['SSSD', 'TMDM', 'RATD', 'UoMo', 'NsDiff', 'Aurora']} ['MG-TSD'] {'2021': 3, '2022': 1, '2023': 4, '2024': 8, '2025': 7, '2026': 5}
+$ python audit_agreement.py
+drawn: ['NsDiff', 'D3VAE', 'TMDM', 'CSDI', 'UoMo', 'Diffusion-TS', 'TimeGrad', 'LDT']
+wrote 4 tables
+$ python make_audit_table.py
+CRPS-sum   Y= 8 P=1  TimeGrad, ScoreGrad, CSDI, TMDM, MG-TSD, LDT, TimeDiT, TSFlow  | partial: GenCast
+Joint      Y= 0 P=0  
+Calib.     Y= 5 P=0  DYffusion, TMDM, NsDiff, GenCast, CoGenCast
+Direct     Y=14 P=1  TimeDiff, mr-Diff, RATD, TimeDiT, UoMo, TSFlow, Sundial, ARMD, LEAF, CoGenCast, Diffusion-LLM, LTSM-DIFF, UTSD, Aurora  | partial: MG-TSD
+AR FM      Y= 6 P=0  TimeDiT, UoMo, Sundial, LEAF, KiT, Aurora
+Prob.\ AR  Y=23 P=0  TimeGrad, ScoreGrad, CSDI, D3VAE, SSSD, TimeDiff, TSDiff, mr-Diff, Diffusion-TS, TMDM, MG-TSD, LDT, TimeDiT, TSFlow, NsDiff, Sundial, ARMD, LEAF, CoGenCast, LTSM-DIFF, KiT, UTSD, Aurora
+Naive      Y= 6 P=0  TSDiff, UoMo, TSFlow, GenCast, Sundial, LEAF
+Time       Y=18 P=0  TimeDiff, TSDiff, DYffusion, mr-Diff, Diffusion-TS, MG-TSD, LDT, RATD, TimeDiT, UoMo, TSFlow, NsDiff, GenCast, Sundial, ARMD, CoGenCast, Diffusion-LLM, Aurora
+Steps      Y=21 P=1  TimeGrad, CSDI, D3VAE, SSSD, TimeDiff, TSDiff, DYffusion, mr-Diff, Diffusion-TS, TMDM, MG-TSD, RATD, TSFlow, NsDiff, GenCast, Sundial, ARMD, LEAF, CoGenCast, Diffusion-LLM, UTSD  | partial: ScoreGrad
+Seeds      Y=13 P=3  TimeGrad, ScoreGrad, CSDI, D3VAE, SSSD, TSDiff, DYffusion, Diffusion-TS, TMDM, MG-TSD, LDT, TSFlow, Diffusion-LLM  | partial: mr-Diff, TimeDiT, NsDiff
+Leak.      Y= 5 P=1  TimeDiT, GenCast, Sundial, KiT, Aurora  | partial: UoMo
+any CRPS or CRPS-sum: 16
+no probabilistic score or calibration at all: 11: SSSD, TimeDiff, mr-Diff, Diffusion-TS, UoMo, ARMD, LEAF, Diffusion-LLM, LTSM-DIFF, KiT, UTSD
+direct baseline among studies from 2024 on: 13/20
+AR FM baseline among studies from 2024 on: 6/20
+$ python make_audit_figure.py (figure audit.pdf)
+2024 mean 42% n=8
+2025 mean 52% n=7
+2026 mean 36% n=5
+$ python ../figures/make_primer.py
+wrote C:\My PC\Difussion\Difussion\paper1_review_v2\figures\primer.tex

@@ -1,0 +1,28 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\renewcommand{\arraystretch}{1.1}
+\caption{\textbf{Agreement between two codings of the appraisal.} Eight studies drawn at random were coded a second time without access to the first coding. Both codings were assisted by a large language model. Agreement is the share of items with the same code (reported, partly reported or not found); inapplicable items are excluded. Cohen's $\kappa$ is given where both codings vary within the item. The intervals are 95\% percentile intervals from 10{,}000 resamples of the eight studies.}
+\label{stab:auditagree}
+\begin{tabular}{@{}l r r r@{}}
+\toprule
+Item & Items compared & Agreement (\%) & Cohen's $\kappa$ \\
+\midrule
+Point metric & 8 & 62 & -- \\
+CRPS & 8 & 75 & 0.57 \\
+CRPS-sum & 8 & 88 & 0.78 \\
+Joint score & 8 & 100 & -- \\
+Calibration & 8 & 100 & 1.00 \\
+Direct baseline & 8 & 100 & 1.00 \\
+AR foundation model & 8 & 100 & 1.00 \\
+Probabilistic AR baseline & 8 & 100 & 1.00 \\
+Naive baseline & 8 & 100 & 1.00 \\
+Wall-clock time & 8 & 75 & 0.56 \\
+Sampling steps & 8 & 88 & 0.69 \\
+Seeds & 8 & 100 & 1.00 \\
+Leakage & 1 & 100 & -- \\
+\midrule
+All items & 97 & 90.7 [86.5, 95.0] & 0.83 [0.75, 0.91] \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,29 @@
+key,model,year,type,data,point,crps,crps_sum,joint,calib,direct,ar_fm,prob_ar,naive,runtime,steps,seeds,leak,note
+rasul2021timegrad,TimeGrad,2021,Hybrid,"Exchange, Solar, Electricity, Traffic, Taxi, Wikipedia",Y,Y,Y,N,N,N,N,Y,N,N,Y,Y,NA,Ranked by CRPS-sum; marginal CRPS and MSE only in the supplement
+yan2021scoregrad,ScoreGrad,2021,Hybrid,"Exchange, Solar, Electricity, Traffic, Taxi, Wikipedia",N,N,Y,N,N,N,N,Y,N,N,P,Y,NA,CRPS-sum only; steps behind the main table not stated
+tashiro2021csdi,CSDI,2021,Full-window,"Solar, Electricity, Traffic, Taxi, Wikipedia",Y,Y,Y,N,N,N,N,Y,N,N,Y,Y,NA,Forecasting secondary to imputation; baseline numbers quoted from earlier papers
+li2022d3vae,D3VAE,2022,Full-window,"Traffic, Electricity, Weather, Wind, ETT (short subsets)",Y,Y,N,N,N,N,N,Y,N,N,Y,Y,NA,"Series of at most 1,000 points and horizons of 8 to 64 steps"
+alcaraz2023sssd,SSSD,2023,Full-window,"Solar, ETTm1, PTB-XL",Y,N,N,N,N,N,N,Y,N,N,Y,Y,NA,Point metrics only for forecasting; one sample on ETTm1
+shen2023timediff,TimeDiff,2023,Full-window,"ETT, Electricity, Traffic, Weather, Exchange, Wind, NorPool, Caiso",Y,N,N,N,N,Y,N,Y,N,Y,Y,N,NA,"Point metrics only, on the mean of 10 samples"
+kollovieh2023tsdiff,TSDiff,2023,Full-window,"Solar, Electricity, Traffic, Exchange, M4, UberTLC, KDDCup, Wikipedia",N,Y,N,N,N,N,N,Y,Y,Y,Y,Y,NA,Univariate; CRPS approximated by quantile loss
+cachay2023dyffusion,DYffusion,2023,Hybrid,"SST, Navier--Stokes, spring mesh",Y,Y,N,N,Y,N,N,N,N,Y,Y,Y,NA,Spatiotemporal physics benchmarks; compared only with diffusion models and ensembles
+shen2024mrdiff,mr-Diff,2024,Full-window,"ETT, Electricity, Traffic, Weather, Exchange, Wind, NorPool, Caiso",Y,N,N,N,N,Y,N,Y,N,Y,Y,P,NA,Point metrics only; std for own model only
+yuan2024diffusionts,Diffusion-TS,2024,Full-window,"ETTh, Energy, Solar",Y,N,N,N,N,N,N,Y,N,Y,Y,Y,NA,Generation paper; forecasting on windows of 48 steps
+li2024tmdm,TMDM,2024,Full-window,"Exchange, ILI, ETTm2, Electricity, Traffic, Weather",Y,Y,Y,N,Y,N,N,Y,N,N,Y,Y,NA,PICP and QICE for calibration
+fan2024mgtsd,MG-TSD,2024,Hybrid,"Solar, Electricity, Traffic, Taxi, KDD-cup, Wikipedia",Y,N,Y,N,N,P,N,Y,N,Y,Y,Y,NA,PatchTST only in appendix point-metric tables; training time only
+feng2024ldt,LDT,2024,Full-window,"Solar, Electricity, Traffic, Taxi, Wikipedia",Y,N,Y,N,N,N,N,Y,N,Y,N,Y,NA,Latent diffusion over all variables
+liu2024ratd,RATD,2024,Full-window,"Exchange, Wind, Electricity, Weather, MIMIC-IV-ECG",Y,Y,N,N,N,Y,N,N,N,Y,Y,N,NA,Random train/test split of windows
+cao2024timedit,TimeDiT,2024,Full-window,"ETTh, Solar, Electricity, Traffic, Taxi, Exchange, PDE data",Y,Y,Y,N,N,Y,Y,Y,N,Y,N,P,Y,Zero-shot results set against full-shot baselines copied from other papers; std only in secondary tables
+chai2024uomo,UoMo,2025,Full-window,"Proprietary mobile traffic, 11 cities",Y,N,N,N,N,Y,Y,N,Y,Y,N,N,P,Point and distribution-distance metrics only
+kollovieh2025tsflow,TSFlow,2025,Full-window,"Electricity, Exchange, KDDCup, M4, Solar, Traffic, UberTLC, Wikipedia",N,Y,Y,N,N,Y,N,Y,Y,Y,Y,Y,NA,Univariate in the main text; CRPS-sum in the appendix
+ye2025nsdiff,NsDiff,2025,Full-window,"ETT, ECL, Exchange, ILI, Solar, Traffic",Y,Y,N,N,Y,N,N,Y,N,Y,Y,P,NA,Compared only with diffusion models; QICE for calibration
+price2025gencast,GenCast,2025,Hybrid,ERA5 global weather,Y,Y,P,N,Y,N,N,N,Y,Y,Y,N,Y,Compared with the ECMWF ensemble; CRPS of regional aggregates; spread--skill and rank histograms
+liu2025sundial,Sundial,2025,Hybrid,"ETT, ECL, Weather, GIFT-Eval, FEV",Y,Y,N,N,N,Y,Y,Y,Y,Y,Y,N,Y,Evaluated datasets excluded from pretraining; baseline numbers partly copied
+gao2025armd,ARMD,2025,Hybrid,"Solar, ETT, Exchange, Stock",Y,N,N,N,N,Y,N,Y,N,Y,Y,N,NA,"Each step outputs the whole window; deterministic sampling, scored as a point forecaster"
+pei2025leaf,LEAF,2025,LM diffusion,"Darts, Monash, ETT",Y,N,N,N,N,Y,Y,Y,Y,N,Y,N,N,Zero-shot LLaDA-8B; single forecast scored by MAE
+cheng2026cogencast,CoGenCast,2026,Hybrid,"ETT, Exchange, Wind, Solar, Time-MMD",Y,Y,N,N,Y,Y,N,Y,N,Y,Y,N,N,CRPS and QICE on 4 of 10 datasets against two diffusion models
+ghosh2026diffllm,Diffusion-LLM,2026,LM diffusion,"ETT, Weather, ECL",Y,N,N,N,N,Y,N,N,N,Y,Y,Y,N,Diffusion used only as a training regularizer; deterministic forecasts
+shi2026ltsmdiff,LTSM-DIFF,2026,LM diffusion,"ETT, Weather, ECL, Traffic",Y,N,N,N,N,Y,N,Y,N,N,N,N,N,Horizon-averaged MSE and MAE only
+zhang2026kit,KiT,2026,Full-window,Equity and crypto price bars,N,N,N,N,N,N,Y,Y,N,N,N,N,Y,Scored by rank correlation (IC) and backtests
+ma2024utsd,UTSD,2024,Full-window,"ETT, Electricity, Traffic, Weather",Y,N,N,N,N,Y,N,Y,N,N,Y,N,N,Probabilistic model scored by single-sample MSE and MAE; three repeats stated without spread
+wu2026aurora,Aurora,2026,Full-window,"Time-MMD, ETT, Weather, Electricity, Traffic, Solar, PEMS08, Wind, NYSE, Exchange, ILI, EPF, TFB",Y,P,N,N,N,Y,Y,Y,N,Y,N,N,Y,Zero-shot model set against few- and full-shot baselines; CRPS only on the ProbTS datasets

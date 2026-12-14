@@ -1,0 +1,57 @@
+\begin{landscape}
+\setlength{\LTcapwidth}{\textwidth}
+\fontsize{7}{8.2}\selectfont
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.0}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{2.1cm} c >{\raggedright\arraybackslash}p{5.6cm} >{\centering\arraybackslash}p{0.48cm}>{\centering\arraybackslash}p{0.48cm}>{\centering\arraybackslash}p{0.48cm}>{\centering\arraybackslash}p{0.48cm}>{\centering\arraybackslash}p{0.48cm}>{\centering\arraybackslash}p{0.48cm}>{\centering\arraybackslash}p{0.48cm}>{\centering\arraybackslash}p{0.48cm}>{\centering\arraybackslash}p{0.48cm}>{\centering\arraybackslash}p{0.48cm}>{\centering\arraybackslash}p{0.48cm}>{\centering\arraybackslash}p{0.48cm}>{\centering\arraybackslash}p{0.48cm} >{\raggedright\arraybackslash}p{7.3cm}@{}}
+\caption{\textbf{Appraisal of 28 diffusion and flow forecasting studies.} \checkmark: reported in the paper or its appendix. (\checkmark): partly reported, see the note. --: not found. Point: a point-error metric such as MSE or MAE. CRPS: the CRPS of individual series or steps. CRPS-sum: the CRPS of the sum over variables. Joint: a proper score for the joint forecast, such as the energy or variogram score. Calib.: interval coverage (PICP, QICE), a PIT or rank histogram or a spread--skill ratio. Direct: PatchTST, DLinear, NLinear or RLinear among the baselines. AR FM: a pretrained AR foundation model among the baselines. Prob.\ AR: a probabilistic AR baseline such as DeepAR or TimeGrad. Naive: a naive, seasonal naive or climatological forecast. Time: wall-clock training or sampling time. Steps: the number of sampling steps. Seeds: results over several training runs. Leak.: for studies that pretrain a model or build on a pretrained one, whether the overlap between pretraining and test data is addressed (blank otherwise). Appendix~\ref{snote:audit} describes the protocol.}
+\label{stab:audit}\\
+\toprule
+Study & Year & Data & \rotatebox{90}{Point} & \rotatebox{90}{CRPS} & \rotatebox{90}{CRPS-sum} & \rotatebox{90}{Joint} & \rotatebox{90}{Calib.} & \rotatebox{90}{Direct} & \rotatebox{90}{AR FM} & \rotatebox{90}{Prob.\ AR} & \rotatebox{90}{Naive} & \rotatebox{90}{Time} & \rotatebox{90}{Steps} & \rotatebox{90}{Seeds} & \rotatebox{90}{Leak.} & Note \\
+\midrule
+\endfirsthead
+\multicolumn{17}{@{}l}{\textit{Table~\ref{stab:audit} continued}}\\
+\toprule
+Study & Year & Data & \rotatebox{90}{Point} & \rotatebox{90}{CRPS} & \rotatebox{90}{CRPS-sum} & \rotatebox{90}{Joint} & \rotatebox{90}{Calib.} & \rotatebox{90}{Direct} & \rotatebox{90}{AR FM} & \rotatebox{90}{Prob.\ AR} & \rotatebox{90}{Naive} & \rotatebox{90}{Time} & \rotatebox{90}{Steps} & \rotatebox{90}{Seeds} & \rotatebox{90}{Leak.} & Note \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{17}{@{}l}{\textit{Hybrid: autoregressive over time, diffusion or flow at each step (incl.\ lead-time noise)}}\\
+ScoreGrad\cite{yan2021scoregrad} & 2021 & Exchange, Solar, Electricity, Traffic, Taxi, Wikipedia & -- & -- & \checkmark & -- & -- & -- & -- & \checkmark & -- & -- & (\checkmark) & \checkmark &  & CRPS-sum alone; steps behind the main table not stated \\
+TimeGrad\cite{rasul2021timegrad} & 2021 & Exchange, Solar, Electricity, Traffic, Taxi, Wikipedia & \checkmark & \checkmark & \checkmark & -- & -- & -- & -- & \checkmark & -- & -- & \checkmark & \checkmark &  & Ranked by CRPS-sum; marginal CRPS and MSE in the supplement alone \\
+DYffusion\cite{cachay2023dyffusion} & 2023 & SST, Navier--Stokes, spring mesh & \checkmark & \checkmark & -- & -- & \checkmark & -- & -- & -- & -- & \checkmark & \checkmark & \checkmark &  & Spatiotemporal physics benchmarks; compared with diffusion models and ensembles alone \\
+MG-TSD\cite{fan2024mgtsd} & 2024 & Solar, Electricity, Traffic, Taxi, KDD-cup, Wikipedia & \checkmark & -- & \checkmark & -- & -- & (\checkmark) & -- & \checkmark & -- & \checkmark & \checkmark & \checkmark &  & PatchTST in appendix point-metric tables alone; training time alone \\
+ARMD\cite{gao2025armd} & 2025 & Solar, ETT, Exchange, Stock & \checkmark & -- & -- & -- & -- & \checkmark & -- & \checkmark & -- & \checkmark & \checkmark & -- &  & Each step outputs the whole window; deterministic sampling, scored as a point forecaster \\
+GenCast\cite{price2025gencast} & 2025 & ERA5 global weather & \checkmark & \checkmark & (\checkmark) & -- & \checkmark & -- & -- & -- & \checkmark & \checkmark & \checkmark & -- & \checkmark & Compared with the ECMWF ensemble; CRPS of regional aggregates; spread--skill and rank histograms \\
+Sundial\cite{liu2025sundial} & 2025 & ETT, ECL, Weather, GIFT-Eval, FEV & \checkmark & \checkmark & -- & -- & -- & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & -- & \checkmark & Evaluated datasets excluded from pretraining; baseline numbers partly copied \\
+CoGenCast\cite{cheng2026cogencast} & 2026 & ETT, Exchange, Wind, Solar, Time-MMD & \checkmark & \checkmark & -- & -- & \checkmark & \checkmark & -- & \checkmark & -- & \checkmark & \checkmark & -- & -- & CRPS and QICE on 4 of 10 datasets against two diffusion models \\
+\addlinespace
+\multicolumn{17}{@{}l}{\textit{Full-window diffusion or flow}}\\
+CSDI\cite{tashiro2021csdi} & 2021 & Solar, Electricity, Traffic, Taxi, Wikipedia & \checkmark & \checkmark & \checkmark & -- & -- & -- & -- & \checkmark & -- & -- & \checkmark & \checkmark &  & Forecasting secondary to imputation; baseline numbers quoted from earlier papers \\
+D3VAE\cite{li2022d3vae} & 2022 & Traffic, Electricity, Weather, Wind, ETT (short subsets) & \checkmark & \checkmark & -- & -- & -- & -- & -- & \checkmark & -- & -- & \checkmark & \checkmark &  & Series of at most 1,000 points and horizons of 8 to 64 steps \\
+SSSD\cite{alcaraz2023sssd} & 2023 & Solar, ETTm1, PTB-XL & \checkmark & -- & -- & -- & -- & -- & -- & \checkmark & -- & -- & \checkmark & \checkmark &  & Point metrics alone for forecasting; one sample on ETTm1 \\
+TSDiff\cite{kollovieh2023tsdiff} & 2023 & Solar, Electricity, Traffic, Exchange, M4, UberTLC, KDDCup, Wikipedia & -- & \checkmark & -- & -- & -- & -- & -- & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark &  & Univariate; CRPS approximated by quantile loss \\
+TimeDiff\cite{shen2023timediff} & 2023 & ETT, Electricity, Traffic, Weather, Exchange, Wind, NorPool, Caiso & \checkmark & -- & -- & -- & -- & \checkmark & -- & \checkmark & -- & \checkmark & \checkmark & -- &  & Point metrics alone, on the mean of 10 samples \\
+Diffusion-TS\cite{yuan2024diffusionts} & 2024 & ETTh, Energy, Solar & \checkmark & -- & -- & -- & -- & -- & -- & \checkmark & -- & \checkmark & \checkmark & \checkmark &  & Generation paper; forecasting on windows of 48 steps \\
+LDT\cite{feng2024ldt} & 2024 & Solar, Electricity, Traffic, Taxi, Wikipedia & \checkmark & -- & \checkmark & -- & -- & -- & -- & \checkmark & -- & \checkmark & -- & \checkmark &  & Latent diffusion over all variables \\
+RATD\cite{liu2024ratd} & 2024 & Exchange, Wind, Electricity, Weather, MIMIC-IV-ECG & \checkmark & \checkmark & -- & -- & -- & \checkmark & -- & -- & -- & \checkmark & \checkmark & -- &  & Random train/test split of windows \\
+TMDM\cite{li2024tmdm} & 2024 & Exchange, ILI, ETTm2, Electricity, Traffic, Weather & \checkmark & \checkmark & \checkmark & -- & \checkmark & -- & -- & \checkmark & -- & -- & \checkmark & \checkmark &  & PICP and QICE for calibration \\
+TimeDiT\cite{cao2024timedit} & 2024 & ETTh, Solar, Electricity, Traffic, Taxi, Exchange, PDE data & \checkmark & \checkmark & \checkmark & -- & -- & \checkmark & \checkmark & \checkmark & -- & \checkmark & -- & (\checkmark) & \checkmark & Zero-shot results set against full-shot baselines copied from other papers; std in secondary tables alone \\
+UTSD\cite{ma2024utsd} & 2024 & ETT, Electricity, Traffic, Weather & \checkmark & -- & -- & -- & -- & \checkmark & -- & \checkmark & -- & -- & \checkmark & -- & -- & Probabilistic model scored by single-sample MSE and MAE; three repeats stated without spread \\
+mr-Diff\cite{shen2024mrdiff} & 2024 & ETT, Electricity, Traffic, Weather, Exchange, Wind, NorPool, Caiso & \checkmark & -- & -- & -- & -- & \checkmark & -- & \checkmark & -- & \checkmark & \checkmark & (\checkmark) &  & Point metrics alone; std for own model alone \\
+NsDiff\cite{ye2025nsdiff} & 2025 & ETT, ECL, Exchange, ILI, Solar, Traffic & \checkmark & \checkmark & -- & -- & \checkmark & -- & -- & \checkmark & -- & \checkmark & \checkmark & (\checkmark) &  & Compared with diffusion models alone; QICE for calibration \\
+TSFlow\cite{kollovieh2025tsflow} & 2025 & Electricity, Exchange, KDDCup, M4, Solar, Traffic, UberTLC, Wikipedia & -- & \checkmark & \checkmark & -- & -- & \checkmark & -- & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark &  & Univariate in the main text; CRPS-sum in the appendix \\
+UoMo\cite{chai2024uomo} & 2025 & Proprietary mobile traffic, 11 cities & \checkmark & -- & -- & -- & -- & \checkmark & \checkmark & -- & \checkmark & \checkmark & -- & -- & (\checkmark) & Point and distribution-distance metrics alone \\
+Aurora\cite{wu2026aurora} & 2026 & Time-MMD, ETT, Weather, Electricity, Traffic, Solar, PEMS08, Wind, NYSE, Exchange, ILI, EPF, TFB & \checkmark & (\checkmark) & -- & -- & -- & \checkmark & \checkmark & \checkmark & -- & \checkmark & -- & -- & \checkmark & Zero-shot model set against few- and full-shot baselines; CRPS on the ProbTS datasets alone \\
+KiT\cite{zhang2026kit} & 2026 & Equity and crypto price bars & -- & -- & -- & -- & -- & -- & \checkmark & \checkmark & -- & -- & -- & -- & \checkmark & Scored by rank correlation (IC) and backtests \\
+\addlinespace
+\multicolumn{17}{@{}l}{\textit{Language-model diffusion}}\\
+LEAF\cite{pei2025leaf} & 2025 & Darts, Monash, ETT & \checkmark & -- & -- & -- & -- & \checkmark & \checkmark & \checkmark & \checkmark & -- & \checkmark & -- & -- & Zero-shot LLaDA-8B; single forecast scored by MAE \\
+Diffusion-LLM\cite{ghosh2026diffllm} & 2026 & ETT, Weather, ECL & \checkmark & -- & -- & -- & -- & \checkmark & -- & -- & -- & \checkmark & \checkmark & \checkmark & -- & Diffusion used solely as a training regularizer; deterministic forecasts \\
+LTSM-DIFF\cite{shi2026ltsmdiff} & 2026 & ETT, Weather, ECL, Traffic & \checkmark & -- & -- & -- & -- & \checkmark & -- & \checkmark & -- & -- & -- & -- & -- & Horizon-averaged MSE and MAE alone \\
+\addlinespace
+\midrule
+\multicolumn{3}{@{}l}{Studies with the item (of 28; Leak.: of 11)} & 24 & 13 & 8 & 0 & 5 & 14 & 6 & 23 & 6 & 18 & 21 & 13 & 5 & \\
+\end{longtable}
+\end{landscape}

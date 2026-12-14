@@ -1,0 +1,10 @@
+item,coded_column,coded_met,coded_partly,applicable,strict_met,strict_partly
+C1,crps,13,1,28,,
+C2,joint,0,0,28,,
+C3,calib,5,0,28,,
+C4,naive,6,0,28,,
+C5,direct,14,1,28,,
+C6,prob_ar,23,0,28,13.0,0.0
+C7,seeds,13,3,28,,
+C8,cost,14,12,28,,
+C9,leak,5,1,11,,

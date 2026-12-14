@@ -1,0 +1,22 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\renewcommand{\arraystretch}{1.1}
+\caption{\textbf{Checklist items as coded and under the checklist wording.} Counts are studies that met the item (partly met in parentheses). The strict count follows the wording of the checklist where the coding file allows it; otherwise the item would need recoding from the papers.}
+\label{stab:auditstrict}
+\begin{tabularx}{\textwidth}{@{}l >{\raggedright\arraybackslash}p{4.6cm} r >{\raggedright\arraybackslash}X@{}}
+\toprule
+Item & Coded as & Met as coded & Strict reading \\
+\midrule
+C1 & CRPS or quantile loss of individual series; estimator and sample count not coded & 13 (1) & Not recoded; at most the coded count, because the estimator and the number of samples are not in the data \\
+C2 & Proper score of the joint forecast & 0 & 0; stays 0 under any stricter reading \\
+C3 & Any interval coverage, PICP, QICE, PIT or rank histogram or spread--skill ratio & 5 & Not recoded; at most the coded count, because the number of levels is not in the data \\
+C4 & Naive, seasonal naive or climatological forecast & 6 & at most 6; whether the forecast was probabilistic was not coded \\
+C5 & PatchTST, DLinear, NLinear or RLinear & 14 (1) & Not recoded; at most the coded count, because NLinear and RLinear are not separated from PatchTST and DLinear \\
+C6 & Any probabilistic AR baseline such as DeepAR or TimeGrad & 23 & 13: a pretrained AR FM for the 20 studies from 2024 (6 met) and a probabilistic AR baseline for the 8 earlier ones (7 met) \\
+C7 & Any spread over several seeds & 13 (3) & Not recoded; at most the coded count, because intervals for differences between models are not in the data \\
+C8 & Sampling steps and wall-clock time both reported & 14 (12) & Not recoded; at most the coded count, because the number of samples and of sequential calls are not in the data \\
+C9 & Overlap of pretraining and test data addressed, 11 studies & 5 (1) of 11 & at most 5 (1) of 11; testing was not separated from stating that data were excluded \\
+\bottomrule
+\end{tabularx}
+\end{table}

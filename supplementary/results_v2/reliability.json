@@ -1,0 +1,597 @@
+{
+ "studies_double_coded": [
+  "TimeGrad",
+  "CSDI",
+  "D3VAE",
+  "Diffusion-TS",
+  "TMDM",
+  "LDT",
+  "UoMo",
+  "NsDiff"
+ ],
+ "n_items_compared": 97,
+ "n_agree": 88,
+ "agreement_pct": 90.72164948453609,
+ "kappa": 0.829758190327613,
+ "disagreements": 9,
+ "disagreements_first_more_generous": 8,
+ "disagreements_second_more_generous": 1,
+ "sign_test_two_sided_exact_p": 0.0390625,
+ "P_codes_used": {
+  "first": 2,
+  "second": 8
+ },
+ "bootstrap": {
+  "B": 10000,
+  "seed": 20261,
+  "resampling_unit": "study (8 clusters)",
+  "agreement_pct": 90.72164948453609,
+  "agreement_ci95_pct": [
+   86.45833333333334,
+   95.0
+  ],
+  "agreement_boot_mean_pct": 90.70075459625915,
+  "kappa": 0.8297581903276131,
+  "kappa_ci95": [
+   0.7536876973923052,
+   0.9090909090909091
+  ],
+  "kappa_undefined_resamples": 0,
+  "kappa_boot_mean": 0.8295197498542898
+ },
+ "per_study_agreement": [
+  {
+   "study": "TimeGrad",
+   "items": 12,
+   "agree": 10
+  },
+  {
+   "study": "CSDI",
+   "items": 12,
+   "agree": 10
+  },
+  {
+   "study": "D3VAE",
+   "items": 12,
+   "agree": 12
+  },
+  {
+   "study": "Diffusion-TS",
+   "items": 12,
+   "agree": 11
+  },
+  {
+   "study": "TMDM",
+   "items": 12,
+   "agree": 11
+  },
+  {
+   "study": "LDT",
+   "items": 12,
+   "agree": 11
+  },
+  {
+   "study": "UoMo",
+   "items": 13,
+   "agree": 13
+  },
+  {
+   "study": "NsDiff",
+   "items": 12,
+   "agree": 10
+  }
+ ],
+ "per_item": [
+  {
+   "item": "point",
+   "n": 8,
+   "agree": 5,
+   "agreement_pct": 62.5,
+   "both_codings_vary": false,
+   "kappa": NaN,
+   "first_codes": "Y",
+   "second_codes": "NPY"
+  },
+  {
+   "item": "crps",
+   "n": 8,
+   "agree": 6,
+   "agreement_pct": 75.0,
+   "both_codings_vary": true,
+   "kappa": 0.5675675675675675,
+   "first_codes": "NY",
+   "second_codes": "NPY"
+  },
+  {
+   "item": "crps_sum",
+   "n": 8,
+   "agree": 7,
+   "agreement_pct": 87.5,
+   "both_codings_vary": true,
+   "kappa": 0.7777777777777778,
+   "first_codes": "NY",
+   "second_codes": "NPY"
+  },
+  {
+   "item": "joint",
+   "n": 8,
+   "agree": 8,
+   "agreement_pct": 100.0,
+   "both_codings_vary": false,
+   "kappa": NaN,
+   "first_codes": "N",
+   "second_codes": "N"
+  },
+  {
+   "item": "calib",
+   "n": 8,
+   "agree": 8,
+   "agreement_pct": 100.0,
+   "both_codings_vary": true,
+   "kappa": 1.0,
+   "first_codes": "NY",
+   "second_codes": "NY"
+  },
+  {
+   "item": "direct",
+   "n": 8,
+   "agree": 8,
+   "agreement_pct": 100.0,
+   "both_codings_vary": true,
+   "kappa": 1.0,
+   "first_codes": "NY",
+   "second_codes": "NY"
+  },
+  {
+   "item": "ar_fm",
+   "n": 8,
+   "agree": 8,
+   "agreement_pct": 100.0,
+   "both_codings_vary": true,
+   "kappa": 1.0,
+   "first_codes": "NY",
+   "second_codes": "NY"
+  },
+  {
+   "item": "prob_ar",
+   "n": 8,
+   "agree": 8,
+   "agreement_pct": 100.0,
+   "both_codings_vary": true,
+   "kappa": 1.0,
+   "first_codes": "NY",
+   "second_codes": "NY"
+  },
+  {
+   "item": "naive",
+   "n": 8,
+   "agree": 8,
+   "agreement_pct": 100.0,
+   "both_codings_vary": true,
+   "kappa": 1.0,
+   "first_codes": "NY",
+   "second_codes": "NY"
+  },
+  {
+   "item": "runtime",
+   "n": 8,
+   "agree": 6,
+   "agreement_pct": 75.0,
+   "both_codings_vary": true,
+   "kappa": 0.5555555555555556,
+   "first_codes": "NY",
+   "second_codes": "NPY"
+  },
+  {
+   "item": "steps",
+   "n": 8,
+   "agree": 7,
+   "agreement_pct": 87.5,
+   "both_codings_vary": true,
+   "kappa": 0.6923076923076923,
+   "first_codes": "NY",
+   "second_codes": "NPY"
+  },
+  {
+   "item": "seeds",
+   "n": 8,
+   "agree": 8,
+   "agreement_pct": 100.0,
+   "both_codings_vary": true,
+   "kappa": 1.0,
+   "first_codes": "NPY",
+   "second_codes": "NPY"
+  },
+  {
+   "item": "leak",
+   "n": 1,
+   "agree": 1,
+   "agreement_pct": 100.0,
+   "both_codings_vary": false,
+   "kappa": NaN,
+   "first_codes": "P",
+   "second_codes": "P"
+  }
+ ],
+ "seed_2026_reproduction": {
+  "target_set": [
+   "TimeGrad",
+   "CSDI",
+   "D3VAE",
+   "Diffusion-TS",
+   "TMDM",
+   "LDT",
+   "UoMo",
+   "NsDiff"
+  ],
+  "variants_tried": 24,
+  "reproduced": [
+   "csv order (28 rows): default_rng(2026).choice(28, 8, replace=False)"
+  ],
+  "best_overlap": 8,
+  "trials": [
+   {
+    "variant": "csv order (28 rows): RandomState(2026).choice(28, 8, replace=False)",
+    "drawn": [
+     "GenCast",
+     "CoGenCast",
+     "LEAF",
+     "mr-Diff",
+     "UoMo",
+     "D3VAE",
+     "MG-TSD",
+     "TMDM"
+    ],
+    "same_set": false,
+    "n_overlap": 3
+   },
+   {
+    "variant": "csv order (28 rows): default_rng(2026).choice(28, 8, replace=False)",
+    "drawn": [
+     "NsDiff",
+     "D3VAE",
+     "TMDM",
+     "CSDI",
+     "UoMo",
+     "Diffusion-TS",
+     "TimeGrad",
+     "LDT"
+    ],
+    "same_set": true,
+    "n_overlap": 8
+   },
+   {
+    "variant": "csv order (28 rows): RandomState(2026).permutation(28)[:8]",
+    "drawn": [
+     "GenCast",
+     "CoGenCast",
+     "LEAF",
+     "mr-Diff",
+     "UoMo",
+     "D3VAE",
+     "MG-TSD",
+     "TMDM"
+    ],
+    "same_set": false,
+    "n_overlap": 3
+   },
+   {
+    "variant": "csv order (28 rows): default_rng(2026).permutation(28)[:8]",
+    "drawn": [
+     "GenCast",
+     "Diffusion-LLM",
+     "LDT",
+     "LEAF",
+     "Diffusion-TS",
+     "MG-TSD",
+     "D3VAE",
+     "TimeGrad"
+    ],
+    "same_set": false,
+    "n_overlap": 4
+   },
+   {
+    "variant": "csv order (28 rows): RandomState(2026).choice(28, 8, replace=True) unique",
+    "drawn": [
+     "ScoreGrad",
+     "TSDiff",
+     "UTSD",
+     "LTSM-DIFF",
+     "RATD",
+     "ARMD",
+     "Sundial"
+    ],
+    "same_set": false,
+    "n_overlap": 0
+   },
+   {
+    "variant": "csv order (28 rows): random.seed(2026); random.sample(range(28), 8)",
+    "drawn": [
+     "D3VAE",
+     "TMDM",
+     "TSFlow",
+     "KiT",
+     "ARMD",
+     "Aurora",
+     "DYffusion",
+     "Sundial"
+    ],
+    "same_set": false,
+    "n_overlap": 2
+   },
+   {
+    "variant": "alphabetical by model: RandomState(2026).choice(28, 8, replace=False)",
+    "drawn": [
+     "SSSD",
+     "TimeGrad",
+     "TimeDiT",
+     "GenCast",
+     "NsDiff",
+     "CSDI",
+     "LEAF",
+     "LDT"
+    ],
+    "same_set": false,
+    "n_overlap": 4
+   },
+   {
+    "variant": "alphabetical by model: default_rng(2026).choice(28, 8, replace=False)",
+    "drawn": [
+     "ScoreGrad",
+     "CSDI",
+     "LDT",
+     "CoGenCast",
+     "NsDiff",
+     "KiT",
+     "ARMD",
+     "LTSM-DIFF"
+    ],
+    "same_set": false,
+    "n_overlap": 3
+   },
+   {
+    "variant": "alphabetical by model: RandomState(2026).permutation(28)[:8]",
+    "drawn": [
+     "SSSD",
+     "TimeGrad",
+     "TimeDiT",
+     "GenCast",
+     "NsDiff",
+     "CSDI",
+     "LEAF",
+     "LDT"
+    ],
+    "same_set": false,
+    "n_overlap": 4
+   },
+   {
+    "variant": "alphabetical by model: default_rng(2026).permutation(28)[:8]",
+    "drawn": [
+     "SSSD",
+     "TMDM",
+     "LTSM-DIFF",
+     "TimeDiT",
+     "KiT",
+     "LEAF",
+     "CSDI",
+     "ARMD"
+    ],
+    "same_set": false,
+    "n_overlap": 2
+   },
+   {
+    "variant": "alphabetical by model: RandomState(2026).choice(28, 8, replace=True) unique",
+    "drawn": [
+     "Aurora",
+     "Diffusion-TS",
+     "UoMo",
+     "TSDiff",
+     "MG-TSD",
+     "TimeDiff",
+     "Sundial"
+    ],
+    "same_set": false,
+    "n_overlap": 2
+   },
+   {
+    "variant": "alphabetical by model: random.seed(2026); random.sample(range(28), 8)",
+    "drawn": [
+     "CSDI",
+     "LDT",
+     "RATD",
+     "TSFlow",
+     "TimeDiff",
+     "UTSD",
+     "DYffusion",
+     "Sundial"
+    ],
+    "same_set": false,
+    "n_overlap": 2
+   },
+   {
+    "variant": "sorted by year then model: RandomState(2026).choice(28, 8, replace=False)",
+    "drawn": [
+     "LEAF",
+     "UoMo",
+     "TSFlow",
+     "Diffusion-TS",
+     "mr-Diff",
+     "D3VAE",
+     "RATD",
+     "MG-TSD"
+    ],
+    "same_set": false,
+    "n_overlap": 3
+   },
+   {
+    "variant": "sorted by year then model: default_rng(2026).choice(28, 8, replace=False)",
+    "drawn": [
+     "GenCast",
+     "D3VAE",
+     "MG-TSD",
+     "TimeGrad",
+     "mr-Diff",
+     "LDT",
+     "CSDI",
+     "TMDM"
+    ],
+    "same_set": false,
+    "n_overlap": 5
+   },
+   {
+    "variant": "sorted by year then model: RandomState(2026).permutation(28)[:8]",
+    "drawn": [
+     "LEAF",
+     "UoMo",
+     "TSFlow",
+     "Diffusion-TS",
+     "mr-Diff",
+     "D3VAE",
+     "RATD",
+     "MG-TSD"
+    ],
+    "same_set": false,
+    "n_overlap": 3
+   },
+   {
+    "variant": "sorted by year then model: default_rng(2026).permutation(28)[:8]",
+    "drawn": [
+     "LEAF",
+     "Aurora",
+     "TMDM",
+     "TSFlow",
+     "LDT",
+     "RATD",
+     "D3VAE",
+     "CSDI"
+    ],
+    "same_set": false,
+    "n_overlap": 4
+   },
+   {
+    "variant": "sorted by year then model: RandomState(2026).choice(28, 8, replace=True) unique",
+    "drawn": [
+     "ScoreGrad",
+     "TSDiff",
+     "KiT",
+     "CoGenCast",
+     "TimeDiT",
+     "Sundial",
+     "NsDiff"
+    ],
+    "same_set": false,
+    "n_overlap": 1
+   },
+   {
+    "variant": "sorted by year then model: random.seed(2026); random.sample(range(28), 8)",
+    "drawn": [
+     "D3VAE",
+     "MG-TSD",
+     "ARMD",
+     "Diffusion-LLM",
+     "Sundial",
+     "LTSM-DIFF",
+     "TimeDiff",
+     "NsDiff"
+    ],
+    "same_set": false,
+    "n_overlap": 2
+   },
+   {
+    "variant": "csv order without UTSD and Aurora (26 rows): RandomState(2026).choice(26, 8, replace=False)",
+    "drawn": [
+     "LEAF",
+     "NsDiff",
+     "TMDM",
+     "D3VAE",
+     "TSFlow",
+     "mr-Diff",
+     "LTSM-DIFF",
+     "UoMo"
+    ],
+    "same_set": false,
+    "n_overlap": 4
+   },
+   {
+    "variant": "csv order without UTSD and Aurora (26 rows): default_rng(2026).choice(26, 8, replace=False)",
+    "drawn": [
+     "TSFlow",
+     "D3VAE",
+     "Diffusion-TS",
+     "ScoreGrad",
+     "TimeDiT",
+     "mr-Diff",
+     "TimeGrad",
+     "MG-TSD"
+    ],
+    "same_set": false,
+    "n_overlap": 3
+   },
+   {
+    "variant": "csv order without UTSD and Aurora (26 rows): RandomState(2026).permutation(26)[:8]",
+    "drawn": [
+     "LEAF",
+     "NsDiff",
+     "TMDM",
+     "D3VAE",
+     "TSFlow",
+     "mr-Diff",
+     "LTSM-DIFF",
+     "UoMo"
+    ],
+    "same_set": false,
+    "n_overlap": 4
+   },
+   {
+    "variant": "csv order without UTSD and Aurora (26 rows): default_rng(2026).permutation(26)[:8]",
+    "drawn": [
+     "LEAF",
+     "LDT",
+     "CoGenCast",
+     "Diffusion-TS",
+     "D3VAE",
+     "ARMD",
+     "NsDiff",
+     "TimeGrad"
+    ],
+    "same_set": false,
+    "n_overlap": 5
+   },
+   {
+    "variant": "csv order without UTSD and Aurora (26 rows): RandomState(2026).choice(26, 8, replace=True) unique",
+    "drawn": [
+     "ScoreGrad",
+     "TSDiff",
+     "LTSM-DIFF",
+     "RATD",
+     "ARMD",
+     "Sundial",
+     "TimeDiff"
+    ],
+    "same_set": false,
+    "n_overlap": 0
+   },
+   {
+    "variant": "csv order without UTSD and Aurora (26 rows): random.seed(2026); random.sample(range(26), 8)",
+    "drawn": [
+     "D3VAE",
+     "TMDM",
+     "TSFlow",
+     "Diffusion-LLM",
+     "ARMD",
+     "KiT",
+     "DYffusion",
+     "NsDiff"
+    ],
+    "same_set": false,
+    "n_overlap": 3
+   }
+  ]
+ },
+ "environment": {
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "wall_time_s": 0.53
+ }
+}

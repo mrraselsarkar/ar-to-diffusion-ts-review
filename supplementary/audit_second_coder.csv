@@ -1,0 +1,9 @@
+model,point,crps,crps_sum,joint,calib,direct,ar_fm,prob_ar,naive,runtime,steps,seeds,leak
+TimeGrad,N,N,Y,N,N,N,N,Y,N,N,Y,Y,NA
+CSDI,P,P,Y,N,N,N,N,Y,N,N,Y,Y,NA
+D3VAE,Y,Y,N,N,N,N,N,Y,N,N,Y,Y,NA
+Diffusion-TS,Y,N,N,N,N,N,N,Y,N,N,Y,Y,NA
+TMDM,Y,Y,P,N,Y,N,N,Y,N,N,Y,Y,NA
+LDT,Y,N,Y,N,N,N,N,Y,N,Y,P,Y,NA
+UoMo,Y,N,N,N,N,Y,Y,N,Y,Y,N,N,P
+NsDiff,P,Y,N,N,Y,N,N,Y,N,P,Y,P,NA

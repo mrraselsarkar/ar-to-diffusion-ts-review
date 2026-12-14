@@ -1,0 +1,68 @@
+% PRISMA 2020 checklist (Table A.2). Written by hand; the locations use \ref, so the numbers follow the document.
+{\scriptsize
+\renewcommand{\arraystretch}{1.15}
+\begin{xltabular}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.5cm} >{\raggedright\arraybackslash}p{0.65cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{5.6cm}@{}}
+\caption{\textbf{PRISMA 2020 checklist.} Each item names the part of this paper that reports it. Items of a systematic review that were not done are marked as such.}
+\label{stab:prisma}\\
+\toprule
+Section and topic & Item & Checklist item & Location and remarks \\
+\midrule
+\endfirsthead
+\multicolumn{4}{@{}l}{\textit{Table~\ref{stab:prisma}, continued}}\\
+\toprule
+Section and topic & Item & Checklist item & Location and remarks \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\multicolumn{4}{@{}l}{\textit{Title}}\\
+Title & 1 & Identify the report as a systematic review. & Not done. The title names a review, and Section~\ref{sec:method} states that it combines a systematic map with a narrative synthesis. \\
+\multicolumn{4}{@{}l}{\textit{Abstract}}\\
+Abstract & 2 & Report an abstract that follows the PRISMA 2020 for Abstracts checklist. & Partly done. The abstract gives the search, the size of the map and its main finding. \\
+\multicolumn{4}{@{}l}{\textit{Introduction}}\\
+Rationale & 3 & Describe the rationale for the review in the context of existing knowledge. & Section~\ref{sec:intro}. \\
+Objectives & 4 & State the objectives or questions of the review. & Section~\ref{sec:intro}, research questions RQ1 to RQ3. \\
+\multicolumn{4}{@{}l}{\textit{Methods}}\\
+Eligibility criteria & 5 & Specify the inclusion and exclusion criteria and how studies were grouped for the syntheses. & Section~\ref{sec:method}, \textit{Screening and coding} and \textit{Study selection}. \\
+Information sources & 6 & Specify all sources searched or consulted and the date each was last searched. & Section~\ref{sec:method}: an open index of scholarly works searched on 14 December 2026. Conference proceedings and the reference lists of surveys were consulted as well. \\
+Search strategy & 7 & Present the full search strategies with their filters and limits. & Section~\ref{sec:method} gives the full query. The released code holds the query address, which names the index. \\
+Selection process & 8 & Specify how records were screened, by how many reviewers, whether independently and with which automation tools. & Section~\ref{sec:method}: a large language model screened all records against a written protocol. A blind second pass covered 300 records. \\
+Data collection process & 9 & Specify how data were collected from reports, by how many reviewers and with which tools. & Map codes: Section~\ref{sec:method}. Appraisal: Appendix~\ref{snote:audit}, coded with language-model assistance and coded twice for eight studies. \\
+Data items & 10a & List and define all outcomes for which data were sought. & Map: study kind, model family, pretraining and domain. Appraisal: the items of Appendix~\ref{snote:audit}. \\
+ & 10b & List and define all other variables for which data were sought. & Year of publication and publisher library, both from the index. \\
+Study risk of bias assessment & 11 & Specify the methods used to assess risk of bias in the included studies. & Not done. The appraisal items describe reporting practice and are not a risk-of-bias assessment. \\
+Effect measures & 12 & Specify the effect measures used in the synthesis. & Not done. No effects were pooled. \\
+Synthesis methods & 13a & Describe how studies were chosen for each synthesis. & Section~\ref{sec:method}: the groups of Table~\ref{tab:map}, the models of Table~\ref{tab:models} and the appraisal sample. \\
+ & 13b & Describe how data were prepared for presentation or synthesis. & Counts by model family and year, without conversions. \\
+ & 13c & Describe how results were tabulated or displayed. & Fig.~\ref{fig:prisma}, Tables~\ref{tab:map} and~\ref{tab:models} and Fig.~\ref{fig:audit}. \\
+ & 13d & Describe the methods of synthesis and their rationale. & Narrative synthesis with counts. No meta-analysis. \\
+ & 13e & Describe methods to explore heterogeneity among study results. & Not done. \\
+ & 13f & Describe sensitivity analyses. & Recall check in Section~\ref{sec:method}. Sensitivity of the appraisal counts in Appendix~\ref{snote:audit}. \\
+Reporting bias assessment & 14 & Describe methods to assess the risk of bias due to missing results. & Not done. \\
+Certainty assessment & 15 & Describe methods to assess certainty in the body of evidence. & Not done. \\
+\multicolumn{4}{@{}l}{\textit{Results}}\\
+Study selection & 16a & Describe the results of the search and selection, ideally with a flow diagram. & Fig.~\ref{fig:prisma}, Sections~\ref{sec:intro} and~\ref{sec:method}. \\
+ & 16b & Cite studies that seem to meet the criteria but were excluded, and explain why. & Partly done. Fig.~\ref{fig:prisma} counts the reasons for exclusion. The released decision file gives the reason for each excluded record. \\
+Study characteristics & 17 & Cite each included study and present its characteristics. & Tables~\ref{tab:models} and~\ref{stab:taxonomy} for the listed models and Table~\ref{stab:audit} for the appraised studies. The decision file lists the studies of the map. \\
+Risk of bias in studies & 18 & Present assessments of risk of bias for each included study. & Not done. \\
+Results of individual studies & 19 & Present the results of each included study. & Table~\ref{stab:audit} gives the appraisal codes of each study. \\
+Results of syntheses & 20a & Summarize the characteristics of the contributing studies. & Section~\ref{sec:method} for the map and Section~\ref{sec:audit} for the appraisal. \\
+ & 20b & Present the results of all statistical syntheses. & Not done. The review reports counts without pooled estimates. \\
+ & 20c & Present investigations of possible causes of heterogeneity. & Not done. \\
+ & 20d & Present the results of sensitivity analyses. & Section~\ref{sec:method} and Appendix~\ref{snote:audit}. \\
+Reporting biases & 21 & Present assessments of risk of bias due to missing results. & Not done. \\
+Certainty of evidence & 22 & Present assessments of certainty in the body of evidence. & Not done. \\
+\multicolumn{4}{@{}l}{\textit{Discussion}}\\
+Discussion & 23a & Interpret the results in the context of other evidence. & Sections~\ref{sec:evidence} to~\ref{sec:conclusions}. \\
+ & 23b & Discuss limitations of the evidence included in the review. & Section~\ref{sec:evidence} and the limitations of the appraisal in Appendix~\ref{snote:audit}. \\
+ & 23c & Discuss limitations of the review processes. & Section~\ref{sec:method}, \textit{Limitations of the search}. \\
+ & 23d & Discuss implications for practice, policy and future research. & Sections~\ref{sec:audit}, \ref{sec:outlook} and~\ref{sec:conclusions}. \\
+\multicolumn{4}{@{}l}{\textit{Other information}}\\
+Registration and protocol & 24a & Give registration information or state that the review was not registered. & The review was not registered. \\
+ & 24b & State where the protocol can be accessed or that none was prepared. & No review protocol was published. The screening protocol is released with the code. \\
+ & 24c & Describe amendments to the registration or protocol. & Not done, as the review has no registration. \\
+Support & 25 & Describe sources of financial or other support. & Acknowledgements. \\
+Competing interests & 26 & Declare competing interests of the authors. & Declaration of Competing Interest. \\
+Availability of data and code & 27 & Report which data, code and other materials are available and where. & Data Availability statement. \\
+\end{xltabular}
+}

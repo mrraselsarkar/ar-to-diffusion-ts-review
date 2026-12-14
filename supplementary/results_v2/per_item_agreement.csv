@@ -1,0 +1,14 @@
+item,n,agree,agreement_pct,both_codings_vary,kappa,first_codes,second_codes
+point,8,5,62.5,False,,Y,NPY
+crps,8,6,75.0,True,0.5675675675675675,NY,NPY
+crps_sum,8,7,87.5,True,0.7777777777777778,NY,NPY
+joint,8,8,100.0,False,,N,N
+calib,8,8,100.0,True,1.0,NY,NY
+direct,8,8,100.0,True,1.0,NY,NY
+ar_fm,8,8,100.0,True,1.0,NY,NY
+prob_ar,8,8,100.0,True,1.0,NY,NY
+naive,8,8,100.0,True,1.0,NY,NY
+runtime,8,6,75.0,True,0.5555555555555556,NY,NPY
+steps,8,7,87.5,True,0.6923076923076923,NY,NPY
+seeds,8,8,100.0,True,1.0,NPY,NPY
+leak,1,1,100.0,False,,P,P
