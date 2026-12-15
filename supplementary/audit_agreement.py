@@ -24,9 +24,18 @@ import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RES = os.path.join(HERE, "results_v2")
+
+
+def words(n):
+    """Numbers below 10 as words, as the paper's style asks."""
+    return ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"][n] if 0 <= n < 10 else str(n)
+
+
+def times(n):
+    return {1: "once", 2: "twice"}.get(n, f"{words(n)} times")
 NAMES = {"point": "Point metric", "crps": "CRPS", "crps_sum": "CRPS-sum", "joint": "Joint score",
-         "calib": "Calibration", "direct": "Direct baseline", "ar_fm": "AR foundation model",
-         "prob_ar": "Probabilistic AR baseline", "naive": "Naive baseline", "runtime": "Wall-clock time",
+         "calib": "Calibration", "direct": "Direct baseline", "ar_fm": "Autoregressive foundation model",
+         "prob_ar": "Probabilistic autoregressive baseline", "naive": "Naive baseline", "runtime": "Wall-clock time",
          "steps": "Sampling steps", "seeds": "Seeds", "leak": "Leakage"}
 
 
@@ -47,6 +56,7 @@ def main():
     drawn = draw_second_coder_sample(list(first["model"]))
     assert set(drawn) == set(second["model"]), (drawn, list(second["model"]))
     rel = json.load(open(os.path.join(RES, "reliability.json"), encoding="utf-8"))
+    dr = json.load(open(os.path.join(RES, "direction.json"), encoding="utf-8"))
     tr = json.load(open(os.path.join(RES, "trend.json"), encoding="utf-8"))
     bt = rel["bootstrap"]
     f1 = lambda x: f"{x:.1f}"     # noqa: E731
@@ -65,21 +75,26 @@ def main():
          r"Item & Items compared & Agreement (\%) & Cohen's $\kappa$ \\", r"\midrule"]
     for r in rel["per_item"]:
         k = "--" if r["kappa"] is None or r["kappa"] != r["kappa"] else f2(r["kappa"])
-        L.append(f"{NAMES[r['item']]} & {r['n']} & {r['agreement_pct']:.0f} & {k} \\\\")
+        L.append(f"{NAMES[r['item']]} & {r['n']} & {int(r['agreement_pct'] + 0.5)} & {k} \\\\")
     L += [r"\midrule",
           f"All items & {rel['n_items_compared']} & {f1(bt['agreement_pct'])} [{f1(bt['agreement_ci95_pct'][0])}, "
           f"{f1(bt['agreement_ci95_pct'][1])}] & {f2(bt['kappa'])} [{f2(bt['kappa_ci95'][0])}, "
           f"{f2(bt['kappa_ci95'][1])}] \\\\", r"\bottomrule", r"\end{tabular}", r"\end{table}"]
     write("audit_agreement_table.tex", L)
 
-    # ---- Table B3: disagreement log ---------------------------------------------------------------
+    # ---- disagreement log (Appendix A) ---------------------------------------------------------------
     dis = pd.read_csv(os.path.join(RES, "disagreements.csv"))
     L = [r"\begin{table}[!htbp]", r"\centering", r"\scriptsize", r"\renewcommand{\arraystretch}{1.1}",
          r"\caption{\textbf{Disagreements between the two codings.} Y: reported. P: partly reported. N: not "
          r"found. The first coding was the more generous in "
-         f"{rel['disagreements_first_more_generous']} of {rel['disagreements']} cases (exact two-sided sign test, "
-         f"$p$ = {rel['sign_test_two_sided_exact_p']:.3f}). The second coding used P {rel['P_codes_used']['second']} "
-         f"times and the first coding {rel['P_codes_used']['first']} times over the 97 comparable items. "
+         f"{words(rel['disagreements_first_more_generous'])} of the {words(rel['disagreements'])} cases (exact "
+         f"two-sided sign test, $p$ = {rel['sign_test_two_sided_exact_p']:.3f}). Over all "
+         f"{rel['n_items_compared']} comparable items of the {words(len(rel['studies_double_coded']))} studies (not "
+         f"the {words(rel['disagreements'])} rows listed here), the second coding used P "
+         f"{times(rel['P_codes_used']['second'])} and the first coding {times(rel['P_codes_used']['first'])}. "
+         f"The first coding was the more generous in {words(dr['studies_first_more_generous'])} of the "
+         f"{words(dr['studies_with_disagreement'])} studies with a disagreement (exact two-sided sign test over "
+         f"studies, $p$ = {dr['study_level_sign_test_exact_two_sided_p']:.2f}). "
          r"Locations of the evidence in the papers were not recorded for the second coding.}",
          r"\label{stab:auditdisagree}",
          r"\begin{tabular}{@{}l l c c l@{}}", r"\toprule",
@@ -127,16 +142,16 @@ def main():
          r"\caption{\textbf{Checklist items as coded and under the checklist wording.} "
          r"Counts are studies that met the item (partly met in parentheses). The strict "
          r"count follows the wording of the checklist where the coding file allows it; otherwise the item would need "
-         r"recoding from the papers.}",
+         r"recoding from the papers. AR: autoregressive. FM: foundation model.}",
          r"\label{stab:auditstrict}",
          r"\begin{tabularx}{\textwidth}{@{}l >{\raggedright\arraybackslash}p{4.6cm} r >{\raggedright\arraybackslash}X@{}}",
          r"\toprule", r"Item & Coded as & Met as coded & Strict reading \\", r"\midrule",
          rf"C1 & CRPS or quantile loss of individual series; estimator and sample count not coded & {met('C1')} & "
          r"Not recoded; at most the coded count, because the estimator and the number of samples are not in the data \\",
          rf"C2 & Proper score of the joint forecast & {met('C2')} & {met('C2')}; stays 0 under any stricter reading \\",
-         rf"C3 & Any interval coverage, PICP, QICE, PIT or rank histogram or spread--skill ratio & {met('C3')} & "
+         rf"C3 & Any interval coverage (PICP or QICE), a PIT or rank histogram or a spread--skill ratio & {met('C3')} & "
          r"Not recoded; at most the coded count, because the number of levels is not in the data \\",
-         rf"C4 & Naive, seasonal naive or climatological forecast & {met('C4')} & at most {met('C4')}; whether the forecast was probabilistic was not coded \\",
+         rf"C4 & Naive, seasonal naive or climatological forecast & {met('C4')} & At most {met('C4')}; whether the forecast was probabilistic was not coded \\",
          rf"C5 & PatchTST, DLinear, NLinear or RLinear & {met('C5')} & "
          r"Not recoded; at most the coded count, because NLinear and RLinear are not separated from PatchTST and DLinear \\",
          rf"C6 & Any probabilistic AR baseline such as DeepAR or TimeGrad & {met('C6')} & "
@@ -148,7 +163,7 @@ def main():
          rf"C8 & Sampling steps and wall-clock time both reported & {met('C8')} & "
          r"Not recoded; at most the coded count, because the number of samples and of sequential calls are not in the data \\",
          rf"C9 & Overlap of pretraining and test data addressed, 11 studies & {met('C9')} & "
-         r"at most {0}; testing was not separated from stating that data were excluded \\".format(met('C9')),
+         r"At most {0}; testing was not separated from stating that data were excluded \\".format(met('C9')),
          r"\bottomrule", r"\end{tabularx}", r"\end{table}"]
     write("audit_strict_table.tex", L)
     print("drawn:", drawn)

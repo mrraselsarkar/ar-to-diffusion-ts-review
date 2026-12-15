@@ -34,7 +34,7 @@ sys.path.insert(0, os.path.join(HERE, ".."))
 import figstyle  # noqa: E402  (shared style of the data figures)
 
 TYPES = [("Hybrid", "Hybrid", "#2ca02c"), ("Full-window", "Full-window", "#d62728"),
-         ("LM diffusion", "Language-model", "#9467bd")]
+         ("LM diffusion", "Language-model diffusion", "#9467bd")]
 TYPE_MARK = {"Hybrid": "o", "Full-window": "s", "LM diffusion": "^"}
 INK, INK2, MUTED, GRID, AXIS = figstyle.INK, figstyle.INK2, figstyle.MUTED, figstyle.GRID, figstyle.AXIS
 DOT, ABSENT, BAR = "#262626", "#cccccc", "#bdbdbd"      # neutral bars: blue is the autoregressive colour of Figs. 3 and 4

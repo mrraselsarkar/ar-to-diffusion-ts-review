@@ -24,7 +24,7 @@ TYPES = ["Autoregressive", "Hybrid", "Full-window", "LM diffusion", "Direct"]
 TCOL = {"Autoregressive": ps.BLUE, "Hybrid": ps.EXTRA[0], "Full-window": ps.RED,
         "LM diffusion": ps.EXTRA[2], "Direct": ps.GRAY}
 TLAB = {"Autoregressive": "Autoregressive", "Hybrid": "Hybrid", "Full-window": "Full-window",
-        "LM diffusion": "Language-model or masked diffusion", "Direct": "Direct"}
+        "LM diffusion": "Language-model diffusion", "Direct": "Direct"}
 
 rows = list(csv.DictReader(open("supplementary/audit.csv", encoding="utf-8")))
 used = defaultdict(set)          # dataset -> set of study keys

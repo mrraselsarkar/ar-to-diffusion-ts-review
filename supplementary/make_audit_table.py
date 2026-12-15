@@ -59,7 +59,7 @@ def main():
          r"\caption{\textbf{Appraisal of " + str(n) + r" diffusion and flow forecasting studies.} "
          r"\checkmark: reported in the paper or its appendix. "
          r"(\checkmark): partly reported, see the note. --: not found. "
-         r"Point: a point-error metric such as MSE or the mean absolute error (MAE). CRPS: the CRPS of individual series or steps. "
+         r"Point: a point-error metric such as the MSE or MAE. CRPS: the CRPS of individual series or steps. "
          r"CRPS-sum: the CRPS of the sum over variables. Joint: a proper score for the joint forecast, such as "
          r"the energy or variogram score. Calib.: the prediction interval coverage probability (PICP) or quantile interval coverage error (QICE), a probability integral transform (PIT) or rank histogram or a "
          r"spread--skill ratio. Direct: PatchTST, DLinear, NLinear or RLinear among the baselines. AR FM: a "
