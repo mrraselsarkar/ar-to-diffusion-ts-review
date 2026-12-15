@@ -259,7 +259,7 @@
   "first_include": 157,
   "second_include": 154
  },
- "references_cited": 141,
+ "references_cited": 140,
  "references_in_map": 50,
  "references_in_map_keys": [
   "rasul2023lagllama",
@@ -314,9 +314,9 @@
   "ye2025nsdiff"
  ],
  "references_screened_excluded_keys": [],
- "references_other_methods": 91,
+ "references_other_methods": 90,
  "references_other_methods_split": {
-  "citation_searching": 87,
+  "citation_searching": 86,
   "model_cards_blogs_code": 4
  },
  "recall": {

@@ -161,9 +161,6 @@ H.~Hewamalage, K.~Ackermann, C.~Bergmeir, Forecast evaluation for data scientist
 \bibitem{box1970}
 G.~E.~P. Box, G.~M. Jenkins, Time Series Analysis: Forecasting and Control, Holden-Day, San Francisco, 1970.
 
-\bibitem{companion_benchmark}
-M.~R. Sarkar, M.~M. Ferdaus, T.~K. Biswas, A.~Al-Shafei, M.~K. PK, S.~Anavatti, {CDL-Eval}: {A} zero-shot framework for evaluating calibration, dependence, and leakage of time series foundation models, Unpublished manuscript, not peer reviewed (2026).
-
 \bibitem{page2021prisma}
 M.~J. Page, J.~E. McKenzie, P.~M. Bossuyt, I.~Boutron, T.~C. Hoffmann, C.~D. Mulrow, L.~Shamseer, J.~M. Tetzlaff, E.~A. Akl, S.~E. Brennan, R.~Chou, J.~Glanville, J.~M. Grimshaw, A.~Hr{\'o}bjartsson, M.~M. Lalu, T.~Li, E.~W. Loder, E.~Mayo-Wilson, S.~McDonald, L.~A. McGuinness, L.~A. Stewart, J.~Thomas, A.~C. Tricco, V.~A. Welch, P.~Whiting, D.~Moher, The {PRISMA} 2020 statement: an updated guideline for reporting systematic reviews, BMJ 372 (2021) n71.
 \newblock \href {https://doi.org/10.1136/bmj.n71} {\path{doi:10.1136/bmj.n71}}.
@@ -376,6 +373,9 @@ T.~Wu, Z.~Fan, X.~Liu, Y.~Gong, Y.~Shen, J.~Jiao, H.-T. Zheng, J.~Li, Z.~Wei, J.
 \bibitem{prabhudesai2025datacon}
 M.~Prabhudesai, M.~Wu, A.~Zadeh, K.~Fragkiadaki, D.~Pathak, Diffusion beats autoregressive in data-constrained settings, in: Advances in Neural Information Processing Systems (NeurIPS), 2025.
 
+\bibitem{wang2026blockwise}
+Y.~Wang, et~al., On the trainability of masked diffusion language models via blockwise locality, Preprint at \url{https://arxiv.org/abs/2604.24832} (2026).
+
 \bibitem{zhang2024probts}
 J.~Zhang, et~al., {ProbTS}: Benchmarking point and distributional forecasting across diverse prediction horizons, in: Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track, 2024.
 
@@ -383,15 +383,31 @@ J.~Zhang, et~al., {ProbTS}: Benchmarking point and distributional forecasting ac
 T.~Gneiting, A.~E. Raftery, Strictly proper scoring rules, prediction, and estimation, Journal of the American Statistical Association 102~(477) (2007) 359--378.
 \newblock \href {https://doi.org/10.1198/016214506000001437} {\path{doi:10.1198/016214506000001437}}.
 
-\bibitem{wang2026blockwise}
-Y.~Wang, et~al., On the trainability of masked diffusion language models via blockwise locality, Preprint at \url{https://arxiv.org/abs/2604.24832} (2026).
-
 \bibitem{zheng2024mdmsecret}
 K.~Zheng, et~al., Masked diffusion models are secretly time-agnostic masked models and exploit inaccurate categorical sampling, in: International Conference on Learning Representations (ICLR), 2025.
 
 \bibitem{qiu2024tfb}
 X.~Qiu, et~al., {TFB}: Towards comprehensive and fair benchmarking of time series forecasting methods, Proceedings of the VLDB Endowment 17~(9) (2024) 2363--2377.
 \newblock \href {https://doi.org/10.14778/3665844.3665863} {\path{doi:10.14778/3665844.3665863}}.
+
+\bibitem{cachay2023dyffusion}
+S.~R{\"u}hling~Cachay, B.~Zhao, H.~Joren, R.~Yu, {DYffusion}: A dynamics-informed diffusion model for spatiotemporal forecasting, in: Advances in Neural Information Processing Systems (NeurIPS), 2023.
+
+\bibitem{fan2024mgtsd}
+X.~Fan, et~al., {MG-TSD}: Multi-granularity time series diffusion models with guided learning process, in: International Conference on Learning Representations (ICLR), 2024.
+
+\bibitem{li2022d3vae}
+Y.~Li, X.~Lu, Y.~Wang, D.~Dou, Generative time series forecasting with diffusion, denoise, and disentanglement, in: Advances in Neural Information Processing Systems (NeurIPS), 2022.
+
+\bibitem{feng2024ldt}
+S.~Feng, C.~Miao, Z.~Zhang, P.~Zhao, Latent diffusion transformer for probabilistic time series forecasting, in: Proceedings of the AAAI Conference on Artificial Intelligence, Vol.~38, 2024, pp. 11979--11987.
+\newblock \href {https://doi.org/10.1609/aaai.v38i11.29085} {\path{doi:10.1609/aaai.v38i11.29085}}.
+
+\bibitem{liu2024ratd}
+J.~Liu, L.~Yang, H.~Li, S.~Hong, Retrieval-augmented diffusion models for time series forecasting, in: Advances in Neural Information Processing Systems (NeurIPS), 2024.
+
+\bibitem{ye2025nsdiff}
+W.~Ye, Z.~Xu, N.~Gui, Non-stationary diffusion for probabilistic time series forecasting, in: Proceedings of the 42nd International Conference on Machine Learning (ICML), Vol. 267 of Proceedings of Machine Learning Research, 2025.
 
 \bibitem{adachi2025kernel}
 M.~Adachi, M.~Fujisawa, M.~A. Osborne, Fixing the pitfalls of probabilistic time-series forecasting evaluation by kernel quadrature, in: Proceedings of the First International Conference on Probabilistic Numerics, Vol. 271 of Proceedings of Machine Learning Research, 2025, pp. 1--11, arXiv:2503.06079.
@@ -436,24 +452,5 @@ J.~Gama, I.~{\v{Z}}liobait{\.e}, A.~Bifet, M.~Pechenizkiy, A.~Bouchachia, A surv
 \bibitem{alcaraz2023ecg}
 J.~M. Lopez~Alcaraz, N.~Strodthoff, Diffusion-based conditional {ECG} generation with structured state space models, Computers in Biology and Medicine 163 (2023) 107115.
 \newblock \href {https://doi.org/10.1016/j.compbiomed.2023.107115} {\path{doi:10.1016/j.compbiomed.2023.107115}}.
-
-\bibitem{cachay2023dyffusion}
-S.~R{\"u}hling~Cachay, B.~Zhao, H.~Joren, R.~Yu, {DYffusion}: A dynamics-informed diffusion model for spatiotemporal forecasting, in: Advances in Neural Information Processing Systems (NeurIPS), 2023.
-
-\bibitem{fan2024mgtsd}
-X.~Fan, et~al., {MG-TSD}: Multi-granularity time series diffusion models with guided learning process, in: International Conference on Learning Representations (ICLR), 2024.
-
-\bibitem{li2022d3vae}
-Y.~Li, X.~Lu, Y.~Wang, D.~Dou, Generative time series forecasting with diffusion, denoise, and disentanglement, in: Advances in Neural Information Processing Systems (NeurIPS), 2022.
-
-\bibitem{feng2024ldt}
-S.~Feng, C.~Miao, Z.~Zhang, P.~Zhao, Latent diffusion transformer for probabilistic time series forecasting, in: Proceedings of the AAAI Conference on Artificial Intelligence, Vol.~38, 2024, pp. 11979--11987.
-\newblock \href {https://doi.org/10.1609/aaai.v38i11.29085} {\path{doi:10.1609/aaai.v38i11.29085}}.
-
-\bibitem{liu2024ratd}
-J.~Liu, L.~Yang, H.~Li, S.~Hong, Retrieval-augmented diffusion models for time series forecasting, in: Advances in Neural Information Processing Systems (NeurIPS), 2024.
-
-\bibitem{ye2025nsdiff}
-W.~Ye, Z.~Xu, N.~Gui, Non-stationary diffusion for probabilistic time series forecasting, in: Proceedings of the 42nd International Conference on Machine Learning (ICML), Vol. 267 of Proceedings of Machine Learning Research, 2025.
 
 \end{thebibliography}

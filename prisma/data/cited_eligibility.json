@@ -241,11 +241,6 @@
    "borderline": false,
    "note": "outside the rule of the map (method, background, language model or evaluation theory)"
   },
-  "companion_benchmark": {
-   "eligible": false,
-   "borderline": false,
-   "note": "unpublished manuscript without a public record"
-  },
   "ranzato2016sequence": {
    "eligible": false,
    "borderline": false,
