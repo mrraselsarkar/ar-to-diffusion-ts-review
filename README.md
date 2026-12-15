@@ -60,7 +60,7 @@ python figures/make_primer.py                # Fig. 4 (TikZ)
 python figures/make_datasets_figure.py       # Fig. 10, datasets of the 28 studies
 cd supplementary
 python make_audit_figure.py                  # Fig. 9, evaluation practice in 28 studies
-python make_audit_table.py                   # Table A.1
+python make_audit_table.py                   # Table 7
 python audit_agreement.py                    # agreement between the two codings
 cd ..
 python figures/export_png.py                 # PNG images of all 11 figures, 600 dpi

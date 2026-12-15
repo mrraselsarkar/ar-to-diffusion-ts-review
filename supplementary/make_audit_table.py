@@ -1,4 +1,4 @@
-"""Table B1 (audit of diffusion forecasting studies) from audit.csv.
+"""Table 7 of the main text (appraisal of diffusion forecasting studies) from audit.csv.
 
 Writes audit_table.tex next to this file and prints the counts quoted in
 Section 6.2 of the main text. Y = present, P = partly present (see note), N = absent.
@@ -59,9 +59,9 @@ def main():
          r"\caption{\textbf{Appraisal of " + str(n) + r" diffusion and flow forecasting studies.} "
          r"\checkmark: reported in the paper or its appendix. "
          r"(\checkmark): partly reported, see the note. --: not found. "
-         r"Point: a point-error metric such as MSE or MAE. CRPS: the CRPS of individual series or steps. "
+         r"Point: a point-error metric such as MSE or the mean absolute error (MAE). CRPS: the CRPS of individual series or steps. "
          r"CRPS-sum: the CRPS of the sum over variables. Joint: a proper score for the joint forecast, such as "
-         r"the energy or variogram score. Calib.: interval coverage (PICP, QICE), a PIT or rank histogram or a "
+         r"the energy or variogram score. Calib.: the prediction interval coverage probability (PICP) or quantile interval coverage error (QICE), a probability integral transform (PIT) or rank histogram or a "
          r"spread--skill ratio. Direct: PatchTST, DLinear, NLinear or RLinear among the baselines. AR FM: a "
          r"pretrained AR foundation model among the baselines. Prob.\ AR: a probabilistic AR baseline such as "
          r"DeepAR or TimeGrad. Naive: a naive, seasonal naive or climatological forecast. Time: wall-clock "
@@ -69,9 +69,9 @@ def main():
          r"runs. Leak.: for studies that pretrain a model or build on a pretrained one, whether the overlap "
          r"between pretraining and test data is addressed (blank otherwise). Appendix~\ref{snote:audit} "
          r"describes the protocol.}",
-         r"\label{stab:audit}\\",
+         r"\label{tab:audit}\\",
          r"\toprule", head, r"\midrule", r"\endfirsthead",
-         r"\multicolumn{" + str(len(ITEMS) + 4) + r"}{@{}l}{\textit{Table~\ref{stab:audit} continued}}\\",
+         r"\multicolumn{" + str(len(ITEMS) + 4) + r"}{@{}l}{\textit{Table~\ref{tab:audit} continued}}\\",
          r"\toprule", head, r"\midrule", r"\endhead",
          r"\bottomrule", r"\endfoot"]
     for t in TYPES:
