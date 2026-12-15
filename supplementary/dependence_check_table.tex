@@ -2,7 +2,7 @@
 \centering
 \scriptsize
 \renewcommand{\arraystretch}{1.1}
-\caption{\textbf{Synthetic check of the dependence measure.} Mean of $\rho_{\mathrm{model}} - \rho_{\mathrm{obs}}$ with its 2.5\% and 97.5\% quantiles over 1{,}000 replications. Each window had 24 steps and 100 sample paths. The truth was a level per window plus a Gaussian AR(1) error with coefficient $\phi$, and the forecast paths had an AR(1) copula with the same coefficient unless stated. Spread: scale of the forecast marginals relative to the true spread. Level error: a shared shift of the truth in each window with the stated standard deviation, absent from the forecast. Copula: forecast coefficient lower than $\phi$ by the stated amount. The last two rows give the standard deviation of $\rho_{\mathrm{obs}}$ under the calibrated forecast.}
+\caption{\textbf{Synthetic check of the dependence measure.} Mean of $\rho_{\mathrm{model}} - \rho_{\mathrm{obs}}$ with its 2.5\% and 97.5\% quantiles over 1{,}000 replications. Each window had 24 steps and 100 sample paths. The truth was a level per window plus a Gaussian AR(1) error with coefficient $\phi$, and the forecast paths had an AR(1) copula with the same coefficient unless stated. Spread: scale of the forecast marginals relative to the true spread. Level error: a shared shift of the truth in each window with the stated standard deviation, absent from the forecast. Copula: forecast coefficient lower than $\phi$ by the stated amount. SD: standard deviation. The last two rows give the standard deviation of $\rho_{\mathrm{obs}}$ under the calibrated forecast.}
 \label{tab:depcheck}
 \begin{tabular}{@{}l c c c@{}}
 \toprule
@@ -11,10 +11,10 @@ Forecast (300 windows) & $\phi$ = 0.3 & $\phi$ = 0.6 & $\phi$ = 0.9 \\
 Calibrated & $+$0.001 ($-$0.021, $+$0.025) & $+$0.002 ($-$0.018, $+$0.022) & $+$0.002 ($-$0.010, $+$0.013) \\
 Spread 0.5 of true & $+$0.006 ($-$0.017, $+$0.028) & $+$0.010 ($-$0.010, $+$0.031) & $+$0.007 ($-$0.002, $+$0.019) \\
 Spread 0.25 of true & $+$0.035 ($+$0.012, $+$0.058) & $+$0.062 ($+$0.043, $+$0.081) & $+$0.063 ($+$0.054, $+$0.071) \\
-Level error sd 0.5 & $-$0.133 ($-$0.161, $-$0.105) & $-$0.078 ($-$0.099, $-$0.054) & $-$0.020 ($-$0.030, $-$0.009) \\
-Level error sd 1 & $-$0.339 ($-$0.371, $-$0.305) & $-$0.200 ($-$0.220, $-$0.179) & $-$0.053 ($-$0.060, $-$0.044) \\
-Copula phi - 0.2 & $-$0.187 ($-$0.210, $-$0.164) & $-$0.191 ($-$0.212, $-$0.171) & $-$0.203 ($-$0.216, $-$0.191) \\
-Copula phi - 0.4 & $-$0.375 ($-$0.396, $-$0.351) & $-$0.381 ($-$0.403, $-$0.360) & $-$0.400 ($-$0.412, $-$0.387) \\
+Level error SD 0.5 & $-$0.133 ($-$0.161, $-$0.105) & $-$0.078 ($-$0.099, $-$0.054) & $-$0.020 ($-$0.030, $-$0.009) \\
+Level error SD 1 & $-$0.339 ($-$0.371, $-$0.305) & $-$0.200 ($-$0.220, $-$0.179) & $-$0.053 ($-$0.060, $-$0.044) \\
+Copula $\phi - 0.2$ & $-$0.187 ($-$0.210, $-$0.164) & $-$0.191 ($-$0.212, $-$0.171) & $-$0.203 ($-$0.216, $-$0.191) \\
+Copula $\phi - 0.4$ & $-$0.375 ($-$0.396, $-$0.351) & $-$0.381 ($-$0.403, $-$0.360) & $-$0.400 ($-$0.412, $-$0.387) \\
 \midrule
 Calibrated, 150 windows & $+$0.001 ($-$0.032, $+$0.033) & $+$0.003 ($-$0.023, $+$0.030) & $+$0.003 ($-$0.012, $+$0.021) \\
 SD of $\rho_{\mathrm{obs}}$, 150 windows & 0.016 & 0.014 & 0.008 \\

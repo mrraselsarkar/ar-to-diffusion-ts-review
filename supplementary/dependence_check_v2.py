@@ -121,11 +121,13 @@ if __name__ == "__main__":
     def fmt(c):
         return f"{c['diff_mean']:+.3f} ({c['diff_q025']:+.3f}, {c['diff_q975']:+.3f})".replace("-", "$-$").replace("+", "$+$")
     L = [r"\begin{table}[!htbp]", r"\centering", r"\scriptsize", r"\renewcommand{\arraystretch}{1.1}",
-         r"\caption{\textbf{Synthetic check of the dependence measure.} Mean of $\rho_{\mathrm{model}} - \rho_{\mathrm{obs}}$ with its 2.5\% and 97.5\% quantiles over 1{,}000 replications. Each window had 24 steps and 100 sample paths. The truth was a level per window plus a Gaussian AR(1) error with coefficient $\phi$, and the forecast paths had an AR(1) copula with the same coefficient unless stated. Spread: scale of the forecast marginals relative to the true spread. Level error: a shared shift of the truth in each window with the stated standard deviation, absent from the forecast. Copula: forecast coefficient lower than $\phi$ by the stated amount. The last two rows give the standard deviation of $\rho_{\mathrm{obs}}$ under the calibrated forecast.}",
+         r"\caption{\textbf{Synthetic check of the dependence measure.} Mean of $\rho_{\mathrm{model}} - \rho_{\mathrm{obs}}$ with its 2.5\% and 97.5\% quantiles over 1{,}000 replications. Each window had 24 steps and 100 sample paths. The truth was a level per window plus a Gaussian AR(1) error with coefficient $\phi$, and the forecast paths had an AR(1) copula with the same coefficient unless stated. Spread: scale of the forecast marginals relative to the true spread. Level error: a shared shift of the truth in each window with the stated standard deviation, absent from the forecast. Copula: forecast coefficient lower than $\phi$ by the stated amount. SD: standard deviation. The last two rows give the standard deviation of $\rho_{\mathrm{obs}}$ under the calibrated forecast.}",
          r"\label{tab:depcheck}", r"\begin{tabular}{@{}l c c c@{}}", r"\toprule",
          r"Forecast (300 windows) & $\phi$ = 0.3 & $\phi$ = 0.6 & $\phi$ = 0.9 \\", r"\midrule"]
+    SHOW = {"Level error sd 0.5": "Level error SD 0.5", "Level error sd 1": "Level error SD 1",
+            "Copula phi - 0.2": r"Copula $\phi - 0.2$", "Copula phi - 0.4": r"Copula $\phi - 0.4$"}
     for name, _ in SCEN:
-        L.append(name + " & " + " & ".join(fmt(get(300, name, p)) for p in PHIS) + r" \\")
+        L.append(SHOW.get(name, name) + " & " + " & ".join(fmt(get(300, name, p)) for p in PHIS) + r" \\")
     L.append(r"\midrule")
     L.append("Calibrated, 150 windows & " + " & ".join(fmt(get(150, "Calibrated", p)) for p in PHIS) + r" \\")
     for N in (150, 300):

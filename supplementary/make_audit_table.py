@@ -26,8 +26,9 @@ NOTE_FIXES = [
     ('PatchTST only in appendix point-metric tables; training time only', 'PatchTST in appendix point-metric tables alone; training time alone'),
     ('Point metrics only for forecasting', 'Point metrics alone for forecasting'),
     ('Point metrics only, on the mean', 'Point metrics alone, on the mean'),
-    ('std only in secondary tables', 'std in secondary tables alone'),
-    ('Point metrics only; std for own model only', 'Point metrics alone; std for own model alone'),
+    ('std only in secondary tables', 'standard deviations in secondary tables alone'),
+    ('Scored by rank correlation (IC) and backtests', 'Scored by rank correlation and backtests'),
+    ('Point metrics only; std for own model only', 'Point metrics alone; standard deviations for own model alone'),
     ('Compared only with diffusion models; QICE', 'Compared with diffusion models alone; QICE'),
     ('distribution-distance metrics only', 'distribution-distance metrics alone'),
     ('CRPS only on the ProbTS datasets', 'CRPS on the ProbTS datasets alone'),
@@ -63,7 +64,7 @@ def main():
          r"CRPS-sum: the CRPS of the sum over variables. Joint: a proper score for the joint forecast, such as "
          r"the energy or variogram score. Calib.: the prediction interval coverage probability (PICP) or quantile interval coverage error (QICE), a probability integral transform (PIT) or rank histogram or a "
          r"spread--skill ratio. Direct: PatchTST, DLinear, NLinear or RLinear among the baselines. AR FM: a "
-         r"pretrained AR foundation model among the baselines. Prob.\ AR: a probabilistic AR baseline such as "
+         r"pretrained autoregressive (AR) foundation model among the baselines. Prob.\ AR: a probabilistic AR baseline such as "
          r"DeepAR or TimeGrad. Naive: a naive, seasonal naive or climatological forecast. Time: wall-clock "
          r"training or sampling time. Steps: the number of sampling steps. Seeds: results over several training "
          r"runs. Leak.: for studies that pretrain a model or build on a pretrained one, whether the overlap "

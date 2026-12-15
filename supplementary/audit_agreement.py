@@ -112,7 +112,7 @@ def main():
          r"studies out of 28 under the first coding, and under the first coding with the eight double-coded "
          r"studies replaced by their second coding. Partly reported items were counted as not reported (P not "
          r"counted) or as reported (P counted). The studies with no probabilistic score or calibration measure "
-         r"are fewer when partly reported items count as reported.}",
+         r"are fewer when partly reported items count as reported. AR: autoregressive.}",
          r"\label{stab:auditsens}",
          r"\begin{tabular}{@{}l rr rr@{}}", r"\toprule",
          r" & \multicolumn{2}{c}{First coding} & \multicolumn{2}{c}{Eight replaced} \\",
