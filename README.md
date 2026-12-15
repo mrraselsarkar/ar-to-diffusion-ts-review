@@ -25,7 +25,8 @@ Appendix B) and the scripts that draw the data figures.
 | `supplementary/` | Appraisal coding (`audit.csv`, `audit_second_coder.csv`), analysis scripts, results (`results_v2/`) and generated tables |
 | `supplementary/dataset_counts.csv` | Datasets used by the 28 appraised studies and the number of studies using each (Fig. 10) |
 | `supplementary/survey_table_evidence.md` | Evidence for every cell of Table 1, the comparison with earlier surveys |
-| `figures/` | Figure generators (`make_primer.py`, `make_calls_figure.py`, `make_datasets_figure.py`) and the figures of the paper |
+| `figures/` | Figure generators (`make_primer.py`, `make_calls_figure.py`, `make_datasets_figure.py`), the figure sources (TikZ and PDF) and the PNG images of the 11 figures that the paper includes |
+| `figures/export_png.py` | Writes the PNG image of every figure at 600 dpi from the TikZ sources and the matplotlib PDFs |
 | `references.bib`, `main.bbl` | Works cited in the paper, read by the relative-recall check |
 
 ## Search and screening
@@ -60,7 +61,13 @@ cd supplementary
 python make_audit_figure.py                  # Fig. 9, evaluation practice in 28 studies
 python make_audit_table.py                   # Table B.1
 python audit_agreement.py                    # agreement between the two codings
+cd ..
+python figures/export_png.py                 # PNG images of all 11 figures, 600 dpi
 ```
+
+`export_png.py` runs last, because the figure scripts also write 300 dpi PNG previews under the
+same names. It needs pdflatex with the newtx fonts and TikZ, and it gives the images included in
+the Elsevier version of the paper.
 
 `prisma_analyse.py` runs on the released data alone and reproduces `prisma_summary.json` exactly.
 The scripts ending in `_v2.py` in `supplementary/` recompute the counts, reliability, trend and
