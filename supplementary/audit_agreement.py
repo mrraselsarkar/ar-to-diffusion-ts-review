@@ -6,7 +6,7 @@ audit.csv reproduces the eight studies of audit_second_coder.csv exactly (checke
 The statistics (percent agreement, Cohen's kappa overall and per item, 95% percentile intervals from a cluster
 bootstrap over the eight studies on the GPU, the disagreement log, the sign test and the sensitivity of the
 counts) are computed by audit_reliability_v2.py into results_v2/. This script (CPU: file input and output only)
-turns them into the LaTeX tables of Appendix B:
+turns them into the agreement table of Section 6.2 and the tables of Appendix A:
 
     audit_agreement_table.tex     per-item agreement and kappa with intervals
     audit_disagreement_table.tex  the nine disagreements
@@ -52,7 +52,7 @@ def main():
     f1 = lambda x: f"{x:.1f}"     # noqa: E731
     f2 = lambda x: f"{x:.2f}"     # noqa: E731
 
-    # ---- Table B2: agreement per item ------------------------------------------------------------
+    # ---- agreement per item (main text, Section 6.2) ------------------------------------------------------------
     L = [r"\begin{table}[!htbp]", r"\centering", r"\scriptsize", r"\renewcommand{\arraystretch}{1.1}",
          r"\caption{\textbf{Agreement between two codings of the appraisal.} Eight studies drawn "
          r"at random were coded a second time without access to the first coding. Both codings were assisted by "
@@ -60,7 +60,7 @@ def main():
          r"or not found); inapplicable items are excluded. Cohen's $\kappa$ is given where both codings "
          r"vary within the item. The intervals are 95\% percentile intervals from "
          + f"{bt['B']:,}".replace(",", r"{,}") + r" resamples of the eight studies.}",
-         r"\label{stab:auditagree}",
+         r"\label{tab:agree}",
          r"\begin{tabular}{@{}l r r r@{}}", r"\toprule",
          r"Item & Items compared & Agreement (\%) & Cohen's $\kappa$ \\", r"\midrule"]
     for r in rel["per_item"]:

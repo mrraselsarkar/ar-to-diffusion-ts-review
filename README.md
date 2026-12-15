@@ -7,7 +7,7 @@ Code and data for the review paper
 
 The repository holds the systematic search and screening behind the PRISMA 2020 flow diagram and the
 systematic map (Section 2), the appraisal of 28 diffusion and flow forecasting studies (Section 6.2 and
-Appendix B) and the scripts that draw the data figures.
+Appendix A) and the scripts that draw the data figures.
 
 ## Contents
 
@@ -23,6 +23,7 @@ Appendix B) and the scripts that draw the data figures.
 | `prisma/screen_out/` | Screening output of the ten batches (`b??_p??`) and of the blind second pass on 300 records (`v_p??`) |
 | `prisma/results/prisma_summary.json` | Every count of Fig. 2, Fig. 3, Table 2 and Section 2 |
 | `supplementary/` | Appraisal coding (`audit.csv`, `audit_second_coder.csv`), analysis scripts, results (`results_v2/`) and generated tables |
+| `supplementary/PRISMA_2020_checklist.pdf` | PRISMA 2020 checklist of the review, with the part of the paper that reports each item (supplementary material, outside the paper) |
 | `supplementary/dataset_counts.csv` | Datasets used by the 28 appraised studies and the number of studies using each (Fig. 10) |
 | `supplementary/survey_table_evidence.md` | Evidence for every cell of Table 1, the comparison with earlier surveys |
 | `figures/` | Figure generators (`make_primer.py`, `make_calls_figure.py`, `make_datasets_figure.py`), the figure sources (TikZ and PDF) and the PNG images of the 11 figures that the paper includes |
@@ -59,7 +60,7 @@ python figures/make_primer.py                # Fig. 4 (TikZ)
 python figures/make_datasets_figure.py       # Fig. 10, datasets of the 28 studies
 cd supplementary
 python make_audit_figure.py                  # Fig. 9, evaluation practice in 28 studies
-python make_audit_table.py                   # Table B.1
+python make_audit_table.py                   # Table A.1
 python audit_agreement.py                    # agreement between the two codings
 cd ..
 python figures/export_png.py                 # PNG images of all 11 figures, 600 dpi

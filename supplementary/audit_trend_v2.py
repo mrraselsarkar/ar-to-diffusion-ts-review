@@ -5,7 +5,7 @@ from a seeded torch.Generator on the CUDA GPU, one batched tensor operation) run
 the score tables (28 rows), Fisher's interval and Spearman's test (scipy) stay on the CPU because they involve
 fewer than 10^5 numbers.
 
-Checklist score of a study (Appendix B): items C1 to C9 = crps, joint, calib, naive, direct, prob_ar, seeds,
+Checklist score of a study (Appendix A): items C1 to C9 = crps, joint, calib, naive, direct, prob_ar, seeds,
 cost (steps and time), leak; Y = 1, P = 0.5, N = 0; NA items are dropped from the denominator.
 
 Sensitivity versions:

@@ -122,7 +122,7 @@ if __name__ == "__main__":
         return f"{c['diff_mean']:+.3f} ({c['diff_q025']:+.3f}, {c['diff_q975']:+.3f})".replace("-", "$-$").replace("+", "$+$")
     L = [r"\begin{table}[!htbp]", r"\centering", r"\scriptsize", r"\renewcommand{\arraystretch}{1.1}",
          r"\caption{\textbf{Synthetic check of the dependence measure.} Mean of $\rho_{\mathrm{model}} - \rho_{\mathrm{obs}}$ with its 2.5\% and 97.5\% quantiles over 1{,}000 replications. Each window had 24 steps and 100 sample paths. The truth was a level per window plus a Gaussian AR(1) error with coefficient $\phi$, and the forecast paths had an AR(1) copula with the same coefficient unless stated. Spread: scale of the forecast marginals relative to the true spread. Level error: a shared shift of the truth in each window with the stated standard deviation, absent from the forecast. Copula: forecast coefficient lower than $\phi$ by the stated amount. The last two rows give the standard deviation of $\rho_{\mathrm{obs}}$ under the calibrated forecast.}",
-         r"\label{stab:depcheck}", r"\begin{tabular}{@{}l c c c@{}}", r"\toprule",
+         r"\label{tab:depcheck}", r"\begin{tabular}{@{}l c c c@{}}", r"\toprule",
          r"Forecast (300 windows) & $\phi$ = 0.3 & $\phi$ = 0.6 & $\phi$ = 0.9 \\", r"\midrule"]
     for name, _ in SCEN:
         L.append(name + " & " + " & ".join(fmt(get(300, name, p)) for p in PHIS) + r" \\")
