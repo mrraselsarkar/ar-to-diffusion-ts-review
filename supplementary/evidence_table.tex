@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\renewcommand{\arraystretch}{1.08}
+\setlength{\tabcolsep}{3pt}
+\caption{\textbf{Headline comparisons reported for diffusion and flow models pretrained on many datasets or built for one domain.} Each class carries the count of cells won. The last column counts comparisons against pretrained foundation models.}
+\label{tab:evidence}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{1.7cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{1.85cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{1.8cm} >{\raggedright\arraybackslash}p{1.8cm} >{\raggedright\arraybackslash}p{1.35cm}@{}}
+\toprule
+Model & Benchmark & Metrics & Strongest comparators reported & Point result & Probabilistic result & Foundation models compared \\
+\midrule
+Sundial\\\cite{liu2025sundial} & TSLib long-term sets; GIFT-Eval; FEV & MSE, MAE, MASE, CRPS, WQL & Time-MoE, Timer-XL, Moirai, Chronos, TimesFM, PatchTST, iTransformer & Better on most (10/14) & Worse (0/2) & point 10/13; prob. 0/2 \\
+TimeDiT\\\cite{cao2024timedit} & Long-term ETT sets; CRPS-sum on five datasets & MSE, MAE, CRPS-sum & Moirai, PatchTST, DLinear, iTransformer, TimesNet, Lag-Llama, Timer, TEMPO & Better on most (3/4) & Mixed (2/5) & point 3/4; prob. 2/5 \\
+UTSD\\\cite{ma2024utsd} & Cross-domain mixture; zero-shot ETT transfer; probabilistic on Electricity and Traffic & MSE, MAE, quartile MSE & Moirai, UniTime, GPT4TS, TimeLLM, PatchTST, DLinear; CSDI, TimeGrad, Diffusion-TS (probabilistic) & Better on most (20/28) & Not reported & point 12/14 \\
+Aurora\\\cite{wu2026aurora} & TSFM-Bench; ProbTS; TimeMMD; short-term EPF and TFB & MSE, MAE, CRPS, NMAE, MASE & Sundial, Chronos, TimesFM, Moirai, Time-MoE, Timer, Lag-Llama; CSDI, TSDiff, TimeGrad & Better on most (11/14) & Better on most (10/12, 4 ties) & point 11/14; prob. 10/12 \\
+UoMo\\\cite{chai2024uomo} & Nine mobile-traffic datasets; short-term, long-term, zero-shot and few-shot tasks & RMSE, MAE, JSD & Lag-Llama, TimeGPT, PatchTST, UniST, Time-LLM, TEMPO, CSDI & Better on all (28/28) & Not reported & point 28/28 \\
+KiT\\\cite{zhang2026kit} & Candlestick data of three markets at seven resolutions; test window to 10 April 2026 & RankIC of return and volatility & Sundial, Chronos-Bolt, Chronos-2, TimesFM 2.5 and 3, Kronos, GARCH, Diffusion-TS & Better on all (14/14) & Not reported & point 14/14 \\
+GenCast\\\cite{price2025gencast} & Global weather; 1,320 variable and lead-time combinations; test year 2019 & CRPS, RMSE, rank histograms, cyclone skill & ECMWF ensemble (ENS); GraphCast-Perturbed & Better on most (96\% of 1,320 targets)\textsuperscript{\dag} & Better on most (97.2\% of 1,320 targets)\textsuperscript{\dag} & None \\
+Diffusion-LLM\\\cite{ghosh2026diffllm} & Six long-term sets; ultra-long horizons; few-shot & MSE, MAE & TimeLLM, GPT4TS, LDM4TS, PatchTST, DLinear, TimesNet & Worse (0/12) & Not reported & None \\
+LEAF\\\cite{pei2025leaf} & Darts, Monash and Informer ETT collections; zero-shot & Scaled MAE, MAE & TimesFM, LLMTime, PatchTST, N-BEATS, ARIMA, ETS, DeepAR & Mixed (6/30, 1 tie) & Not reported & point 18/30 \\
+\bottomrule
+\end{tabularx}
+\par\vspace{2pt}
+{\scriptsize\raggedright Note: Each row gives the comparison in the paper that introduced the model, read from its own tables. A cell is a dataset and metric at the headline level. The count gives the cells with the best value or a tie for best against the comparators listed, out of all cells. Better on all means the best value in every cell and better on most in more than half of them. Mixed means in some but half or fewer, and worse means in none. Not reported means that no proper probabilistic score such as the CRPS was given. The last column gives the same count against pretrained direct or autoregressive foundation models among the comparators, as point and probabilistic counts, and none where no such model was compared. For UTSD, the zero-shot transfer cells are excluded from the last column. \textsuperscript{\dag}Rests on the percentage of targets stated by the authors, because no table allows a count. All comparisons were run by the developers of each model and none by an independent benchmark. MSE: mean squared error; MAE: mean absolute error; CRPS: continuous ranked probability score; MASE: mean absolute scaled error; WQL: weighted quantile loss; RMSE: root mean squared error; JSD: Jensen--Shannon divergence; RankIC: rank correlation between forecast and outcome; ETT: electricity transformer data; ECL: electricity consumption load.\par}
+\end{table}

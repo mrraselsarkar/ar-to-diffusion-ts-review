@@ -1,0 +1,178 @@
+{
+ "proportions": [
+  {
+   "item": "appraised studies found in the map (method.tex)",
+   "k": 21,
+   "n": 28,
+   "pct": 75.0,
+   "wilson95_pct": [
+    56.64432968100104,
+    87.32350508070668
+   ]
+  },
+  {
+   "item": "joint proper score (C2)",
+   "k": 0,
+   "n": 28,
+   "pct": 0.0,
+   "wilson95_pct": [
+    1.3877787807814457e-15,
+    12.064330476584564
+   ]
+  },
+  {
+   "item": "calibration measure (C3)",
+   "k": 5,
+   "n": 28,
+   "pct": 17.857142857142858,
+   "wilson95_pct": [
+    7.8785019456042775,
+    35.591424789342945
+   ]
+  },
+  {
+   "item": "CRPS or CRPS-sum reported",
+   "k": 16,
+   "n": 28,
+   "pct": 57.142857142857146,
+   "wilson95_pct": [
+    39.070785627468766,
+    73.49145287587629
+   ]
+  },
+  {
+   "item": "direct baseline PatchTST/DLinear (C5)",
+   "k": 14,
+   "n": 28,
+   "pct": 50.0,
+   "wilson95_pct": [
+    32.63312745729346,
+    67.36687254270653
+   ]
+  },
+  {
+   "item": "naive baseline (C4)",
+   "k": 6,
+   "n": 28,
+   "pct": 21.428571428571427,
+   "wilson95_pct": [
+    10.21246033289788,
+    39.53858565372187
+   ]
+  },
+  {
+   "item": "autoregressive foundation model baseline, from 2024",
+   "k": 6,
+   "n": 20,
+   "pct": 30.0,
+   "wilson95_pct": [
+    14.54772448676043,
+    51.89728183535235
+   ]
+  },
+  {
+   "item": "leakage addressed, applicable studies (C9)",
+   "k": 5,
+   "n": 11,
+   "pct": 45.45454545454545,
+   "wilson95_pct": [
+    21.271271622459764,
+    71.9908462590678
+   ]
+  },
+  {
+   "item": "no probabilistic score or calibration, as counted in results_v2",
+   "k": 11,
+   "n": 28,
+   "pct": 39.285714285714285,
+   "wilson95_pct": [
+    23.565686541579588,
+    57.59095570340281
+   ]
+  },
+  {
+   "item": "wall-clock time reported",
+   "k": 18,
+   "n": 28,
+   "pct": 64.28571428571429,
+   "wilson95_pct": [
+    45.83030651442781,
+    79.29417049226232
+   ]
+  },
+  {
+   "item": "sampling steps reported",
+   "k": 21,
+   "n": 28,
+   "pct": 75.0,
+   "wilson95_pct": [
+    56.64432968100104,
+    87.32350508070668
+   ]
+  },
+  {
+   "item": "seeds or spread over seeds (C7)",
+   "k": 13,
+   "n": 28,
+   "pct": 46.42857142857143,
+   "wilson95_pct": [
+    29.531569982795382,
+    64.18731076553209
+   ]
+  },
+  {
+   "item": "no probabilistic score in full (12th study: Aurora, partial CRPS)",
+   "k": 12,
+   "n": 28,
+   "pct": 42.857142857142854,
+   "wilson95_pct": [
+    26.508547124123695,
+    60.92921437253123
+   ]
+  }
+ ],
+ "checks": {
+  "crps_or_crps_sum_matches_counts_json": true,
+  "none_prob_from_csv_Y_only": 12
+ },
+ "minimal_detectable_r": {
+  "n": 28,
+  "alpha": 0.05,
+  "power": 0.8,
+  "r": 0.5082126283577936,
+  "formula": "tanh((z_0.975 + z_0.80)/sqrt(n-3))"
+ },
+ "year_independent_score": {
+  "items": "C1 (crps), C3 (calib), C7 (seeds); Y=1, P=0.5, N=0, mean over the three",
+  "n": 28,
+  "pearson_r": -0.33294819937071773,
+  "pearson_p": 0.08340561291106048,
+  "fisher_ci95": [
+   -0.6280159443188298,
+   0.045820312742792274
+  ],
+  "bootstrap_ci95": [
+   -0.6005159033536461,
+   -0.026141682765200496
+  ],
+  "bootstrap_B": 10000,
+  "bootstrap_valid": 10000,
+  "spearman_rho": -0.33823731898762843,
+  "spearman_p": 0.0783244779364693,
+  "slope_pct_points_per_year": -6.928406466512209,
+  "mean_pct_by_year": {
+   "2021": 55.55555555555555,
+   "2022": 66.66666666666666,
+   "2023": 50.0,
+   "2024": 37.5,
+   "2025": 35.714285714285715,
+   "2026": 23.333333333333332
+  }
+ },
+ "environment": {
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "wall_time_s": 0.6
+ }
+}

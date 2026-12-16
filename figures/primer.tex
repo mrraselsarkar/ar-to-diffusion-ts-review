@@ -4,6 +4,8 @@
 \definecolor{tAR}{HTML}{1F77B4}%
 \definecolor{tFW}{HTML}{D62728}%
 \colorlet{tFWd}{tFW!65!black}%
+% subscripts set at 7 pt: the math subscript of an 8 pt text would be 6 pt
+\providecommand{\sbs}[1]{\raisebox{-0.25em}{\fontsize{7}{8}\selectfont $#1$}}%
 \begin{tikzpicture}[
     x=1cm, y=1cm, font=\scriptsize, text=black,
     nohyph/.style={execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
@@ -36,22 +38,22 @@
 \node[lab, anchor=south] at (0.975,-0.680) {true future};
 \draw[arr] (2.000,-1.325) -- (2.550,-1.325);
 \node[netbox=tAR, minimum width=4.9cm] (arnet) at (5.100,-1.325) {causal network};
-\node[tok, ] (i) at (3.000,-1.900) {$x_{1:t}$};
-\node[tok, fill=tAR!10, ] (o) at (3.000,-0.750) {$p(y_1)$};
+\node[tok, ] (i) at (3.000,-1.900) {$x$\sbs{1{:}t}};
+\node[tok, fill=tAR!10, ] (o) at (3.000,-0.750) {$p(y$\sbs{1}$)$};
 \draw[arr] (i.north) -- (i.north |- arnet.south);
 \draw[arr] (o.south |- arnet.north) -- (o.south);
-\node[tok, ] (i) at (4.050,-1.900) {$y_1$};
-\node[tok, fill=tAR!10, ] (o) at (4.050,-0.750) {$p(y_2)$};
+\node[tok, ] (i) at (4.050,-1.900) {$y$\sbs{1}};
+\node[tok, fill=tAR!10, ] (o) at (4.050,-0.750) {$p(y$\sbs{2}$)$};
 \draw[arr] (i.north) -- (i.north |- arnet.south);
 \draw[arr] (o.south |- arnet.north) -- (o.south);
-\node[tok, ] (i) at (5.100,-1.900) {$y_2$};
-\node[tok, fill=tAR!10, ] (o) at (5.100,-0.750) {$p(y_3)$};
+\node[tok, ] (i) at (5.100,-1.900) {$y$\sbs{2}};
+\node[tok, fill=tAR!10, ] (o) at (5.100,-0.750) {$p(y$\sbs{3}$)$};
 \draw[arr] (i.north) -- (i.north |- arnet.south);
 \draw[arr] (o.south |- arnet.north) -- (o.south);
 \node[tok, draw=none, fill=none] (i) at (6.150,-1.900) {$\cdots$};
 \node[tok, fill=tAR!10, draw=none, fill=none] (o) at (6.150,-0.750) {$\cdots$};
-\node[tok, ] (i) at (7.200,-1.900) {$y_{H-1}$};
-\node[tok, fill=tAR!10, ] (o) at (7.200,-0.750) {$p(y_H)$};
+\node[tok, ] (i) at (7.200,-1.900) {$y$\sbs{H{-}1}};
+\node[tok, fill=tAR!10, ] (o) at (7.200,-0.750) {$p(y$\sbs{H}$)$};
 \draw[arr] (i.north) -- (i.north |- arnet.south);
 \draw[arr] (o.south |- arnet.north) -- (o.south);
 \draw[black!22, fill=white, rounded corners=1pt] (8.250,-1.950) rectangle (10.200,-0.700);
@@ -134,7 +136,7 @@
 \fill[tFWd] (4.693,-4.169) circle (0.026);
 \node[lab, anchor=south] at (3.825,-3.530) {noisy, level $k$};
 \draw[arr] (4.850,-4.175) -- (5.300,-4.175);
-\node[netbox=tFW, minimum width=2.3cm, minimum height=0.6cm] at (6.45,-4.175) {denoiser $\epsilon_\theta$};
+\node[netbox=tFW, minimum width=2.3cm, minimum height=0.6cm] at (6.45,-4.175) {denoiser $\epsilon$\sbs{\theta}};
 \draw[black!22, fill=white, rounded corners=1pt] (8.250,-4.800) rectangle (10.200,-3.550);
 \draw[black!40, densely dotted] (9.470,-4.750) -- (9.470,-3.600);
 \fill[tFW!10] (9.470,-4.770) rectangle (10.160,-3.580);

@@ -4,6 +4,6 @@ pandas==2.3.3
 scipy==1.18.1
 matplotlib==3.11.2
 openpyxl
-pymupdf==2.2        # figures/export_png.py
+pymupdf==2.2        # figures/export_png.py, supplementary/evidence_counts_v3.py
 # GPU scripts in supplementary/ need a CUDA build of torch
 torch==2.11.0+cu128

@@ -700,6 +700,56 @@
    "eligible": false,
    "borderline": false,
    "note": "outside the rule of the map (reporting guideline for systematic reviews)"
+  },
+  "kottapalli2025survey": {
+   "eligible": true,
+   "borderline": false,
+   "note": "review of time series foundation models"
+  },
+  "xie2026posttraining": {
+   "eligible": true,
+   "borderline": false,
+   "note": "review of post-training of time series foundation models"
+  },
+  "tyralis2024review": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "shchur2026fevbench": {
+   "eligible": true,
+   "borderline": false,
+   "note": "benchmark of time series foundation models"
+  },
+  "li2024tsfmbench": {
+   "eligible": true,
+   "borderline": false,
+   "note": "benchmark of time series foundation models"
+  },
+  "wei2025tarfvae": {
+   "eligible": false,
+   "borderline": true,
+   "note": "one-step generative forecaster with a normalizing flow, neither diffusion nor flow matching"
+  },
+  "liu2026timers1": {
+   "eligible": true,
+   "borderline": false,
+   "note": "time series foundation model"
+  },
+  "khwaja2026toto2": {
+   "eligible": true,
+   "borderline": false,
+   "note": "time series foundation model"
+  },
+  "schefzik2013uncertainty": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
+  },
+  "clark2004schaake": {
+   "eligible": false,
+   "borderline": false,
+   "note": "outside the rule of the map (method, background, language model or evaluation theory)"
   }
  }
 }

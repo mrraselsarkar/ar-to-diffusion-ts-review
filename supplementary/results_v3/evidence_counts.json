@@ -1,0 +1,287 @@
+{
+ "Sundial": {
+  "point": {
+   "cells": 14,
+   "win": 10,
+   "tie": 0,
+   "loss": 4,
+   "fm_cells": 13,
+   "fm_win": 10,
+   "fm_tie": 0,
+   "fm_loss": 3,
+   "lost_cells": [
+    "ETTh1 MSE",
+    "ETTh1 MAE",
+    "ETTh2 MAE",
+    "FEV MASE"
+   ],
+   "tied_cells": [],
+   "best_or_tied": 10,
+   "fm_best_or_tied": 10
+  },
+  "prob": {
+   "cells": 2,
+   "win": 0,
+   "tie": 0,
+   "loss": 2,
+   "fm_cells": 2,
+   "fm_win": 0,
+   "fm_tie": 0,
+   "fm_loss": 2,
+   "lost_cells": [
+    "GIFT-Eval CRPS",
+    "FEV WQL"
+   ],
+   "tied_cells": [],
+   "best_or_tied": 0,
+   "fm_best_or_tied": 0
+  },
+  "note": {
+   "best_of_three_sizes_wins_on_tslib_cells": 10,
+   "size_used": "Sundial Base"
+  }
+ },
+ "TimeDiT": {
+  "point": {
+   "cells": 4,
+   "win": 3,
+   "tie": 0,
+   "loss": 1,
+   "fm_cells": 4,
+   "fm_win": 3,
+   "fm_tie": 0,
+   "fm_loss": 1,
+   "lost_cells": [
+    "ETTh2 MAE Avg."
+   ],
+   "tied_cells": [],
+   "best_or_tied": 3,
+   "fm_best_or_tied": 3
+  },
+  "point_horizon_cells": {
+   "cells": 16,
+   "win": 11,
+   "tie": 0,
+   "loss": 5,
+   "fm_cells": 16,
+   "fm_win": 11,
+   "fm_tie": 0,
+   "fm_loss": 5,
+   "lost_cells": [
+    "ETTh2 MSE 720",
+    "ETTh2 MAE 96",
+    "ETTh2 MAE 192",
+    "ETTh2 MAE 336",
+    "ETTh2 MAE 720"
+   ],
+   "tied_cells": [],
+   "best_or_tied": 11,
+   "fm_best_or_tied": 11
+  },
+  "prob": {
+   "cells": 5,
+   "win": 2,
+   "tie": 0,
+   "loss": 3,
+   "fm_cells": 5,
+   "fm_win": 2,
+   "fm_tie": 0,
+   "fm_loss": 3,
+   "lost_cells": [
+    "Solar CRPS-sum",
+    "Traffic CRPS-sum",
+    "Exchange CRPS-sum"
+   ],
+   "tied_cells": [],
+   "best_or_tied": 2,
+   "fm_best_or_tied": 2
+  }
+ },
+ "UTSD": {
+  "point_across_domain": {
+   "cells": 14,
+   "win": 10,
+   "tie": 0,
+   "loss": 4,
+   "fm_cells": 14,
+   "fm_win": 12,
+   "fm_tie": 0,
+   "fm_loss": 2,
+   "lost_cells": [
+    "ETTm2 MAE",
+    "ETTh2 MSE",
+    "ETTh2 MAE",
+    "Electricity MAE"
+   ],
+   "tied_cells": [],
+   "best_or_tied": 10,
+   "fm_best_or_tied": 12
+  },
+  "point_zero_shot": {
+   "cells": 14,
+   "win": 10,
+   "tie": 0,
+   "loss": 4,
+   "fm_cells": 0,
+   "fm_win": 0,
+   "fm_tie": 0,
+   "fm_loss": 0,
+   "lost_cells": [
+    "ETTm1\u2192ETTm2 MSE",
+    "ETTm1\u2192ETTm2 MAE",
+    "ETTh1\u2192ETTm2 MSE",
+    "ETTh1\u2192ETTm2 MAE"
+   ],
+   "tied_cells": [],
+   "best_or_tied": 10,
+   "fm_best_or_tied": 0
+  }
+ },
+ "Aurora": {
+  "point": {
+   "cells": 14,
+   "win": 11,
+   "tie": 0,
+   "loss": 3,
+   "fm_cells": 14,
+   "fm_win": 11,
+   "fm_tie": 0,
+   "fm_loss": 3,
+   "lost_cells": [
+    "Electricity MSE",
+    "Electricity MAE",
+    "Solar MAE"
+   ],
+   "tied_cells": [],
+   "best_or_tied": 11,
+   "fm_best_or_tied": 11
+  },
+  "prob": {
+   "cells": 12,
+   "win": 6,
+   "tie": 4,
+   "loss": 2,
+   "fm_cells": 12,
+   "fm_win": 6,
+   "fm_tie": 4,
+   "fm_loss": 2,
+   "lost_cells": [
+    "Electricity CRPS",
+    "Electricity NMAE"
+   ],
+   "tied_cells": [
+    "ETT (Avg) CRPS",
+    "Exchange CRPS",
+    "Exchange NMAE",
+    "ILI NMAE"
+   ],
+   "best_or_tied": 10,
+   "fm_best_or_tied": 10
+  }
+ },
+ "UoMo": {
+  "point": {
+   "cells": 28,
+   "win": 28,
+   "tie": 0,
+   "loss": 0,
+   "fm_cells": 28,
+   "fm_win": 28,
+   "fm_tie": 0,
+   "fm_loss": 0,
+   "lost_cells": [],
+   "tied_cells": [],
+   "best_or_tied": 28,
+   "fm_best_or_tied": 28
+  }
+ },
+ "KiT": {
+  "point": {
+   "cells": 14,
+   "win": 14,
+   "tie": 0,
+   "loss": 0,
+   "fm_cells": 14,
+   "fm_win": 14,
+   "fm_tie": 0,
+   "fm_loss": 0,
+   "lost_cells": [],
+   "tied_cells": [],
+   "best_or_tied": 14,
+   "fm_best_or_tied": 14
+  }
+ },
+ "Diffusion-LLM": {
+  "point": {
+   "cells": 12,
+   "win": 0,
+   "tie": 0,
+   "loss": 12,
+   "fm_cells": 0,
+   "fm_win": 0,
+   "fm_tie": 0,
+   "fm_loss": 0,
+   "lost_cells": [
+    "ETTh1 MSE",
+    "ETTh1 MAE",
+    "ETTh2 MSE",
+    "ETTh2 MAE",
+    "ETTm1 MSE",
+    "ETTm1 MAE",
+    "ETTm2 MSE",
+    "ETTm2 MAE",
+    "Weather MSE",
+    "Weather MAE",
+    "ECL MSE",
+    "ECL MAE"
+   ],
+   "tied_cells": [],
+   "best_or_tied": 0,
+   "fm_best_or_tied": 0
+  }
+ },
+ "LEAF": {
+  "point": {
+   "cells": 30,
+   "win": 5,
+   "tie": 1,
+   "loss": 24,
+   "fm_cells": 30,
+   "fm_win": 17,
+   "fm_tie": 1,
+   "fm_loss": 12,
+   "lost_cells": [
+    "Darts AusBeerDataset",
+    "Darts GasRateCO2Dataset",
+    "Darts SunspotsDataset",
+    "Darts WineDataset",
+    "Darts WoolyDataset",
+    "Darts HeartRateDataset",
+    "Monash bitcoin",
+    "Monash pedestrian counts",
+    "Monash nn5 daily",
+    "Monash nn5 weekly",
+    "Monash tourism yearly",
+    "Monash tourism quarterly",
+    "Monash tourism monthly",
+    "Monash cif 2016",
+    "Monash covid deaths",
+    "Monash saugeenday",
+    "Monash hospital",
+    "Monash solar weekly",
+    "Informer ETTh1 (h=96)",
+    "Informer ETTh1 (h=192)",
+    "Informer ETTh2 (h=96)",
+    "Informer ETTm1 (h=192)",
+    "Informer ETTm2 (h=96)",
+    "Informer ETTm2 (h=192)"
+   ],
+   "tied_cells": [
+    "Informer ETTh2 (h=192)"
+   ],
+   "best_or_tied": 6,
+   "fm_best_or_tied": 18
+  }
+ },
+ "rule": "cell = dataset x metric (average over horizons); best or tied for best among listed comparators; fm_* counts only the pretrained foundation-model comparators"
+}

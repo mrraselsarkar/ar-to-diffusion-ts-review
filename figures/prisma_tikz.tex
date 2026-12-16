@@ -30,7 +30,7 @@
   Ineligible document type (${n=424}$)\\
   Not in English (${n=14}$)\\
   Duplicate records (${n=47}$)};
-\node[colC, anchor=north west] (om) at (xC) {Targeted and citation searching (${n=86}$)\\
+\node[colC, anchor=north west] (om) at (xC) {Targeted and citation searching (${n=93}$)\\
   Model cards, blog posts and code (${n=4}$)};
 % ---------- screening
 \node[colA] (sc) at ($(id.south west)+(0,-1.0)$) {Records screened on title and abstract (${n=3{,}467}$)\\
@@ -44,12 +44,12 @@
 \node[colA] (in) at ($(sc.south west)+(0,-1.2)$) {Studies in the systematic map (${n=1{,}759}$)\\
   Primary studies (${n=1{,}662}$)\\
   Reviews (${n=97}$)\\
-  Cited in the text of this review (${n=50}$)};
-\node[colC, anchor=west] (oc) at (in.center -| xC) {Reports from other methods cited in this review (${n=90}$)};
+  Cited in the text of this review (${n=54}$)};
+\node[colC, anchor=west] (oc) at (in.center -| xC) {Reports from other methods cited in this review (${n=97}$)};
 % ---------- joint final box (PRISMA 2020: one box closes both columns)
 \path let \p1=(in.south west), \p2=(om.east) in
   node[box, align=center, anchor=north west, minimum width={\x2-\x1}] (all) at ($(in.south west)+(0,-0.9)$)
-  {Studies cited in this review (${n=140}$)};
+  {Studies cited in this review (${n=151}$)};
 % ---------- headers
 \path let \p1=(id.north west), \p2=(rm.east) in
   node[hdr, minimum width={\x2-\x1}] at ($(id.north west)+(0,0.3)$) {Identification of studies via the systematic search};

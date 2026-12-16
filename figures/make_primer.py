@@ -3,7 +3,7 @@ forecasters are trained and how they generate a forecast.
 
 The curves are illustrative (a noisy sine with fixed seeds), not model output.
 
-v2 (review round 1): the picture is drawn at the final text width (natural width about 15.9 cm, below the
+Layout: the picture is drawn at the final text width (natural width about 15.9 cm, below the
 16.0 cm text width, so no scaling is needed), all text is black scriptsize (8 pt at the 11 pt document size,
 Computer Modern like the body text) and holds no sentences; the explanations are in the caption.
 Run from any folder:  python make_primer.py
@@ -137,8 +137,8 @@ add(frame(0.0, y0)); add(history(0.0, y0)); add(window(0.0, y0, fut, TRUE, "blac
 add(label(W / 2, y0 + HT + 0.02, "true future"))
 add(arrow(W + 0.05, 2.55, y0 + HT / 2))
 xs = [3.0, 4.05, 5.1, 6.15, 7.2]
-ins = [r"$x_{1:t}$", r"$y_1$", r"$y_2$", r"$\cdots$", r"$y_{H-1}$"]
-outs = [r"$p(y_1)$", r"$p(y_2)$", r"$p(y_3)$", r"$\cdots$", r"$p(y_H)$"]
+ins = [r"$x$\sbs{1{:}t}", r"$y$\sbs{1}", r"$y$\sbs{2}", r"$\cdots$", r"$y$\sbs{H{-}1}"]
+outs = [r"$p(y$\sbs{1}$)$", r"$p(y$\sbs{2}$)$", r"$p(y$\sbs{3}$)$", r"$\cdots$", r"$p(y$\sbs{H}$)$"]
 yo, yn, yi = y0 + HT - 0.05, y0 + HT / 2, y0 + 0.05
 add(rf"\node[netbox=tAR, minimum width=4.9cm] (arnet) at ({(xs[0] + xs[-1]) / 2:.3f},{yn:.3f}) "
     r"{causal network};")
@@ -186,7 +186,7 @@ add(history(x1, y0)); add(window(x1, y0, noisy, GEN_DF, "tFWd"))
 add(label(x1 + W / 2, y0 + HT + 0.02, r"noisy, level $k$"))
 add(arrow(x1 + W + 0.05, 5.3, y0 + HT / 2))
 add(rf"\node[netbox=tFW, minimum width=2.3cm, minimum height=0.6cm] at "
-    rf"(6.45,{y0 + HT / 2:.3f}) {{denoiser $\epsilon_\theta$}};")
+    rf"(6.45,{y0 + HT / 2:.3f}) {{denoiser $\epsilon$\sbs{{\theta}}}};")
 
 # forecasting: noise -> partly denoised -> sample path
 q = df_paths[0]
@@ -210,6 +210,8 @@ HEAD = r"""% Figure: how autoregressive and diffusion forecasters are trained an
 \definecolor{tAR}{HTML}{1F77B4}%
 \definecolor{tFW}{HTML}{D62728}%
 \colorlet{tFWd}{tFW!65!black}%
+% subscripts set at 7 pt: the math subscript of an 8 pt text would be 6 pt
+\providecommand{\sbs}[1]{\raisebox{-0.25em}{\fontsize{7}{8}\selectfont $#1$}}%
 \begin{tikzpicture}[
     x=1cm, y=1cm, font=\scriptsize, text=black,
     nohyph/.style={execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},

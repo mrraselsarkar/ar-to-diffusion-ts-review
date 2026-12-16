@@ -20,20 +20,20 @@ MARK = {"Y": r"\checkmark", "P": r"(\checkmark)", "N": "--", "NA": ""}
 
 
 NOTE_FIXES = [
-    ('CRPS-sum only; steps', 'CRPS-sum alone; steps'),
+    ('CRPS-sum only; steps', 'CRPS-sum as the sole score; steps'),
     ('marginal CRPS and MSE only in the supplement', 'marginal CRPS and MSE in the supplement alone'),
-    ('compared only with diffusion models and ensembles', 'compared with diffusion models and ensembles alone'),
-    ('PatchTST only in appendix point-metric tables; training time only', 'PatchTST in appendix point-metric tables alone; training time alone'),
-    ('Point metrics only for forecasting', 'Point metrics alone for forecasting'),
-    ('Point metrics only, on the mean', 'Point metrics alone, on the mean'),
-    ('std only in secondary tables', 'standard deviations in secondary tables alone'),
+    ('compared only with diffusion models and ensembles', 'compared solely with diffusion models and ensembles'),
+    ('PatchTST only in appendix point-metric tables; training time only', 'PatchTST in appendix point-metric tables alone; training time as the sole cost'),
+    ('Point metrics only for forecasting', 'Point metrics for forecasting and no other metric'),
+    ('Point metrics only, on the mean', 'Point metrics solely, on the mean'),
+    ('std only in secondary tables', 'standard deviations confined to secondary tables'),
     ('Scored by rank correlation (IC) and backtests', 'Scored by rank correlation and backtests'),
-    ('Point metrics only; std for own model only', 'Point metrics alone; standard deviations for own model alone'),
-    ('Compared only with diffusion models; QICE', 'Compared with diffusion models alone; QICE'),
-    ('distribution-distance metrics only', 'distribution-distance metrics alone'),
-    ('CRPS only on the ProbTS datasets', 'CRPS on the ProbTS datasets alone'),
+    ('Point metrics only; std for own model only', 'Point metrics solely; standard deviations for the proposed model and for no other'),
+    ('Compared only with diffusion models; QICE', 'Compared with diffusion models exclusively; QICE'),
+    ('distribution-distance metrics only', 'distribution-distance metrics and nothing else'),
+    ('CRPS only on the ProbTS datasets', 'CRPS on the ProbTS datasets exclusively'),
     ('Diffusion used only as a training regularizer', 'Diffusion used solely as a training regularizer'),
-    ('Horizon-averaged MSE and MAE only', 'Horizon-averaged MSE and MAE alone'),
+    ('Horizon-averaged MSE and MAE only', 'Horizon-averaged MSE and MAE and no other metric'),
 ]
 
 
@@ -68,8 +68,18 @@ def main():
          r"DeepAR or TimeGrad. Naive: a naive, seasonal naive or climatological forecast. Time: wall-clock "
          r"training or sampling time. Steps: the number of sampling steps. Seeds: results over several training "
          r"runs. Leak.: for studies that pretrain a model or build on a pretrained one, whether the overlap "
-         r"between pretraining and test data is addressed (blank otherwise). Appendix~\ref{snote:audit} "
-         r"describes the protocol.}",
+         r"between pretraining and test data is addressed (blank otherwise). "
+         r"Dataset abbreviations: ETT: electricity transformer temperature data\cite{zhou2021informer}; "
+         r"ECL: electricity consumption of 321 clients\cite{zhou2021informer}; "
+         r"ILI: weekly influenza-like illness counts\cite{wu2021autoformer}; "
+         r"PEMS08: traffic flow from the California PeMS sensors; "
+         r"NorPool: hourly energy production in European countries\cite{shen2023timediff}; "
+         r"Caiso: hourly electricity load in California\cite{shen2023timediff}; "
+         r"ERA5: a global atmospheric reanalysis; EPF: electricity price forecasting data; "
+         r"TFB: a benchmark of forecasting methods\cite{qiu2024tfb}; "
+         r"FEV: the forecast evaluation leaderboard of the Chronos study\cite{ansari2024chronos}, "
+         r"a relative of fev-bench\cite{shchur2026fevbench}. "
+         r"Appendix~\ref{snote:audit} describes the protocol.}",
          r"\label{tab:audit}\\",
          r"\toprule", head, r"\midrule", r"\endfirsthead",
          r"\multicolumn{" + str(len(ITEMS) + 4) + r"}{@{}l}{\textit{Table~\ref{tab:audit} continued}}\\",

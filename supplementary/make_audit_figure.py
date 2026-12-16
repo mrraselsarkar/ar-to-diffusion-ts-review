@@ -148,7 +148,9 @@ def main():
                Line2D([0], [0], marker="o", ls="", ms=4.6, color=DOT, fillstyle="left", mec=DOT,
                       markerfacecoloralt="white"),
                Line2D([0], [0], marker="o", ls="", ms=2.2, color=ABSENT)]
-    handles += [Line2D([0], [0], color=c, lw=3) for _, _, c in TYPES]
+    # the bar of panel a and the marker shape of panel b together identify the type of generation
+    handles += [Line2D([0], [0], color=c, lw=3, marker=TYPE_MARK[t], ms=4.6, markerfacecolor=c,
+                       markeredgecolor=INK, markeredgewidth=0.6) for t, _, c in TYPES]
     labels = ["met", "partly", "not found"] + [f"{tn}" for _, tn, _ in TYPES]
     fig.legend(handles, labels, loc="lower center", ncol=6, frameon=False, bbox_to_anchor=(0.5, 0.0),
                handlelength=1.4, columnspacing=1.2)

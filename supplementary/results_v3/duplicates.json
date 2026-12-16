@@ -1,0 +1,20 @@
+{
+ "removed_duplicates": 47,
+ "by_type_removed_kept": {
+  "article -> conference-paper": 4,
+  "article -> article": 6,
+  "preprint -> article": 9,
+  "book-chapter -> conference-paper": 1,
+  "conference-paper -> conference-paper": 9,
+  "preprint -> conference-paper": 13,
+  "preprint -> preprint": 3,
+  "conference-paper -> book-chapter": 1,
+  "conference-paper -> article": 1
+ },
+ "preprint_with_published_version": 22,
+ "removed_preprint_kept_nonpreprint": 22,
+ "both_preprint": 3,
+ "neither_preprint": 22,
+ "pairs_sharing_doi": 0,
+ "note": "type is the record's document type in the search export; a preprint is a record of type preprint"
+}

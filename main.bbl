@@ -106,6 +106,12 @@ Y.~Liang, et~al., Foundation models for time series analysis: A tutorial and sur
 \bibitem{jin2024position}
 M.~Jin, et~al., Position: What can large language models tell us about time series analysis, in: Proceedings of the 41st International Conference on Machine Learning (ICML), Vol. 235 of Proceedings of Machine Learning Research, 2024, pp. 22260--22276.
 
+\bibitem{kottapalli2025survey}
+S.~R.~K. Kottapalli, K.~Hubli, S.~Chandrashekhara, G.~Jain, S.~Hubli, G.~Botla, R.~Doddaiah, Foundation models for time series: A survey, Preprint at \url{https://arxiv.org/abs/2504.04011} (2025).
+
+\bibitem{xie2026posttraining}
+S.~Xie, A.~Odonnat, Z.~Xiao, L.~Zan, M.~Tiomoko, L.~Pan, T.~Palpanas, B.~N. Oreshkin, C.~Liu, K.~Zhang, A survey of post-training in time series foundation models, Preprint at \url{https://arxiv.org/abs/2607.20002}, accepted at Transactions on Machine Learning Research (2026).
+
 \bibitem{ye2026empowering}
 J.~Ye, Y.~Yu, W.~Zhang, L.~Wang, J.~Li, F.~Tsung, Empowering time series analysis with foundation models: A comprehensive survey, Information Fusion 137 (2027) 104601.
 \newblock \href {https://doi.org/10.1016/j.inffus.2026.104601} {\path{doi:10.1016/j.inffus.2026.104601}}.
@@ -118,7 +124,7 @@ L.~Lin, Z.~Li, R.~Li, X.~Li, J.~Gao, Diffusion models for time-series applicatio
 C.~Meijer, L.~Y. Chen, The rise of diffusion models in time-series forecasting, Preprint at \url{https://arxiv.org/abs/2401.03006} (2024).
 
 \bibitem{yang2024survey}
-Y.~Yang, et~al., A survey on diffusion models for time series and spatio-temporal data, ACM Computing Surveys 58~(8) (2026) 196.
+Y.~Yang, et~al., A survey on diffusion models for time series and spatio-temporal data, ACM Computing Surveys 58~(8) (2026) 1--39.
 \newblock \href {https://doi.org/10.1145/3783986} {\path{doi:10.1145/3783986}}.
 
 \bibitem{su2025survey}
@@ -140,7 +146,7 @@ D.~Besher, R.~Pathak, M.~Panja, T.~Chakraborty, Beyond point forecasts: A survey
 C.~Adler, Y.~Chang, F.~Draxler, S.~Abdi, P.~Smyth, Beyond accuracy: Are time series foundation models well-calibrated?, in: International Conference on Learning Representations (ICLR), 2026, arXiv:2510.16060.
 
 \bibitem{decker2026calibration}
-T.~Decker, V.~Tresp, Evaluating uncertainty calibration in probabilistic time series foundation models, arXiv preprint arXiv:2611.03592; accepted to the Evaluations and Datasets track of NeurIPS 2026 (2026).
+T.~Decker, V.~Tresp, Evaluating uncertainty calibration in probabilistic time series foundation models, arXiv preprint arXiv:2611.03592; accepted as a poster to the Evaluations and Datasets track of NeurIPS 2026 (2026).
 
 \bibitem{meyer2025leakage}
 M.~Meyer, S.~Kaltenpoth, K.~Zalipski, O.~M{\"u}ller, Rethinking evaluation in the era of time series foundation models: (un)known information leakage challenges, arXiv preprint arXiv:2510.13654 (2025).
@@ -157,6 +163,22 @@ M.~N. Moghadasi, F.~Ghaderi, A later test set is not a new domain: Pretraining f
 \bibitem{hewamalage2023pitfalls}
 H.~Hewamalage, K.~Ackermann, C.~Bergmeir, Forecast evaluation for data scientists: common pitfalls and best practices, Data Mining and Knowledge Discovery 37~(2) (2023) 788--832.
 \newblock \href {https://doi.org/10.1007/s10618-022-00894-5} {\path{doi:10.1007/s10618-022-00894-5}}.
+
+\bibitem{tyralis2024review}
+H.~Tyralis, G.~Papacharalampous, A review of predictive uncertainty estimation with machine learning, Artificial Intelligence Review 57~(4) (2024) 94.
+\newblock \href {https://doi.org/10.1007/s10462-023-10698-8} {\path{doi:10.1007/s10462-023-10698-8}}.
+
+\bibitem{aksu2024gifteval}
+T.~Aksu, et~al., {GIFT-Eval}: A benchmark for general time series forecasting model evaluation, Preprint at \url{https://arxiv.org/abs/2410.10393} (2024).
+
+\bibitem{zhang2024probts}
+J.~Zhang, et~al., {ProbTS}: Benchmarking point and distributional forecasting across diverse prediction horizons, in: Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track, 2024.
+
+\bibitem{shchur2026fevbench}
+O.~Shchur, A.~F. Ansari, C.~Turkmen, L.~Stella, N.~Erickson, P.~Guerron, M.~Bohlke-Schneider, Y.~Wang, fev-bench: A realistic benchmark for time series forecasting, in: Advances in Neural Information Processing Systems (NeurIPS), Evaluations and Datasets Track, 2026, arXiv:2509.26468.
+
+\bibitem{li2024tsfmbench}
+Z.~Li, X.~Qiu, P.~Chen, Y.~Wang, H.~Cheng, Y.~Shu, J.~Hu, C.~Guo, A.~Zhou, C.~S. Jensen, B.~Yang, {TSFM-Bench}: A comprehensive and unified benchmark of foundation models for time series forecasting, Preprint at \url{https://arxiv.org/abs/2410.11802} (2024).
 
 \bibitem{box1970}
 G.~E.~P. Box, G.~M. Jenkins, Time Series Analysis: Forecasting and Control, Holden-Day, San Francisco, 1970.
@@ -191,6 +213,9 @@ T.~Salimans, J.~Ho, Progressive distillation for fast sampling of diffusion mode
 \bibitem{song2023consistency}
 Y.~Song, P.~Dhariwal, M.~Chen, I.~Sutskever, Consistency models, in: Proceedings of the 40th International Conference on Machine Learning (ICML), Vol. 202 of Proceedings of Machine Learning Research, 2023, pp. 32211--32252.
 
+\bibitem{wei2025tarfvae}
+J.~Wei, L.~Jiang, P.~Wei, Z.~Ye, T.~Song, C.~Chen, G.~Ma, {TARFVAE}: Efficient one-step generative time series forecasting via {TARFLOW} based {VAE}, in: Advances in Neural Information Processing Systems (NeurIPS), 2025, arXiv:2511.22853.
+
 \bibitem{liu2023rectified}
 X.~Liu, C.~Gong, Q.~Liu, Flow straight and fast: Learning to generate and transfer data with rectified flow, in: International Conference on Learning Representations (ICLR), 2023.
 
@@ -224,6 +249,12 @@ A.~Lou, C.~Meng, S.~Ermon, Discrete diffusion modeling by estimating the ratios 
 \bibitem{shi2024md4}
 J.~Shi, K.~Han, Z.~Wang, A.~Doucet, M.~K. Titsias, Simplified and generalized masked diffusion for discrete data, in: Advances in Neural Information Processing Systems (NeurIPS), 2024.
 
+\bibitem{song2021ddim}
+J.~Song, C.~Meng, S.~Ermon, Denoising diffusion implicit models, in: International Conference on Learning Representations (ICLR), 2021.
+
+\bibitem{rasul2021timegrad}
+K.~Rasul, C.~Seward, I.~Schuster, R.~Vollgraf, Autoregressive denoising diffusion models for multivariate probabilistic time series forecasting, in: Proceedings of the 38th International Conference on Machine Learning (ICML), Vol. 139 of Proceedings of Machine Learning Research, 2021, pp. 8857--8868.
+
 \bibitem{wu2021autoformer}
 H.~Wu, J.~Xu, J.~Wang, M.~Long, Autoformer: Decomposition transformers with auto-correlation for long-term series forecasting, in: Advances in Neural Information Processing Systems (NeurIPS), Vol.~34, 2021, pp. 22419--22430.
 
@@ -233,14 +264,17 @@ C.~Raffel, et~al., Exploring the limits of transfer learning with a unified text
 \bibitem{liu2025timerxl}
 Y.~Liu, G.~Qin, X.~Huang, J.~Wang, M.~Long, Timer-{XL}: Long-context transformers for unified time series forecasting, in: International Conference on Learning Representations (ICLR), 2025.
 
+\bibitem{liu2026timers1}
+Y.~Liu, X.~Su, S.~Wang, H.~Zhang, H.~Liu, Y.~Wang, Z.~Ye, Y.~Xiang, J.~Wang, M.~Long, {Timer-S1}: A billion-scale time series foundation model with serial scaling, Preprint at \url{https://arxiv.org/abs/2603.04791} (2026).
+
+\bibitem{khwaja2026toto2}
+E.~Khwaja, C.~Lettieri, G.~Woo, E.~Belouadah, M.~Cenac, G.~Jarry, E.~Paquin, X.~Zhao, V.~Zhukov, O.~Abou-Amal, C.~Liu, A.~Talwalkar, D.~Asker, Toto 2.0: Time series forecasting enters the scaling era, Preprint at \url{https://arxiv.org/abs/2605.20119} (2026).
+
 \bibitem{garza2023timegpt}
 A.~Garza, C.~Challu, M.~Mergenthaler-Canseco, {TimeGPT-1}, Preprint at \url{https://arxiv.org/abs/2310.03589} (2023).
 
 \bibitem{woo2024moirai}
 G.~Woo, et~al., Unified training of universal time series forecasting transformers, in: Proceedings of the 41st International Conference on Machine Learning (ICML), Vol. 235 of Proceedings of Machine Learning Research, 2024, pp. 53140--53164.
-
-\bibitem{aksu2024gifteval}
-T.~Aksu, et~al., {GIFT-Eval}: A benchmark for general time series forecasting model evaluation, Preprint at \url{https://arxiv.org/abs/2410.10393} (2024).
 
 \bibitem{goswami2024moment}
 M.~Goswami, et~al., {MOMENT}: A family of open time-series foundation models, in: Proceedings of the 41st International Conference on Machine Learning (ICML), Vol. 235 of Proceedings of Machine Learning Research, 2024, pp. 16115--16152.
@@ -286,9 +320,6 @@ Y.~Liu, et~al., {AutoTimes}: Autoregressive time series forecasters via large la
 
 \bibitem{tan2024lmuseful}
 M.~Tan, M.~A. Merrill, V.~Gupta, T.~Althoff, T.~Hartvigsen, Are language models actually useful for time series forecasting?, in: Advances in Neural Information Processing Systems (NeurIPS), 2024.
-
-\bibitem{rasul2021timegrad}
-K.~Rasul, C.~Seward, I.~Schuster, R.~Vollgraf, Autoregressive denoising diffusion models for multivariate probabilistic time series forecasting, in: Proceedings of the 38th International Conference on Machine Learning (ICML), Vol. 139 of Proceedings of Machine Learning Research, 2021, pp. 8857--8868.
 
 \bibitem{yan2021scoregrad}
 T.~Yan, H.~Zhang, T.~Zhou, Y.~Zhan, Y.~Xia, {ScoreGrad}: Multivariate probabilistic time series forecasting with continuous energy-based generative models, Preprint at \url{https://arxiv.org/abs/2106.10121} (2021).
@@ -346,11 +377,11 @@ X.~Wu, Z.~Li, H.~Cheng, X.~Qiu, J.~Hu, C.~Guo, B.~Yang, {FLAME}: Flow enhanced l
 \bibitem{yang2024gpd}
 J.~Yang, T.~Dai, N.~Li, J.~Wu, P.~Liu, J.~Li, J.~Bao, H.~Zhang, S.~Xia, Generative pre-trained diffusion paradigm for zero-shot time series forecasting, arXiv preprint arXiv:2406.02212 (2024).
 
-\bibitem{wu2026auroracode}
-X.~Wu, J.~Jin, W.~Qiu, P.~Chen, Y.~Shu, B.~Yang, C.~Guo, Aurora: Towards universal generative multimodal time series forecasting, \url{https://github.com/decisionintelligence/Aurora}, source code, accessed December 2026 (2026).
-
 \bibitem{gong2025diffullama}
 S.~Gong, et~al., Scaling diffusion language models via adaptation from autoregressive models, in: International Conference on Learning Representations (ICLR), 2025.
+
+\bibitem{wu2026auroracode}
+X.~Wu, J.~Jin, W.~Qiu, P.~Chen, Y.~Shu, B.~Yang, C.~Guo, Aurora: Towards universal generative multimodal time series forecasting, \url{https://github.com/decisionintelligence/Aurora}, source code, commit a247760 of 29 April 2026, accessed December 2026 (2026).
 
 \bibitem{liu2024moiraimoe}
 X.~Liu, J.~Liu, G.~Woo, T.~Aksu, Y.~Liang, R.~Zimmermann, C.~Liu, J.~Li, S.~Savarese, C.~Xiong, D.~Sahoo, {Moirai-MoE}: Empowering time series foundation models with sparse mixture of experts, in: Proceedings of the 42nd International Conference on Machine Learning (ICML), Vol. 267 of Proceedings of Machine Learning Research, 2025, pp. 38940--38962.
@@ -376,9 +407,6 @@ M.~Prabhudesai, M.~Wu, A.~Zadeh, K.~Fragkiadaki, D.~Pathak, Diffusion beats auto
 
 \bibitem{wang2026blockwise}
 Y.~Wang, et~al., On the trainability of masked diffusion language models via blockwise locality, Preprint at \url{https://arxiv.org/abs/2604.24832} (2026).
-
-\bibitem{zhang2024probts}
-J.~Zhang, et~al., {ProbTS}: Benchmarking point and distributional forecasting across diverse prediction horizons, in: Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track, 2024.
 
 \bibitem{gneiting2007scoring}
 T.~Gneiting, A.~E. Raftery, Strictly proper scoring rules, prediction, and estimation, Journal of the American Statistical Association 102~(477) (2007) 359--378.
@@ -413,6 +441,10 @@ W.~Ye, Z.~Xu, N.~Gui, Non-stationary diffusion for probabilistic time series for
 \bibitem{adachi2025kernel}
 M.~Adachi, M.~Fujisawa, M.~A. Osborne, Fixing the pitfalls of probabilistic time-series forecasting evaluation by kernel quadrature, in: Proceedings of the First International Conference on Probabilistic Numerics, Vol. 271 of Proceedings of Machine Learning Research, 2025, pp. 1--11, arXiv:2503.06079.
 
+\bibitem{schefzik2013uncertainty}
+R.~Schefzik, T.~L. Thorarinsdottir, T.~Gneiting, Uncertainty quantification in complex simulation models using ensemble copula coupling, Statistical Science 28~(4) (2013) 616--640.
+\newblock \href {https://doi.org/10.1214/13-STS443} {\path{doi:10.1214/13-STS443}}.
+
 \bibitem{koochali2022crpssum}
 A.~Koochali, P.~Schichtel, A.~Dengel, S.~Ahmed, Random noise vs. state-of-the-art probabilistic forecasting methods: A case study on {CRPS}-sum discrimination ability, Applied Sciences 12~(10) (2022) 5104.
 \newblock \href {https://doi.org/10.3390/app12105104} {\path{doi:10.3390/app12105104}}.
@@ -439,6 +471,10 @@ M.~Scheuerer, T.~M. Hamill, Variogram-based proper scoring rules for probabilist
 \bibitem{gneiting2007calibration}
 T.~Gneiting, F.~Balabdaoui, A.~E. Raftery, Probabilistic forecasts, calibration and sharpness, Journal of the Royal Statistical Society: Series B 69~(2) (2007) 243--268.
 \newblock \href {https://doi.org/10.1111/j.1467-9868.2007.00587.x} {\path{doi:10.1111/j.1467-9868.2007.00587.x}}.
+
+\bibitem{clark2004schaake}
+M.~Clark, S.~Gangopadhyay, L.~Hay, B.~Rajagopalan, R.~Wilby, The {Schaake} shuffle: A method for reconstructing space--time variability in forecasted precipitation and temperature fields, Journal of Hydrometeorology 5~(1) (2004) 243--262.
+\newblock \href {https://doi.org/10.1175/1525-7541(2004)005<0243:TSSAMF>2.0.CO;2} {\path{doi:10.1175/1525-7541(2004)005<0243:TSSAMF>2.0.CO;2}}.
 
 \bibitem{stankeviciute2021conformal}
 K.~Stankevi{\v{c}}i{\={u}}t{\.{e}}, A.~M. Alaa, M.~van~der Schaar, Conformal time-series forecasting, in: Advances in Neural Information Processing Systems (NeurIPS), Vol.~34, 2021, pp. 6216--6228.

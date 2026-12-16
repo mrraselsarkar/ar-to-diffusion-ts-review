@@ -259,8 +259,8 @@
   "first_include": 157,
   "second_include": 154
  },
- "references_cited": 140,
- "references_in_map": 50,
+ "references_cited": 151,
+ "references_in_map": 54,
  "references_in_map_keys": [
   "rasul2023lagllama",
   "das2024timesfm",
@@ -273,6 +273,8 @@
   "zhang2024llmts",
   "liang2024fmsurvey",
   "jin2024position",
+  "kottapalli2025survey",
+  "xie2026posttraining",
   "ye2026empowering",
   "lin2023survey",
   "meijer2024rise",
@@ -282,9 +284,12 @@
   "decker2026calibration",
   "meyer2025leakage",
   "li2026tsfmaudit",
+  "li2024tsfmbench",
   "zhang2026kit",
   "tashiro2021csdi",
   "kollovieh2023tsdiff",
+  "rasul2021timegrad",
+  "liu2026timers1",
   "goswami2024moment",
   "ekambaram2024ttm",
   "auer2025tirex",
@@ -293,7 +298,6 @@
   "jin2024timellm",
   "liu2024autotimes",
   "tan2024lmuseful",
-  "rasul2021timegrad",
   "gao2025armd",
   "alcaraz2023sssd",
   "shen2023timediff",
@@ -314,18 +318,18 @@
   "ye2025nsdiff"
  ],
  "references_screened_excluded_keys": [],
- "references_other_methods": 90,
+ "references_other_methods": 97,
  "references_other_methods_split": {
-  "citation_searching": 86,
+  "citation_searching": 93,
   "model_cards_blogs_code": 4
  },
  "recall": {
-  "eligible": 70,
-  "found": 50,
-  "pct": 71.4,
+  "eligible": 76,
+  "found": 54,
+  "pct": 71.1,
   "wilson95": [
-   59.9,
-   80.7
+   60.0,
+   80.0
   ],
   "missed": [
    "ansari2024chronos",
@@ -333,11 +337,14 @@
    "wu2026aurora",
    "qiao2026time",
    "moghadasi2026latertest",
+   "aksu2024gifteval",
+   "zhang2024probts",
+   "shchur2026fevbench",
    "cheng2026cogencast",
    "liu2025timerxl",
+   "khwaja2026toto2",
    "garza2023timegpt",
    "woo2024moirai",
-   "aksu2024gifteval",
    "ansari2025chronos2",
    "liu2025moirai2",
    "yan2021scoregrad",
@@ -346,8 +353,7 @@
    "chai2024uomo",
    "wu2025flame",
    "feng2025kairos",
-   "hoo2025tabpfnts",
-   "zhang2024probts"
+   "hoo2025tabpfnts"
   ],
   "missed_title_without_terms": [
    "ansari2024chronos",
@@ -355,18 +361,20 @@
    "wu2026aurora",
    "qiao2026time",
    "moghadasi2026latertest",
+   "aksu2024gifteval",
+   "zhang2024probts",
+   "shchur2026fevbench",
    "cheng2026cogencast",
    "liu2025timerxl",
+   "khwaja2026toto2",
    "garza2023timegpt",
    "woo2024moirai",
-   "aksu2024gifteval",
    "ansari2025chronos2",
    "liu2025moirai2",
    "yan2021scoregrad",
    "chai2024uomo",
    "wu2025flame",
-   "hoo2025tabpfnts",
-   "zhang2024probts"
+   "hoo2025tabpfnts"
   ],
   "missed_title_with_terms": [
    "shen2024mrdiff",
@@ -376,12 +384,12 @@
   "missed_screened_excluded": [],
   "in_map_not_judged_eligible": [],
   "with_borderline": {
-   "eligible": 76,
-   "found": 50,
-   "pct": 65.8,
+   "eligible": 83,
+   "found": 54,
+   "pct": 65.1,
    "wilson95": [
-    54.6,
-    75.5
+    54.3,
+    74.4
    ]
   }
  },
